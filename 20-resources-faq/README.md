@@ -27,7 +27,7 @@
 | **Child or teenager talking about suicide or self-harm** | Don't leave them alone. Remove access to means. Get help today. **[Full guidance](../14-age-12-18/README.md#if-you-are-worried-about-suicide-or-self-harm)** |
 | **You're at the end of your rope with a crying baby** | Put them down safely and walk away. **Never shake a baby.** [Why and how](../03-newborn-0-3-months/README.md#read-this-first-when-the-crying-wont-stop) |
 
-**Crisis lines:** US & Canada **988** · UK & Ireland **116 123** (Samaritans), or text SHOUT to **85258** · India **14416** (Tele-MANAS) · Australia **13 11 14** (Lifeline).
+**Crisis lines:** US & Canada **988** · UK & Ireland **116 123** (Samaritans). By text: in the UK, SHOUT to **85258**; in Ireland, HELLO to **50808** · India **14416** (Tele-MANAS) · Australia **13 11 14** (Lifeline).
 
 **Write your local numbers on the fridge.** Not just in a phone.
 

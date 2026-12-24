@@ -350,14 +350,15 @@ Road safety, including teens riding two-wheelers, is covered in Module 34.
 ### The Indian context
 
 ```
-Student suicides in India, 2022 (NCRB):  more than 13,000
-Share of all suicides in India:           7.6% (about 1 in 13)
+Student suicides in India, 2022 (NCRB):          more than 13,000 (7.6% of all suicides)
+Student suicides in India, 2024 (news reports):  14,488 (8.5%, about 1 in 12)
 ```
 
 India's rules have started to respond:
 
 - **Ministry of Education coaching guidelines (January 2024):** coaching centres should not enrol students under 16, or before they finish the secondary school exam. They must not promise ranks or marks.
 - **Supreme Court, *Sukdeb Saha v. State of Andhra Pradesh* (25 July 2025):** 15 binding guidelines for schools, colleges and coaching centres. They include counsellors, trained staff, referral systems, helpline numbers on display, and less academic pressure. The Court held that mental health is part of the right to life.
+- **A "wellness period" for the whole class is not proof of good care.** Two large English trials reported in 2026, with 366 schools between them. Whole-class mental-health and mindfulness lessons did not lift pupils' mood **[A]**. Some lessons made pupils slightly more willing to ask for help. In one of the trials, pupils who had the lessons had slightly more signs of depression later on. In Bihar, a trained lay counsellor working with the whole school did help. The same programme run by teachers did not **[B]**. So ask your school three things. Who is the counsellor? How does a child reach them? What happens next?
 
 So early "foundation" coaching for 10-year-olds goes against national policy. There is also no good evidence that it improves outcomes. Module 32 shows how to protect sleep, meals and outdoor time in a coaching-season routine.
 
@@ -379,7 +380,11 @@ A systematic review (Dazzi et al., 2014) found that asking people about suicide 
 
 ### The family crisis plan
 
-This is adapted from the Stanley-Brown Safety Plan. In US emergency departments (adults, Veterans Affairs), safety planning plus follow-up calls was linked to **45% fewer suicidal behaviours** over 6 months, compared with usual care **[B, cohort comparison in adults]**. Fill it in together, when things are calm:
+This is adapted from the Stanley-Brown Safety Plan. In US emergency departments (adults, Veterans Affairs), safety planning plus follow-up calls was linked to **45% fewer suicidal behaviours** over 6 months, compared with usual care **[B, cohort comparison in adults]**.
+
+**In teenagers the proof is thinner.** A 2025 review pooled five small studies (619 young people). It could not show that a plan on its own cut suicidal thoughts or attempts **[C]**. So use the plan as a bridge, not as the treatment. It tells your family what to do tonight. Your teen still needs a professional. Ask about **DBT** (dialectical behaviour therapy, a talking therapy). In three trials, about 12 fewer teens in every 100 went on to self-harm **[B]**.
+
+Fill the plan in together, when things are calm:
 
 1. **My warning signs** (thoughts, moods, situations).
 2. **Things I can do on my own** (music, a walk, a shower, a pet).
@@ -392,6 +397,7 @@ This is adapted from the Stanley-Brown Safety Plan. In US emergency departments 
 
 - [ ] Lock away all medicines, including paracetamol and anyone's prescription pills. Keep only small amounts in the house.
 - [ ] Remove or lock up pesticides, rat poison, acids and strong cleaners. This matters especially in homes with gardens, farms or pest-control stock.
+- [ ] **Do not keep paraquat weedkiller at all.** There is no antidote, so treat any swallow as an emergency and go to hospital at once. India withdrew its approval in September 2026, but old stock may still be on farms or with a gardener. Lock it up today. Ask the seller or your local agriculture office how to hand it back.
 - [ ] Keep car and bike keys with you during a crisis. Store any firearm locked and unloaded, or outside the home.
 
 ```
@@ -407,6 +413,7 @@ Your teen says or shows they might want to die
            + your paediatrician or a psychiatrist
         │
  Fill in the safety plan together. Follow up every day.
+ Book the professional visit. The plan is not the treatment.
 ```
 
 **Save these numbers in every family phone today (India):**
@@ -461,7 +468,7 @@ Families with money now buy digital-wellness coaching for their children, paid m
 - **AI:** Grundmeier, Fiks, Jenssen, et al. (2026). Generative Artificial Intelligence: Implications for Families and Pediatricians. Pediatrics 157(4):e2025074912. https://pmc.ncbi.nlm.nih.gov/articles/PMC13400086/ ; Andries V, Robertson J (2023). Children's understanding of AI through smart speakers. https://arxiv.org/abs/2305.05597 ; Common Sense Media (2025). AI Risk Assessment: Social AI Companions: https://www.commonsensemedia.org/sites/default/files/pug/csm-ai-risk-assessment-social-ai-companions_final.pdf ; Common Sense Media (2025). Talk, Trust, and Trade-Offs: https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions ; Character.AI under-18 announcement: https://blog.character.ai/u18-chat-announcement/ ; OpenAI parental controls: https://openai.com/index/introducing-parental-controls/ ; US PIRG (2025). AI toys: https://pirg.org/edfund/resources/ai-toys/ ; Bastani H, et al. (2025). Generative AI without guardrails can harm learning. PNAS. https://pubmed.ncbi.nlm.nih.gov/40560616/ ; Kestin G, Miller K, et al. (2025). AI tutoring outperforms in-class active learning. Scientific Reports 15:17458. https://www.nature.com/articles/s41598-025-97652-6
 - **Puberty:** NICHD, About puberty and precocious puberty: https://www.nichd.nih.gov/health/topics/puberty/conditioninfo/Pages/default.aspx ; Eckert-Lind C, et al. (2020). JAMA Pediatrics. https://pubmed.ncbi.nlm.nih.gov/32040143/ ; Secular trend in age at menarche among Indian women (2024, NFHS rounds 1, 4, 5). Scientific Reports. https://pubmed.ncbi.nlm.nih.gov/38443461/ ; ACOG Committee Opinion 651 (2015, with the AAP), Menstruation as a vital sign: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2015/12/menstruation-in-girls-and-adolescents-using-the-menstrual-cycle-as-a-vital-sign ; UNESCO (2018). International Technical Guidance on Sexuality Education: https://unesdoc.unesco.org/ark:/48223/pf0000260840
 - **Substances:** Prohibition of Electronic Cigarettes Act 2019 (India Code): https://www.indiacode.nic.in/handle/123456789/13078 ; GYTS-4 India 2019 fact sheet: https://ntcp.mohfw.gov.in/assets/document/National_Fact_Sheet_of_fourth_round_of_Global_Youth_Tobacco_Survey_GYTS-4.pdf ; US Surgeon General (2016). E-Cigarette Use Among Youth and Young Adults: https://www.ncbi.nlm.nih.gov/books/NBK538686/ ; Hingson RW, et al. (2006). Age at drinking onset and alcohol dependence. Arch Pediatr Adolesc Med. https://pubmed.ncbi.nlm.nih.gov/16818840/ ; Mattick RP, et al. (2018). Lancet Public Health. https://pubmed.ncbi.nlm.nih.gov/29396259/ ; Di Forti M, et al. (2019). Lancet Psychiatry. https://pubmed.ncbi.nlm.nih.gov/30902669/ ; Gilligan C, et al. (2019). Family-based prevention programmes for alcohol use in young people. Cochrane. https://pubmed.ncbi.nlm.nih.gov/30888061/
-- **Mental health:** NCRB, Accidental Deaths and Suicides in India 2022, summarised in Abhijita B, et al. (2024), Indian J Psychol Med: https://journals.sagepub.com/doi/10.1177/02537176241240699 ; Ministry of Education, Guidelines for Regulation of Coaching Centre 2024 (reported): https://news.careers360.com/cannot-enrol-students-below-16-years-no-misleading-promises-moe-guidelines-for-coaching-centres ; Supreme Court, *Sukdeb Saha v. State of Andhra Pradesh* (2025): https://www.scobserver.in/supreme-court-observer-law-reports-scolr/sukdeb-saha-v-state-of-andhra-pradesh-mental-health-integral-component-of-right-to-life/ ; Dazzi T, et al. (2014). Does asking about suicide induce suicidal ideation? Psychol Med. https://pubmed.ncbi.nlm.nih.gov/24998511/ ; Stanley B, Brown GK, et al. (2018). Safety Planning Intervention with follow-up vs usual care. JAMA Psychiatry 75(9):894-900. https://pubmed.ncbi.nlm.nih.gov/29998307/ ; Knipe DW, et al. (2017). Suicide prevention through means restriction: the 2008-2011 pesticide restrictions in Sri Lanka. PLOS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC5338785/ ; Tele-MANAS: https://telemanas.mohfw.gov.in/
+- **Mental health:** NCRB, Accidental Deaths and Suicides in India 2022, summarised in Abhijita B, et al. (2024), Indian J Psychol Med: https://journals.sagepub.com/doi/10.1177/02537176241240699 ; Ministry of Education, Guidelines for Regulation of Coaching Centre 2024 (reported): https://news.careers360.com/cannot-enrol-students-below-16-years-no-misleading-promises-moe-guidelines-for-coaching-centres ; Supreme Court, *Sukdeb Saha v. State of Andhra Pradesh* (2025): https://www.scobserver.in/supreme-court-observer-law-reports-scolr/sukdeb-saha-v-state-of-andhra-pradesh-mental-health-integral-component-of-right-to-life/ ; Dazzi T, et al. (2014). Does asking about suicide induce suicidal ideation? Psychol Med. https://pubmed.ncbi.nlm.nih.gov/24998511/ ; Stanley B, Brown GK, et al. (2018). Safety Planning Intervention with follow-up vs usual care. JAMA Psychiatry 75(9):894-900. https://pubmed.ncbi.nlm.nih.gov/29998307/ ; Albaum C, et al. (2025). Safety planning in children and adolescents: systematic review. JAMA Pediatrics. https://pubmed.ncbi.nlm.nih.gov/40388177/ (one figure corrected in 2026, same conclusion: https://pubmed.ncbi.nlm.nih.gov/42406386/) ; Effects of interventions for self-harm in children and adolescents (2025). Eur Child Adolesc Psychiatry. https://pubmed.ncbi.nlm.nih.gov/41014367/ ; Whole-class lessons in England (2026): AWARE, 153 schools, https://pubmed.ncbi.nlm.nih.gov/42565291/ and INSPIRE, 213 schools, https://pubmed.ncbi.nlm.nih.gov/43099796/ ; Bihar school counsellor trial (2020). PLoS Medicine. https://pubmed.ncbi.nlm.nih.gov/32045409/ ; Paraquat: Indian Society of Critical Care Medicine position statement (2026), https://pmc.ncbi.nlm.nih.gov/articles/PMC13585111/ and India's ban, Lancet Psychiatry comment (2026), https://pubmed.ncbi.nlm.nih.gov/43198571/ ; Knipe DW, et al. (2017). Suicide prevention through means restriction: the 2008-2011 pesticide restrictions in Sri Lanka. PLOS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC5338785/ ; Tele-MANAS: https://telemanas.mohfw.gov.in/
 - **Teen disclosure (correction to Module 14):** Stattin H, Kerr M (2000). Child Development (703 Swedish 14-year-olds). Parents' knowledge came mainly from what teens chose to tell them. This is observational research on delinquency, so it does not show that monitoring never helps.
 
 ---

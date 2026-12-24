@@ -465,7 +465,7 @@ This is the most-studied and most consistently effective component of behavioura
 - Behaviour is severe, persistent, and present across **home and school/daycare**
 - Aggression toward people or animals that doesn't respond to consistent support
 - Any behaviour that endangers your child or others
-- You feel unable to manage, or frightened of your own reactions
+- You feel unable to manage, or frightened of your own reactions. In India you can call Tele-MANAS on **14416** (free, 24 hours). In the US, call or text **988**. If you think you are about to hurt your child, hand them to someone you trust and call your emergency number (India **112**, US **911**)
 - The behaviour changed suddenly and markedly — this can signal something has happened
 - Your gut says something is wrong
 

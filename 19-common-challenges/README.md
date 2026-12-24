@@ -145,7 +145,8 @@ More parents experience this than admit it, and admitting it is the thing that k
 
 - With a baby: cot, close the door, set a timer. A crying baby in a safe cot is completely fine. **Never shake a baby** — see [Module 03](../03-newborn-0-3-months/README.md#read-this-first-when-the-crying-wont-stop)
 - With an older child: "I'm too angry to talk well. I'm going to the kitchen for two minutes and then I'm coming back." Then actually come back — that's regulation and repair demonstrated in one move
-- **If it's happening repeatedly and you can't stop it, get help.** Not because you're a bad parent, but because this is exactly what support exists for
+- **If it's happening repeatedly and you can't stop it, get help.** Not because you're a bad parent, but because this is exactly what support exists for. In India, call Tele-MANAS on **14416**: free, 24 hours, many languages. In the US, call or text **988**
+- **If you think you are about to hurt your child,** hand them to someone you trust and call your emergency number (India **112**, US **911**)
 
 ---
 
