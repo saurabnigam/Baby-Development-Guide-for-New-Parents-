@@ -260,7 +260,9 @@ The common allergens: **peanut, egg, dairy, wheat, soy, sesame, tree nuts, fish,
 2. **One new allergen at a time**, with a few days between.
 3. **Start tiny.** A quarter-teaspoon. Increase over following days if all is well.
 4. **At home, earlier in the day**, when you can watch them for a few hours and get help if needed. Not at nursery, not on holiday, not at bedtime.
-5. **Keep it in the diet** — roughly twice a week once introduced. Tolerance can be lost if a food disappears again.
+5. **Keep it in the diet** — about once or twice a week once introduced. Tolerance can be lost if a food disappears again. In a trial of nearly 2,400 children, a few months of early tastes did not lower food allergy at age 7 ([Rehbinder et al., 2026](https://pubmed.ncbi.nlm.nih.gov/43039015/)). The researchers think children may need to keep eating the food.
+
+Indian allergy specialists now also encourage early, supervised introduction ([IAP consensus, 2026](https://pubmed.ncbi.nlm.nih.gov/41685872/)). You do not need to cut these foods from your own diet while breastfeeding.
 
 **Safe forms:**
 
@@ -431,7 +433,7 @@ Many families start with dal ka paani, rice water, or thin kanji. These fill a s
 - **Pair plant iron with vitamin C.** A squeeze of lemon on the dal, mashed tomato, or a little orange or guava in the same meal helps the body absorb iron from plant foods **[B]**.
 - **No tea for babies.** Beyond the caffeine, tea's tannins block iron absorption.
 
-**Why iron gets this much space:** In India's latest national survey (NFHS-5, 2019–21), 67.1% of children aged 6–59 months were anemic, up from 58.5% in 2015–16 **[A]**. Ask your pediatrician about checking hemoglobin and whether your baby needs iron drops. Food sources are in Module 15; supplements, doses, and cautions are in Module 30. Iron treats and prevents deficiency; one large trial in Bangladesh found no development gain from iron drops given to 8-month-olds, so treat it as anemia prevention, not a brain booster **[B]**.
+**Why iron gets this much space:** About 2 in 5 Indian children aged 1–4 are anemic (40.5% in the national survey that tested blood from a vein) **[A]**. The 67.1% you may see quoted came from finger-prick tests, which read high (Module 34). Ask your pediatrician when to test your baby's iron, and whether your baby needs iron drops. Food sources are in Module 15; supplements, doses, and cautions are in Module 30. Iron treats and prevents deficiency; one large trial in Bangladesh found no development gain from iron drops given to 8-month-olds, so treat it as anemia prevention, not a brain booster **[B]**.
 
 ---
 

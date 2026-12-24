@@ -54,7 +54,7 @@ These are the ones worth knowing, because they're much starker than most people 
 
 ## Products to avoid, whatever the packaging says
 
-**Weighted blankets, weighted sleep sacks, and weighted swaddles** — the AAP says don't use them. **Inclined sleepers, sleep positioners, and cot bumpers** (including "breathable" ones). **Hammock-style sleepers.**
+**Weighted blankets, weighted sleep sacks, and weighted swaddles** — the AAP says don't use them. **Inclined sleepers, sleep positioners, and cot bumpers** (including "breathable" ones). **Hammock-style sleepers.** **Baby loungers, nests, and pillow-style props** — US safety regulators have linked these cushions to baby deaths. They are not for naps, and they never go inside the cot.
 
 Several of these categories have been recalled after infant deaths. The test is simple: **if a product adds something to the sleep surface or changes your baby's position, the answer is no.**
 
@@ -116,7 +116,7 @@ Pediatrician Dr. Harvey Karp (*The Happiest Baby on the Block*) popularized the 
 | :--- | :--- | :--- |
 | **1. Swaddle** | Snug wrapping provides boundaries, dampening the startling Moro reflex. | **Stop immediately when rolling starts:** The moment your baby shows any attempt to roll (~8–12 weeks), swaddling must stop completely. Hands must be free. Never use weighted swaddles. |
 | **2. Side or Stomach** | Holding baby on their side or tummy across your forearm activates the calming reflex. | **ONLY while held awake in an adult's arms:** Side/stomach positioning is **never safe in a cot or bassinet**. Sleep must ALWAYS be exclusively on the back on a flat, firm surface. |
-| **3. Shush** | White noise mimics the rushing sound of blood through the uterine arteries. | Keep sound machines $\le 65\text{ dB}$, placed at least 7 feet (2 metres) away from the baby's ears. |
+| **3. Shush** | White noise mimics the rushing sound of blood through the uterine arteries. | As far away, as quiet and as short as you can. Across the room, about 7 feet (2 metres) from the cot, is practical. Never in or on the cot. In [one test](https://pubmed.ncbi.nlm.nih.gov/24590753/), all 14 sleep machines at full volume were louder at 30 cm than the limit for hospital nurseries. |
 | **4. Swing** | Gentle, rhythmic bobbing mimics uterine motion when the parent walked. | Support the heavy newborn head at all times. Never shake, jar, or use aggressive movement. |
 | **5. Suck** | Non-nutritive sucking releases oxytocin and lowers infant heart rate. | Offer a clean dummy/pacifier. If breastfeeding, you may wait 3–4 weeks until latch is established, though early pacifier use has no proven harm once feeding is progressing. |
 
@@ -292,6 +292,15 @@ At this stage the best "toys" are faces, voices, textures, and movement.
 
 **Breast milk or iron-fortified formula is the whole diet.** Nothing else — no water, no juice, no solids — unless your doctor specifically says otherwise.
 
+### If you use formula: check for recalls, and know one rare danger sign
+
+In 2025 and 2026, two US brands of powdered formula were linked to **infant botulism**, a rare illness that weakens a baby's muscles: ByHeart (48 babies) and Nara Organics (4 babies). All 52 babies went to hospital. None died. ([CDC, 2025](https://www.cdc.gov/botulism/outbreaks-investigations/infant-formula-nov-2025/index.html) · [CDC, 2026](https://www.cdc.gov/botulism/outbreaks-investigations/infant-formula-june-2026/index.html)) News reports also describe recalls in many countries of batches with a different toxin, one that causes sudden vomiting.
+
+- **Keep the tin until it is empty**, so you have the brand and batch number. Check them on the maker's website and with your food regulator (FSSAI in India).
+- **Take extra care with tins bought abroad or from resellers.** A recall notice may never reach you.
+- **If your tin is recalled,** stop using it and switch brand. Don't water down what you have left, and don't make your own formula. If a doctor prescribed that formula, call them first.
+- **Get medical help right away** if your baby is constipated and also feeds poorly, has trouble swallowing, or can no longer hold up their head as before. Signs can take several weeks to appear.
+
 ### Vitamin D — this one applies to nearly everyone
 
 **400 IU (10 micrograms) per day, from the first days, for every baby** up to age one.
@@ -304,11 +313,13 @@ If you're breastfeeding or mixed feeding, your baby needs drops. This is easy to
 
 Formula contains iron, so formula-fed babies are covered.
 
-For breastfed and mixed-fed babies, AAP recommends **1 mg per kg per day of oral iron starting at 4 months**, continuing until iron-rich solids are established. Babies who were premature, small at birth, or had complications may need iron earlier — sometimes in the first month.
+For babies fed only breast milk, the AAP's 2026 report advises **1 mg of iron per kg per day by 4 months**, continuing until iron-rich solids are established. It accepts that some families may prefer to wait until 6 months, when those foods start. If your baby has both breast milk and formula, ask your doctor. Babies who were premature, small at birth, or had complications may need iron much earlier — sometimes in the first month.
 
-> **An honest note.** This particular recommendation is not unanimous. When AAP published it, its own Section on Breastfeeding formally objected, arguing the evidence for universal supplementation of healthy breastfed babies wasn't strong enough. That disagreement is still live.
+> **An honest note.** This recommendation is not unanimous. When the AAP first made it in 2010, its own Section on Breastfeeding formally objected, arguing the evidence for giving iron to every healthy breastfed baby wasn't strong enough. A European expert group found too little evidence to advise it for all healthy babies of normal birth weight. The 2026 report leaves room for this: it accepts waiting until 6 months.
 >
-> **What that means for you:** don't self-prescribe iron, and don't feel you must. **Ask at the 4-month visit** and decide with your doctor based on your baby. Separately, AAP recommends screening everyone for iron deficiency at 12 months. ([Baker & Greer, 2010](https://pubmed.ncbi.nlm.nih.gov/20923825/))
+> **What that means for you:** don't self-prescribe iron, and don't feel you must. **Ask at the 4-month visit** and decide with your doctor based on your baby.
+>
+> **Testing has changed too.** The old advice was one haemoglobin test for everyone at 12 months. The 2026 report asks for a blood count plus ferritin (stored iron): at 9–12 months if your baby is fed mainly breast milk, or at 15–18 months if fed mainly formula. ([AAP, 2026](https://pubmed.ncbi.nlm.nih.gov/42324084/). We could read only its summary. The doses and ages are as quoted in [a 2026 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13806287/).)
 
 ### What to expect
 
@@ -328,7 +339,7 @@ For breastfed and mixed-fed babies, AAP recommends **1 mg per kg per day of oral
 
 Parental mental health is a developmental factor, not a side issue. Untreated depression makes it genuinely harder to do the responsive back-and-forth that builds a baby's brain — and it is very treatable.
 
-**This is common.** Somewhere around **11–18% of women report postpartum depressive symptoms.** Partners get it too.
+**This is common.** The figure most often quoted is **11–18% of women.** In India, two pooled analyses put it higher, at [22%](https://pubmed.ncbi.nlm.nih.gov/29147043/) and [23.5%](https://pubmed.ncbi.nlm.nih.gov/41736649/). Partners get it too.
 
 **Your baby's doctor should be asking you about it.** AAP recommends screening parents for depression at the **1, 2, 4, and 6-month** visits. If nobody asks, say something anyway. ([Earls et al., 2019](https://www.aap.org/en/patient-care/perinatal-mental-health-and-social-support/))
 
@@ -457,7 +468,7 @@ For full sample days at every age, from newborn to teen, see Module 32.
 2. **Running an enrichment program for a 3-week-old.** Black-and-white cards are fine for a few minutes, but a newborn's developmental to-do list is: feed, feel safe, sleep, look at your face. That's the whole list.
 3. **Filling every calm-alert moment.** Quiet staring at the ceiling fan is your baby processing. Boredom does not exist at 8 weeks; downtime is when consolidation happens.
 4. **Worrying about spoiling.** You cannot spoil a young baby with warmth. Fast, warm responses in the early months build the security that makes independence possible later [A]. The evidence is less uniform later in the first year: a trial of gentle sleep training at 8 to 10 months found no harm to attachment at age 5 (Module 16). Treat quick, warm response as your strong default, not a rule you break by sometimes pausing.
-5. **Skipping your own postpartum check.** About 1 in 5 mothers (22% in a pooled analysis of Indian studies) and about 1 in 10 fathers experience postpartum depression [A]. Treatment reliably helps you. It helps your baby too, though less than people assume, and most when it also works on the parent-baby relationship [B]. Your own health is reason enough to get checked.
+5. **Skipping your own postpartum check.** More than 1 in 5 mothers (22–24% in pooled analyses of Indian studies) and about 1 in 10 fathers experience postpartum depression [A]. Treatment reliably helps you. It helps your baby too, though less than people assume, and most when it also works on the parent-baby relationship [B]. Your own health is reason enough to get checked.
 
 ---
 
@@ -487,7 +498,7 @@ Every link checked on 2026-08-06.
 
 **Feeding**
 - AAP — [Vitamin and Iron Supplements for Babies](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx)
-- Baker, R. D., & Greer, F. R. (2010). *Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children (0–3 Years).* Pediatrics, 126(5), 1040–1050. [PubMed](https://pubmed.ncbi.nlm.nih.gov/20923825/)
+- Baker, R. D., & Greer, F. R. (2010). *Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children (0–3 Years).* Pediatrics, 126(5), 1040–1050. Replaced in 2026 by [Powers et al.](https://pubmed.ncbi.nlm.nih.gov/42324084/) [PubMed](https://pubmed.ncbi.nlm.nih.gov/20923825/)
 
 **Parent mental health**
 - AAP — [Perinatal Mental Health and Social Support](https://www.aap.org/en/patient-care/perinatal-mental-health-and-social-support/) (Earls et al., 2019 policy statement)
