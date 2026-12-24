@@ -7,7 +7,7 @@
 ## Key Takeaways
 
 - **Screening is cheap; waiting is expensive.** A 20-item questionnaire costs you ten minutes. A missed year of early help is a year of the fastest-growing period used without support (judgment). A positive screen is a reason to look closer. It is not a diagnosis.
-- **Follow a schedule, not a mood.** Developmental checks at every visit, a formal screen at 9–12, 18–24 months and school entry, and an autism screen (M-CHAT-R/F) at 18 and 24 months. India has its own validated tools and a free public pathway (RBSK and District Early Intervention Centres).
+- **Follow a schedule, not a mood.** Developmental checks at every visit, plus six set checkpoints: 9–12 months, 18 months, 24 months, 30 months, 3 years and school entry. The 18- and 24-month ones include an autism screen (M-CHAT-R/F). India has its own validated tools and a free public pathway (RBSK and District Early Intervention Centres).
 - **Autism help can start before the label.** Indian and US guidelines both say intervention should begin as soon as a concern is clear. One well-supported approach is coaching parents in everyday interaction. A UK trial found lower symptom severity about six years later, and a version has been tried in India. More hours is not proven to be better.
 - **Vaccines do not cause autism. The 2025 paracetamol (Tylenol) headlines were not backed by the strongest studies.** Sibling-comparison studies of millions of children find no link.
 - **ADHD, dyslexia and speech delay have clear referral points and first-line treatments.** Parent training comes before medicine for 4–5-year-olds. Omega-3 capsules do not treat ADHD. Phonics-based teaching is the dyslexia treatment with the best trial evidence.
@@ -56,7 +56,7 @@ Two words first. **Surveillance** is the doctor asking about and watching develo
 | 9 months (IAP: 9–12) | Formal developmental screen | ASQ-3, Trivandrum Developmental Screening Chart (TDSC) | AAP; IAP 2022 |
 | 18 months | Developmental screen **and** autism screen | ASQ-3 or TDSC; **M-CHAT-R/F** | AAP; IAP 2022 |
 | 24 months | Autism screen | **M-CHAT-R/F** | AAP |
-Rebuild the table as "Age | Ask for | Which guideline" with six rows. 9–12 m: developmental screen (AAP 9 m; IAP 9–12 m). 18 m: developmental screen + M-CHAT-R/F (both). 24 m: M-CHAT-R/F (AAP; IAP 18–24 m). 30 m: developmental screen (AAP). 3 y: autism re-screen if the earlier one was negative (IAP). School entry: developmental screen + vision + hearing (IAP). Keep the high-risk row. Make the Key Takeaways and the Action Plan list the same six checkpoints.
+| 30 months | Developmental screen (the IAP places this one at 18–24 months) | ASQ-3 or TDSC | AAP |
 | 3 years | Repeat autism screen if the earlier one was negative (IAP) | Clinician's choice | IAP 2022 |
 | School entry | Developmental screen; vision and hearing check | Clinician's choice | IAP 2022 |
 | High-risk babies (preterm, NICU stay, low birth weight) | Screen every 6 months to 24 months, then yearly to age 5 | As above, using corrected age to 24 months (Module 02) | IAP 2022 |
@@ -105,7 +105,7 @@ The Indian study counted seven conditions in children under 6: vision impairment
 
 | By this age | Watch for (social communication) |
 |-------------|----------------------------------|
-| 9 months | Does not respond to name; few facial expressions (happy, sad, angry, surprised) |. Move 'Avoids or does not keep eye contact' into the 'Any age' row.
+| 9 months | Does not respond to name; few facial expressions (happy, sad, angry, surprised) |
 | 12 months | Does not play simple back-and-forth games like pat-a-cake; few or no gestures (no waving bye-bye) |
 | 15 months | Does not share interests with you |
 | 18 months | Does not point to show you something interesting |
@@ -113,7 +113,7 @@ The Indian study counted seven conditions in children under 6: vision impairment
 | 3 years | Does not notice other children or join them in play |
 | 4 years | Does not pretend to be someone else (teacher, superhero) in play |
 | 5 years | Does not sing, dance, or act for you |
-| **Any age** | **Loss of words, babble, or social skills the child once had. Act the same week.** |
+| **Any age** | Avoids or does not keep eye contact. **Loss of words, babble, or social skills the child once had: act the same week.** |
 
 Also watch for repetitive play (lining up, spinning), strong upset at small changes, and unusual reactions to sounds, textures or lights. (Your age modules list these as red flags; this table gathers them.)
 
@@ -232,7 +232,9 @@ Omega-3 "focus" supplements are heavily marketed to Indian parents. A 2023 Cochr
 
 ### The scene
 
-Close the scene: "Kabir has about 18 words across both languages at his second birthday. The usual late-talker line is fewer than 50 words and no two-word phrases by 24 months (ASHA). So his parents book a hearing test and a speech-language evaluation now. They use Module 26's toolkit every day while they wait, and they keep speaking Kannada." Add "fewer than 50 words (all languages counted) at 24 months" to the first row of the referral table. Cite https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/ in Research Notes. The neighbour's daughter, same age, "speaks full sentences in English". His parents panic.
+Kabir is 2. His parents count 10 words in Kannada and 8 in English. The neighbour's daughter, same age, "speaks full sentences in English". His parents panic.
+
+Then they do the count properly. Kabir has about 18 words across both languages at his second birthday. The usual late-talker line is fewer than 50 words and no two-word phrases by 24 months (ASHA). So his parents book a hearing test and a speech-language evaluation now. They use Module 26's toolkit every day while they wait, and they keep speaking Kannada.
 
 **Rule 1: count across languages.** A bilingual child's vocabulary is split. Add both lists (minus the words that mean the same thing) before comparing. Bilingualism does not cause language delay (Module 20 FAQ, Module 26). Do not drop the home language on anyone's advice.
 
@@ -242,7 +244,7 @@ Close the scene: "Kabir has about 18 words across both languages at his second b
 
 | Sign | Action |
 |------|--------|
-| No babbling by 9–10 months; no words by 16 months; no two-word phrases by 24 months; strangers cannot understand the child at 4 (Module 26) | Speech-language evaluation **and** a formal hearing test |
+| No babbling by 9–10 months; no words by 16 months; fewer than 50 words (all languages counted) or no two-word phrases by 24 months; strangers cannot understand the child at 4 (Module 26) | Speech-language evaluation **and** a formal hearing test |
 | Poor understanding of simple words or instructions, or few gestures, at any age | Evaluate now; these predict persistent delay |
 | Any loss of words or babble | Same week: pediatrician, hearing test, autism screen |
 | Delay in **both** languages of a bilingual child | Evaluate; this is not a bilingualism effect |
@@ -298,7 +300,7 @@ What this means for you:
 
 ### Treatment that works, and treatment that does not
 
-A meta-analysis of 22 randomised trials in children and teens with reading disabilities found that **phonics instruction** (explicit, systematic teaching of how letters map to sounds). The trials were in alphabetic languages such as English and German. Teaching akshara the same explicit way is reasonable but has not been tested in trials. was the only approach with statistically confirmed benefit for reading and spelling [A]. Coloured overlays or lenses, auditory training, motor exercises and medical treatments did not reach significance. Look for a remedial educator or special educator who teaches this way, and ask how progress will be measured.
+A meta-analysis of 22 randomised trials in children and teens with reading disabilities found that **phonics instruction** (explicit, systematic teaching of how letters map to sounds) was the only approach with statistically confirmed benefit for reading and spelling [A]. The trials were in alphabetic languages such as English and German. Teaching akshara the same explicit way is reasonable but has not been tested in trials. Coloured overlays or lenses, auditory training, motor exercises and medical treatments did not reach significance. Look for a remedial educator or special educator who teaches this way, and ask how progress will be measured.
 
 ### Formal assessment
 
@@ -389,7 +391,7 @@ What to do:
 ### What it costs
 
 - **Public route:** RBSK screening and treatment are free. DEICs and government hospitals are the cheapest route to a full evaluation and a certificate, but waiting lists can be long.
-- **Private route:** If you cannot verify a rupee range from 2–3 published fee pages (for example, government medical college or NIMHANS fee schedules), stay number-free but make the section usable. Name the lowest-cost route: RBSK screening and treatment and DEIC services are free, and the government disability board is the cheapest route to a certificate. Name what drives private cost: number of sessions, number of standardised tests, a school observation, and the written report. Add the script: "Please give me a written quote for the full assessment, including the report, and list the tests included." Cross-reference Module 02's US range. A full psychological or developmental assessment is a multi-session, multi-test process. Ask for an itemised written quote before starting. You can use the private route for speed and the public route for certification.
+- **Private route:** fees vary widely by city and professional, so ask before you book. What drives the price: the number of sessions, the number of standardised tests, a school observation, and the written report. A full psychological or developmental assessment is a multi-session, multi-test process. Say: "Please give me a written quote for the full assessment, including the report, and list the tests included." You can use the private route for speed and the public route for certification.
 
 ### What to ask before you book
 
@@ -451,9 +453,9 @@ What to do:
 - **M-CHAT-R/F.** Robins et al. 2014, *Pediatrics*, N = 16,071 validation: https://pubmed.ncbi.nlm.nih.gov/24366990/ ; scoring algorithm and free download: https://mchatscreen.com/
 - **Autism: signs, numbers, guidance.** AAP clinical report (Hyman et al. 2020): https://pubmed.ncbi.nlm.nih.gov/31843864/ ; CDC signs: https://www.cdc.gov/autism/signs-symptoms/index.html ; CDC prevalence (1 in 31): https://www.cdc.gov/autism/data-research/index.html ; Arora et al. 2018, *PLoS Medicine*, India five-region study: https://pubmed.ncbi.nlm.nih.gov/30040859/ ; Loomes et al. 2017, sex ratio meta-analysis: https://pubmed.ncbi.nlm.nih.gov/28545751/ ; IAP 2017 autism consensus: https://pubmed.ncbi.nlm.nih.gov/28368272/ ; INDT-ASD validation (Juneja et al. 2014): https://pubmed.ncbi.nlm.nih.gov/24953575/
 - **Autism intervention.** PACT long-term follow-up (Pickles et al. 2016, *Lancet*): https://pubmed.ncbi.nlm.nih.gov/27793431/ ; PASS trial, Goa and Rawalpindi (Rahman et al. 2016, *Lancet Psychiatry*; small feasibility trial): https://pubmed.ncbi.nlm.nih.gov/26704571/ ; intervention amount meta-analysis (Sandbank et al. 2024, *JAMA Pediatrics*): https://pubmed.ncbi.nlm.nih.gov/38913359/
-- **Myths.** MMR (Hviid et al. 2019, *Ann Intern Med*): https://pubmed.ncbi.nlm.nih.gov/30831578/ ; prenatal paracetamol sibling analysis (Ahlqvist et al. 2024, *JAMA*): https://jamanetwork.com/journals/jama/fullarticle/2817406 ; Hong Kong sibling study (Luo et al. 2026, *JAMA Internal Medicine*), Hong Kong sibling study (Luo et al. 2026, *JAMA Internal Medicine*): https://pubmed.ncbi.nlm.nih.gov/42371637/ ; HHS announcement, 22 September 2025: https://www.hhs.gov/press-room/hhs-trump-kennedy-autism-initiatives-leucovorin-tylenol-research-2025.html ; PUFA and ADHD meta-analysis (Huang & Kam 2026): https://pubmed.ncbi.nlm.nih.gov/42776218/ ; umbrella review (Talib et al. 2024): https://pubmed.ncbi.nlm.nih.gov/38689430/ ; AAP leucovorin FAQ: https://www.aap.org/en/patient-care/autism/use-of-leucovorin-in-autistic-pediatric-patients/frequently-asked-questions-faqs-for-pediatricians-and-other-prescribing-pediatric-clinicians/ ; maternal diabetes sibling study (Chan et al. 2024, *Nature Medicine*): https://doi.org/10.1038/s41591-024-02917-8
+- **Myths.** MMR (Hviid et al. 2019, *Ann Intern Med*): https://pubmed.ncbi.nlm.nih.gov/30831578/ ; prenatal paracetamol sibling analysis (Ahlqvist et al. 2024, *JAMA*): https://jamanetwork.com/journals/jama/fullarticle/2817406 ; Hong Kong sibling study (Luo et al. 2026, *JAMA Internal Medicine*): https://pubmed.ncbi.nlm.nih.gov/42371637/ ; HHS announcement, 22 September 2025: https://www.hhs.gov/press-room/hhs-trump-kennedy-autism-initiatives-leucovorin-tylenol-research-2025.html ; PUFA and ADHD meta-analysis (Huang & Kam 2026): https://pubmed.ncbi.nlm.nih.gov/42776218/ ; umbrella review (Talib et al. 2024): https://pubmed.ncbi.nlm.nih.gov/38689430/ ; AAP leucovorin FAQ: https://www.aap.org/en/patient-care/autism/use-of-leucovorin-in-autistic-pediatric-patients/frequently-asked-questions-faqs-for-pediatricians-and-other-prescribing-pediatric-clinicians/ ; maternal diabetes sibling study (Chan et al. 2024, *Nature Medicine*): https://doi.org/10.1038/s41591-024-02917-8
 - **ADHD.** AAP 2019 guideline (Wolraich et al.): https://pubmed.ncbi.nlm.nih.gov/31570648/ ; IAP 2017 ADHD consensus: https://pubmed.ncbi.nlm.nih.gov/28368271/ ; DSM-5 criteria (Epstein & Loren 2013): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3667245/ ; CDC diagnosis page: https://www.cdc.gov/adhd/diagnosis/index.html ; relative age (Layton et al. 2018, *NEJM*): https://pubmed.ncbi.nlm.nih.gov/30485780/ ; worldwide prevalence (Polanczyk et al. 2015): https://pubmed.ncbi.nlm.nih.gov/25649325/ ; omega-3 Cochrane review (Gillies et al. 2023; high-certainty null): https://pubmed.ncbi.nlm.nih.gov/37058600/
-- **Speech and stuttering.** Late-talker predictors meta-analysis (Fisher 2017, *JSLHR*): https://pubmed.ncbi.nlm.nih.gov/28915512/ ; stuttering natural history (Reilly et al. 2013, *Pediatrics*): https://pubmed.ncbi.nlm.nih.gov/23979093/ ; ASHA childhood fluency disorders: https://www.asha.org/practice-portal/clinical-topics/childhood-fluency-disorders/
+- **Speech and stuttering.** ASHA, late language emergence (fewer than 50 words and no two-word combinations by 24 months): https://www.asha.org/practice-portal/clinical-topics/late-language-emergence/ ; late-talker predictors meta-analysis (Fisher 2017, *JSLHR*): https://pubmed.ncbi.nlm.nih.gov/28915512/ ; stuttering natural history (Reilly et al. 2013, *Pediatrics*): https://pubmed.ncbi.nlm.nih.gov/23979093/ ; ASHA childhood fluency disorders: https://www.asha.org/practice-portal/clinical-topics/childhood-fluency-disorders/
 - **Dyslexia.** Family-risk meta-analysis (Snowling & Melby-Lervåg 2016, *Psychological Bulletin*): https://pubmed.ncbi.nlm.nih.gov/26727308/ ; Kannada akshara (Nag 2007): https://doi.org/10.1111/j.1467-9817.2006.00329.x ; treatment meta-analysis of RCTs (Galuschka et al. 2014, *PLoS One*): https://pubmed.ncbi.nlm.nih.gov/24587110/
 - **Indian law and services.** RPwD Act 2016, Section 17: https://indiankanoon.org/doc/199455966/ ; CBSE 2019 concessions circular: https://www.cbse.gov.in/cbsenew/documents//CWSN%20April%202019.pdf ; DEIC operational guidelines (MoHFW 2014): https://cfw.ap.nic.in/pdf/DEIC%20Operation%20Guidelins..pdf ; RBSK: https://nhm.gov.in/index4.php?lang=1&level=0&linkid=499&lid=773 ; UDID: https://depwd.gov.in/en/unique-disability-id-udid/
 - **Giftedness.** SMPY (Lubinski & Benbow 2006): https://journals.sagepub.com/doi/10.1111/j.1745-6916.2006.00019.x ; acceleration (Rogers 2015, *A Nation Empowered*, Vol. 2, ch. 2): https://ncrge.uconn.edu/wp-content/uploads/sites/982/2022/12/ch2-A-Nation-Empowered-Vol2-2.pdf
@@ -464,7 +466,7 @@ What to do:
 
 ## 5-Minute Action Plan
 
-Open your phone calendar now. Put in three entries: the next well-child visit with the note "ask for developmental screen + M-CHAT-R/F" (at 18 and 24 months) or "ask for developmental screen" (at 9–12 months, 30 months, and school entry); a reminder the week before to fill in the free CDC milestone checklist for your child's age; and a note of the nearest District Early Intervention Centre, so that if a flag ever appears you know where to go without searching in a worried moment.
+Open your phone calendar now. Put in three entries: the next well-child visit with the note "ask for developmental screen + M-CHAT-R/F" (at 18 and 24 months), "ask for developmental screen" (at 9–12 months, 30 months and school entry), or "ask whether to repeat the autism screen" (at 3 years); a reminder the week before to fill in the free CDC milestone checklist for your child's age; and a note of the nearest District Early Intervention Centre, so that if a flag ever appears you know where to go without searching in a worried moment.
 
 ---
 

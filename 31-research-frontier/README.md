@@ -77,7 +77,7 @@ There is also a quiet statistical fact behind Meera and Arjun's question: childr
 
 A small everyday comparison first. Two Indian families put the same effort into "brain development". Family A spends it on flashcards, an app subscription, and a weekend class. Family B checks the salt packet, asks for an anemia screen, stops applying kajal to the baby, and reads and chats with their daughter every day. The research below predicts Family B does more for their child's cognition, at a fraction of the cost.
 
-**How to read the table.** "SD" means standard deviation. On an IQ scale, 1 SD = 15 points, so 0.2 SD is about 3 IQ points. Effects on vocabulary or reading are not IQ effects; they are listed as measured. Grades: **[A]** strong, **[B]** good, **[C]** mixed or observational, **[D]** preliminary.
+**How to read the table.** "SD" means standard deviation. On an IQ scale, 1 SD = 15 points, so 0.2 SD is about 3 IQ points. Effects on vocabulary or reading are not IQ effects; they are listed as measured. The letters d, g and SMD are all effect sizes in SD units: about 0.2 is small, 0.5 is medium, 0.8 is large. "Publication bias" means studies with exciting results get published more often, which inflates averages. An "active control group" does some other activity, which rules out the effect of simply getting attention. Grades: **[A]** strong, **[B]** good, **[C]** mixed or observational, **[D]** preliminary.
 
 ### Remove constraints
 
@@ -88,7 +88,7 @@ A small everyday comparison first. Two Indian families put the same effort into 
 | **Lead: treating after exposure** | A drug that pulls lead out of the blood (succimer) lowered blood lead in 780 toddlers with levels of 20-44 µg/dL, but did **not** improve IQ or behaviour over 36 months of follow-up. | [B] null | Prevention is the main fix for brain effects. Chelation is still used for very high levels; your pediatrician decides |
 | **Iron syrup for all infants, not only deficient ones** | In the BRISC trial in rural Bangladesh, where anemia was common (3,300 8-month-olds), 3 months of iron syrup had no effect on Bayley cognitive scores (difference −0.30 points), though it did reduce anemia. | [B] null | Prevents anemia; not an IQ booster |
 | **Delayed cord clamping** | Swedish trial: better fine-motor and social scores at age 4, especially in boys, with **no IQ difference**. At age 10, no effect on ADHD symptoms. WHO recommends clamping no earlier than 1 minute for babies who do not need resuscitation. | [B] | Free: put it in the birth plan |
-| **Cleaner air** | Each 1 µg/m³ of PM2.5 was linked to 0.27 fewer IQ points (6 studies, 4,860 children, observational). One trial of HEPA purifiers in pregnancy found +2.5 IQ points at age 4, but the confidence interval crossed zero. | [B] association; [C] intervention | Low to moderate |
+| **Cleaner air** | Each 1 µg/m³ of PM2.5 was linked to 0.27 fewer IQ points (6 studies, 4,860 children, observational). One trial of HEPA purifiers in pregnancy found +2.5 IQ points at age 4, but that result could be chance. | [B] association; [C] intervention | Low to moderate |
 
 ### Enrich
 
@@ -97,12 +97,12 @@ A small everyday comparison first. Two Indian families put the same effort into 
 | **Years of schooling** | Each extra year of education raises IQ by about 1-5 points. The finding comes from 42 datasets and over 600,000 people, with three quasi-experimental designs, and the gain lasts into old age. | [A] | Public or school fees |
 | **Moving to a better-resourced home** | In Sweden, siblings adopted into higher-SES homes scored 4.41 IQ points higher at 18 than siblings raised by birth parents (3.18 in a larger half-sibling sample). Each unit of rearing-parent education added 1.71 points. | [A] | Not a lever to pull, but proof that environment moves IQ |
 | **Home-visit stimulation (Jamaica, Reach Up)** | In a trial of about 130 stunted Jamaican toddlers randomized to four groups, those given 2 years of weekly play-coaching visits earned 25% more at age 22 and had 43% higher hourly wages at 31. This comes from one small cohort of very poor, stunted children and has not been replicated; effects in a well-nourished child are likely smaller. Across 18 trials of the Reach Up program in several countries, cognitive d = 0.49. | [B] original trial; [A] meta-analysis | Low: a trained visitor |
-| **India trial: nutrition plus responsive parenting** | "Rural India cluster trial: trained local women volunteers made fortnightly home visits for 2 years, linked to the local Anganwadi.": cognitive d = 0.31 and mother-child interaction d = 0.40 at 24 months. One trial, not yet replicated. | [B] | Low |
+| **India trial: nutrition plus responsive parenting** | A cluster trial in rural India. Trained local women volunteers made fortnightly home visits for 2 years, linked to the local Anganwadi. At 24 months, cognitive d = 0.31 and mother-child interaction d = 0.40. One trial, not yet replicated. | [B] | Low |
 | **Shared picture-book reading** | 19 trials: expressive language d = 0.41, receptive d = 0.26. Too few sessions had little effect. | [A] | A library card |
 | **Dialogic reading** (asking questions, expanding answers) | A 2026 meta-analysis reports an overall effect of about g = 0.19 on reading literacy. The effect was smaller when the comparison group also did ordinary shared reading. The exact figure was checked only through secondary sources. | [A] direction; exact size unverified | Free |
 | **Conversational turns / parentese coaching** | A trial of 71 families found that coaching parents raised back-and-forth talk and later vocabulary, with gains lasting to 30 months. Separately, turns at 18-24 months explained 14-27% of the variation in IQ and vocabulary 10 years later (correlational). | [B] trial; [C] long-term link | Free |
 | **Active play** | 31 trials in children aged 2-6: inhibitory control SMD 0.42, working memory 0.30. Effects were largest for game-based, thinking-heavy play. | [A] | Free |
-Relabel as "Spatial training" and add: "Pooled training studies of many kinds and ages. Blocks and puzzles are the home version, not what was tested." The gain lasts and transfers to *other spatial tasks*. | [A] | Low |
+| **Spatial training** | 217 pooled training studies of many kinds and ages: g = 0.47. Blocks and puzzles are the home version, not what was tested. The gain lasts and transfers to *other spatial tasks*. | [A] | Low |
 | **Montessori (public, US)** | First national lottery-based trial (588 children): higher end-of-kindergarten reading (g = 0.297) and executive function (g = 0.250), and over three years it cost districts $13,127 less per child. Later-grade results are not yet published. | [B] | Varies |
 | **Breastfeeding** | The PROBIT trial (17,046 breastfed infants in Belarus) randomized hospitals to *promote* longer, exclusive breastfeeding. At 6.5, verbal IQ was 7.5 points higher; full-scale IQ was 5.9 points higher, but that estimate's uncertainty range included zero. By 16, only +1.4 verbal points remained, with no difference in overall cognition. Sibling comparisons in another dataset found no cognitive advantage. | [B] | Free, but not a reason for guilt |
 
@@ -110,34 +110,34 @@ Relabel as "Spatial training" and add: "Pooled training studies of many kinds an
 
 | Lever | What was found | Grade |
 |-------|----------------|-------|
-| **Unconditional cash** (Baby's First Years, $333/month) | Infant brain-activity (EEG) differences at 12 months did not survive correction for multiple comparisons. At age 4, no effect on language, executive function, social-emotional outcomes, or the main EEG measure. | [B] null for cognition |
+| **Unconditional cash** (Baby's First Years, $333/month) | Infant brain-activity (EEG) differences at 12 months stopped looking real once the statisticians allowed for testing many things at once. At age 4, no effect on language, executive function, social-emotional outcomes, or the main EEG measure. | [B] null for cognition |
 | **Perry Preschool / Abecedarian** | Updated benefit-cost ratios are 6.0 and 5.2. But each study had only about 110-125 children, and the IQ gains faded. The payoff came through adult life outcomes, not IQ. | [D] for generalising |
-| **Tennessee state pre-K** | A randomized study of 2,990 children: by 6th grade, Extend 'How to read the table': "d, g and SMD are all effect sizes in SD units. About 0.2 is small, 0.5 medium, 0.8 large. 'Publication bias' means studies with exciting results get published more often, which inflates averages. An 'active control group' does some other activity, which rules out the effect of simply getting attention." Replace "ITT −0.178" with "0.18 SD lower in maths". Replace "confidence interval crossed zero" with "could be chance". Replace "did not survive correction for multiple comparisons" with "stopped looking real once the statisticians allowed for testing many things at once". Replace "ρ = .24-.30" with "a modest correlation (about 0.24-0.30)". Add a 'Size in plain words' column (large / medium / small / none) to each ledger table. and had more discipline incidents and special-education plans. | [B] negative |
+| **Tennessee state pre-K** | A randomized study of 2,990 children: by 6th grade, the pre-K group scored about 0.18 SD *lower* in maths and had more discipline incidents and special-education plans. | [B] negative |
 | **Maternal choline** (trial doses of 930 vs 480 mg/day; not a recommendation — discuss intake with your obstetrician) | One trial of 26 women found faster infant processing. A larger trial (140) found nothing, and a 2025 systematic review says the evidence is "insufficient to support or refute". | [C] |
 | **Prenatal DHA** | 21 randomized trials: no benefit on IQ, attention, language, or executive function; only birth weight rose (about 72 g). One other recent meta-analysis reported a small language benefit, so read this as 'no reliable brain benefit'. | [A] null for IQ |
 | **Music, chess, working-memory "brain training"** | With proper active control groups, transfer to general cognition is near zero. | [A] null |
 | **Growth-mindset interventions** | Small average effect (d = 0.05) that was no longer significant after correcting for publication bias, and null (d = 0.02) in the 6 highest-quality studies. Grade gains appeared mainly for lower achievers, and were larger in schools whose peer culture supported taking on challenges. | [A] |
 
-**The fade-out rule.** Most early "IQ boosts" shrink. A 2024 review of 86 randomized interventions found cognitive effects fell from 0.40 SD at the end of the program to 0.22 SD after 6-12 months and 0.16 SD after 1-2 years **[A]**. The durable effects in this module come from lasting changes in environment, such as extra years of school or adoption into a new home. Our reading: a home that keeps talking and a school that keeps teaching is more likely to hold gains than a one-time burst. A one-time burst does not last. This is why this book keeps saying "daily, for years".
+**The fade-out rule.** Most early "IQ boosts" shrink. A 2024 review of 86 randomized interventions found cognitive effects fell from 0.40 SD at the end of the program to 0.22 SD after 6-12 months and 0.16 SD after 1-2 years **[A]**. The durable effects in this module come from lasting changes in environment, such as extra years of school or adoption into a new home. Our reading: a home that keeps talking and a school that keeps teaching is more likely to hold gains than a one-time burst. This is why this book keeps saying "daily, for years".
 
 ---
 
-Retitle to "## What Newer Evidence Changed: Classics Revised" and put the year of the key study in each row.
+## What Newer Evidence Changed: Classics Revised
 
 Think of a parent who read the popular books of the 2000s: praise effort, drill the brain, count the words, "EQ matters more than IQ". Here is what newer evidence did to each idea.
 
 | Idea | The popular version | What the evidence shows now |
 |------|---------------------|-----------------------------|
 | **Growth mindset** | Teaching "the brain is a muscle" transforms achievement | Two 2023 meta-analyses disagree on how to read the data. One finds a small average (d = 0.05) that loses significance after correcting for publication bias. The other finds d = 0.14 in targeted, well-delivered programs. The largest trial (12,490 US 9th graders) found +0.10 GPA points for lower achievers only. **[A]** Small, and depends on the school's culture. |
-| **Grit** | A distinct trait that predicts success | 88 samples (66,807 people): grit is only moderately linked to performance and overlaps heavily with conscientiousness. **[A]** |
-| **Deliberate practice** | 10,000 hours makes an expert | Practice explained 26% of performance differences in games and 21% in music, but only 4% in education (raw figures). **[A]** |
+| **Grit** | A distinct trait that predicts success | A 2017 meta-analysis of 88 samples (66,807 people): grit is only moderately linked to performance and overlaps heavily with conscientiousness. **[A]** |
+| **Deliberate practice** | 10,000 hours makes an expert | In a 2014 meta-analysis, practice explained 26% of performance differences in games and 21% in music, but only 4% in education (raw figures). **[A]** |
 | **Far transfer** | Chess, music, and brain apps raise general IQ | Near zero with active controls (Sala & Gobet 2017, 2020, 2023). **[A]** Do them for the skill and the joy. |
 | **Bloom's 2 sigma** | 1:1 tutoring lifts students 2 SD | A 2020 meta-analysis of randomized tutoring trials found a pooled 0.37 SD. That is large for education, but about one-fifth of "two sigma". **[A]** |
 | **30-million-word gap** | Poor children hear 30 million fewer words | A 2019 re-examination of 42 children across 5 US communities did not find the gap once all caregivers and overheard speech were counted. Back-and-forth *turns*, not word totals, carry the signal. **[C]** |
-| **EQ beats IQ** | Emotional intelligence predicts success better than IQ | IQ remains the stronger single predictor of performance. EI measures correlate with job performance at about ρ = .24-.30 and add a little on top. **[B]** |
+| **EQ beats IQ** | Emotional intelligence predicts success better than IQ | IQ remains the stronger single predictor of performance. In a 2011 meta-analysis, EI measures had a modest correlation with job performance (about 0.24-0.30) and added a little on top of IQ and personality. **[B]** |
 | **Bilingual brain advantage** | Bilingual children have better executive function | Small at best, and possibly zero. The best evidence is mostly from adults: one meta-analysis found the advantage disappeared after correcting for publication bias (Lehtonen 2018), and a 2026 adult study with strong measures found none; in children, results are inconsistent across tasks and studies. **[C]** Don't choose bilingualism for an IQ or executive-function boost. Two languages are their own reward (Module 26). |
-| **Walking vs talking trade-off** | Babies stall in talking while learning to walk | The one direct test we found points the other way. In 44 infants followed every 2 weeks, starting to walk went with a *jump* in understood and spoken words. **[C]** small studies |
-| **Wonder Weeks "leaps"** | Fussy "leaps" arrive on fixed weeks for every baby | Based on small observational studies (15 Dutch families originally; a Catalan follow-up of 18 babies also reported regression periods). No large independent study has confirmed that leaps arrive on fixed weeks. We found no large independent study confirming fixed-week leaps. **[D]** Fussy phases are real; the calendar is not proven. |
+| **Walking vs talking trade-off** | Babies stall in talking while learning to walk | The one direct test we found (2014) points the other way. In 44 infants followed every 2 weeks, starting to walk went with a *jump* in understood and spoken words. **[C]** small studies |
+| **Wonder Weeks "leaps"** | Fussy "leaps" arrive on fixed weeks for every baby | Based on small observational studies (15 Dutch families originally; a 2002 Catalan follow-up of 18 babies also reported regression periods). We found no large independent study confirming fixed-week leaps. **[D]** Fussy phases are real; the calendar is not proven. |
 | **Cash changes baby brains** | 2022 headline: cash to mothers rewires infant brains | At age 4, the same trial found no cognitive effect (2025-2026). **[B]** |
 | **Prenatal DHA for IQ** | Fish oil in pregnancy builds a smarter baby | A 2026 meta-analysis of 21 trials found no neurodevelopmental benefit. **[A]** |
 
@@ -151,7 +151,7 @@ To stay honest, here are statements that earlier editions of this guide made and
 - **Module 09:** "The bilingual advantage is real but modest" becomes "small at best, and may be zero".
 - **Module 13:** Bloom's "two standard deviations" for tutoring. Use 0.37 SD, which is still one of the best effects in education. Parent tutoring showed smaller effects than trained tutors, so a parent's 15 minutes is practice and encouragement, not a substitute.
 - **Module 20:** The FAQ answers "mostly no" on acceleration. For a child who has been carefully assessed, the evidence on acceleration is more favourable (next section). The FAQ also said formal identification "works fine after age 5-6"; the largest stability meta-analysis (205 studies) finds IQ scores reliable enough for decisions about one child only from about age 7. And its claim that conversational turns and shared reading have "the largest effect sizes in this entire guide" now reads "the largest effects you can get free at home".
-- "**Module 25:** The clearest case for omega-3 was said to be pregnancy and lactation without fish. Omega-3 may still help for other reasons, but 21 trials found no benefit for child IQ." It may still help for other reasons, but not for child IQ. Choline is promising but unproven.
+- **Module 25:** The clearest case for omega-3 was said to be pregnancy and lactation without fish. Omega-3 may still help for other reasons, but 21 trials found no benefit for child IQ. Choline is promising but unproven.
 - **Module 29:** Perry and Abecedarian are tiny, decades-old studies. A large modern public pre-K trial (Tennessee) went negative. Program *quality* is the variable, not "early school" as a category.
 
 ---
@@ -163,7 +163,7 @@ Picture Kabir, age 6, in a Pune apartment. He does two-digit sums in his head, a
 ### What the long-term data say
 
 - **SMPY** (Study of Mathematically Precocious Youth) has followed over 5,000 people identified by age 13 through above-grade-level SAT testing. Even *within* the top 1%, higher ability predicted more achievement: 13.2% of the top quarter held patents vs 4.8% of the bottom quarter **[B]**. Maths-leaning talent predicted STEM careers and verbal-leaning talent predicted humanities. The study is correlational. It shows who achieves, not how to create precocity.
-"- **Acceleration.** For grade-skipping, one 2015 synthesis (Rogers) reports academic effects of about +0.67 SD (another aggregation gives +0.78), with small positive social (+0.34) and psychological (+0.42) effects **[B]**." In the Elite Edge, change "(+0.67 SD academic)" to "(grade-skipping: about +0.67 SD academic)"., with small *positive* social (+0.34) and psychological (+0.42) effects **[B]**. The common fear of social harm is not supported, with one caveat: the children accelerated were usually chosen partly for their emotional readiness.
+- **Acceleration.** For grade-skipping, one 2015 synthesis (Rogers) reports academic effects of about +0.67 SD (another aggregation gives +0.78), with small *positive* social (+0.34) and psychological (+0.42) effects **[B]**. The common fear of social harm is not supported, with one caveat: the children accelerated were usually chosen partly for their emotional readiness.
 - **Spatial ability** predicts STEM outcomes beyond maths and verbal skill in long-term studies of gifted youth **[B]**. Spatial skills are also trainable (g = 0.47 on other spatial tests) **[A]**. No study has yet shown that spatial training raises later STEM achievement itself.
 - **Early maths** at school entry was the strongest predictor of later achievement in 6 long-term datasets, ahead of early reading and attention **[A]**. The finding is predictive, not proof that drilling maths causes success.
 - **Curiosity** (intellectual engagement) together with effort predicts academic performance about as strongly as intelligence does **[B]**.
@@ -231,7 +231,7 @@ The published rebuttals to ESHG and ACMG include authors with financial ties to 
 - **India:** the ART (Regulation) Act 2021 says embryo testing shall screen "for known, pre-existing, heritable, or genetic diseases only". Clinics must also follow the PCPNDT Act, which bans offering a child of a chosen sex. As we read it, ranking embryos for IQ is not permitted in Indian clinics. Confirm with your IVF specialist.
 - **Ethics:** Polygenic scores also affect other traits in ways that are not fully known. The scores work worse for non-European ancestry. And a child chosen for "high IQ" carries an expectation she never asked for.
 
-**The honest verdict:** If you need IVF, embryo testing for a known serious genetic disease can be sound medicine. "...and, as we read India's ART Act, is not permitted in Indian clinics. Having it done abroad does not change what the evidence shows." The same money and attention spent on the ranked list below does more.
+**The honest verdict:** If you need IVF, embryo testing for a known serious genetic disease can be sound medicine. Ranking embryos for IQ buys an uncertain couple of points at great cost, goes against the advice of every major professional body we checked, and, as we read India's ART Act, is not permitted in Indian clinics. Having it done abroad does not change what the evidence shows. The same money and attention spent on the ranked list below does more.
 
 ---
 
@@ -249,8 +249,8 @@ Ranked from highest to lowest expected value for a typical family. Health items 
 
 **Tier 2: Enrich daily (free, compounding)**
 - [ ] **Talk in turns every day.** Serve and return: pause, wait for the reply, answer it. Use parentese with infants, in any home language (Modules 01, 26).
-- [ ] **Read together daily, dialogic style.** Ask "What's happening here?", expand the answer, follow the child's interest.
-"- [ ] **Move a lot, and make some of it games with rules.** Follow the WHO targets in Module 32: under 1, floor play and at least 30 minutes of tummy time; ages 1-4, at least 180 minutes a day, with 60 of them energetic at 3-4. From about age 3, add freeze dance, Simon Says and obstacle courses (Modules 17, 28)."
+- [ ] **Read together daily.** Under 2: point, name, pause for her sound, then answer it. From about 2: ask "What's happening here?", then add one word to her answer.
+- [ ] **Move a lot, and make some of it games with rules.** Follow the WHO targets in Module 32: under 1, floor play and at least 30 minutes of tummy time; ages 1-4, at least 180 minutes a day, with 60 of them energetic at 3-4. From about age 3, add freeze dance, Simon Says and obstacle courses (Modules 17, 28).
 - [ ] **Play with space and numbers.** Blocks, puzzles, counting stairs, measuring dal.
 - [ ] **Protect sleep** (Module 16).
 
@@ -267,9 +267,9 @@ Ranked from highest to lowest expected value for a typical family. Health items 
 
 | What they buy | What it promises | What the evidence says | Free or cheap version |
 |---------------|------------------|------------------------|-----------------------|
-| **Polygenic embryo ranking** ($8,999-$24,999) | A higher-IQ child | About 2.5 points on average, wide uncertainty; not endorsed by ESHG, ACMG, or ASRM; outside India's ART Act | Remove constraints; daily talk and reading |
+| **Polygenic embryo ranking** ($8,999-$24,999, about ₹8-22 lakh) | A higher-IQ child | About 2.5 points on average, wide uncertainty; not endorsed by ESHG, ACMG, or ASRM; outside India's ART Act | Remove constraints; daily talk and reading |
 | **Early private IQ testing** | Identify genius early | Scores are too unstable for individual decisions before about age 7 | Watch interests; test later, and only for a real decision |
-| **Gifted programs and acceleration** | A head start for the bright child | Acceleration helps carefully assessed children (+0.67 SD academic) with no social harm on average | Subject acceleration, above-level books, maths circles, olympiad pathways |
+| **Gifted programs and acceleration** | A head start for the bright child | Acceleration helps carefully assessed children (grade-skipping: about +0.67 SD academic) with no social harm on average | Subject acceleration, above-level books, maths circles, olympiad pathways |
 | **1:1 elite tutors** | "Two sigma" gains | Tutoring works (pooled 0.37 SD in randomized trials). It works best when a trained teacher or paraprofessional tutors during school hours, and in the early grades | Ask the school for in-school remedial or small-group support. Parent help is still worth giving for practice and encouragement, but parent and volunteer tutoring showed smaller effects in the same meta-analysis (Module 13) |
 | **Brain-training, chess or music "for IQ"** | General intelligence | Near-zero far transfer | Chess and music for their own sake: real near skills, and joy |
 | **Premium enrichment preschools** | Lasting IQ gains | IQ gains fade; quality and warmth drive life outcomes | A Montessori or play-based setting with good teachers, plus a rich home (Modules 10, 29) |
@@ -280,7 +280,7 @@ The pattern repeats from Module 29. The expensive products rent the ingredients 
 
 ## Mistakes Even Loving Parents Make
 
-1. **Chasing enrichment while a constraint goes unfixed.** "A ₹5,000 / $60 class..." and "($8,999-$24,999, about ₹8-22 lakh)". Check the boring things first. They carry the largest effects.
+1. **Chasing enrichment while a constraint goes unfixed.** A ₹5,000 (about $60) class cannot make up for untreated anemia or a daily line of surma. Check the boring things first. They carry the largest effects.
 2. **Treating a heritability number as a verdict on your child.** Heritability describes spread across a population. It is not a ceiling for one child, and in the early years your home shows up most.
 3. **Expecting a one-time program to give a permanent boost.** Gains fade unless the environment keeps them going. Daily habits beat intensive bursts.
 4. **Buying a headline.** "Cash rewires baby brains", "bilingual kids are smarter", "EQ beats IQ": each shrank on a closer look. Before you pay, ask two questions: was it randomized, and did the effect last?
@@ -354,7 +354,7 @@ The pattern repeats from Module 29. The expensive products rent the ingredients 
 
 ## 5-Minute Action Plan
 
-Go to your kitchen now. Read the salt packet for the word "iodized", and check that the turmeric comes from a brand you trust. If there is a kajal or surma pot meant for the baby, put it away. Then add one line to your next pediatrician visit: "Should we check her hemoglobin?" Tier 2: "Read together daily. Under 2: point, name, pause for her sound, then answer it. From about 2: ask 'What's happening here?', then add one word to her answer." Action Plan: "Tonight, read one picture book. With a baby: point, name, pause. With a child of 2 or older: ask one 'what happens next?'" That is the research frontier, done at home.
+Go to your kitchen now. Read the salt packet for the word "iodized", and check that the turmeric comes from a brand you trust. If there is a kajal or surma pot meant for the baby, put it away. Then add one line to your next pediatrician visit: "Should we check her hemoglobin?" Tonight, read one picture book. With a baby: point, name, pause. With a child of 2 or older: ask one "what happens next?" question. That is the research frontier, done at home.
 
 ---
 

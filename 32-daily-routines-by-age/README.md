@@ -99,8 +99,8 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 
 | Time (example) | What happens |
 |---|---|
-| Night (roughly 10 p.m. to 6 a.m.) | 2-4 feeds. Keep lights dim and talk to a minimum. Parents split the night into shifts: one sleeps a protected 4-5 h block while the other, "a grandparent or a japa helper (a postnatal nanny hired for the first weeks after birth) covers". |
-| Morning | "Feed, burp, diaper change and talk, then 3-5 min of tummy time near a bright window, a song, then a nap." |
+| Night (roughly 10 p.m. to 6 a.m.) | 2-4 feeds. Keep lights dim and talk to a minimum. Parents split the night into shifts: one sleeps a protected 4-5 h block while the other, a grandparent or a japa helper (a postnatal nanny hired for the first weeks after birth) covers |
+| Morning | Feed, burp, diaper change and talk, then 3-5 min of tummy time near a bright window, a song, then a nap |
 | Midday to afternoon | Loops repeat about every 2-3 h. Add one short walk or some balcony light |
 | Evening | Feed, sponge bath or wipe-down, gentle massage if the baby likes it, dim lights, same song, sleep |
 
@@ -118,7 +118,7 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 | 11:00 | Nap 2 |
 | 12:30-5:00 | Feed, floor play, a board book, nap 3, feed, singing with a grandparent |
 | 5:30 | Optional short "cat nap" if the baby needs one |
-| 6:30 | Bath (3 times a week may be enough, AAP) or wipe-down, massage, feed |. In the 6-9-month and 9-12-month rows, write "bath or wipe-down".
+| 6:30 | Bath (3 times a week may be enough, AAP) or wipe-down, massage, feed |
 | 7:00-7:30 | Book, song, into the cot drowsy. Night feeds as needed |
 
 - **Why this order:** Active floor time comes after feeds and before naps, when the baby is most alert. The calm steps sit at the end of the day.
@@ -137,7 +137,7 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 | 1:30 | Nap 2 |
 | 3:30 | Milk, floor play, peekaboo, a board book |
 | 5:30 | Optional short nap 3, or a quiet cuddle |
-| 6:30 | Dinner (solid meal 3, if you have reached 3 meals), bath, brushing (rice-grain smear once teeth arrive) |
+| 6:30 | Dinner (solid meal 3, if you have reached 3 meals), bath or wipe-down, brushing (rice-grain smear once teeth arrive) |
 | 7:15 | Milk, book, song, lights out |
 
 - **Why this order:** Meals come after milk has settled, so the baby is keen but not starving. The biggest play block comes after the longest sleep.
@@ -156,7 +156,7 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 | 2:00 | Nap 2 |
 | 3:30 | Milk or snack, play, read-aloud |
 | 5:00 | Outdoor time or a walk with grandparents |
-| 6:30 | Dinner, bath, brushing |
+| 6:30 | Dinner, bath or wipe-down, brushing |
 | 7:15-7:30 | Milk, book, song, bed |
 
 - **Why this order:** Two naps split the day into three awake blocks. Each block has one meal and one active session.
@@ -206,7 +206,7 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 | 12:30 | Nap or quiet time in bed with books (1-2 h) |
 | 2:30 | Snack, pretend play, helper jobs |
 | 4:00 | Park: climbing, tricycle, chasing games |
-| 6:00 | "Screen slot if used: 30-45 min, watched together with an adult, ending by 6:45". |
+| 6:00 | Screen slot if used: 30-45 min, watched together with an adult, ending by 6:45 |
 | 7:00 | Dinner |
 | 7:30 | Bath, brush, books, bed by 8:15 |
 
@@ -242,7 +242,7 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 | 7:10 | School bus |
 | 7:45-1:30 | School |
 | 2:15 | Home: lunch, then 20-30 min of down time (quiet, no screens) |
-| 3:15 | 5-7 row: "Reading or a play-based task, 15-20 min, at a fixed spot. India's School Bag Policy 2020 says no homework up to Class II. If the school sends some anyway, keep it short (you are the consultant, not the contractor, as in Module 12)." 7-12 row: "Homework block: 20-30 min for Classes III-V, up to 1 h for VI-VIII". Add the four limits to the homework card, with: "If homework often runs over, talk to the class teacher." Cite https://ncert.nic.in/pdf/Final%20School%20Bag%20Policy%202020.pdf. (you are the consultant, not the contractor, as in Module 12) |
+| 3:15 | Reading or a play-based task, 15-20 min, at a fixed spot. India's School Bag Policy 2020 says no homework up to Class II. If the school sends some anyway, keep it short (you are the consultant, not the contractor, as in Module 12) |
 | 3:45-5:45 | Outdoors: park, cycling, games with other children |
 | 6:00 | Read-aloud or paired reading, 15-20 min |
 | 6:30 | Screen slot if used, ending by 7:15 |
@@ -261,7 +261,7 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 | 6:50 | Bus |
 | 7:40-2:30 | School |
 | 3:15 | Home, snack, 30 min of down time |
-| 3:45 | Homework block (see the routine card below) |
+| 3:45 | Homework block: 20-30 min for Classes III-V, up to 1 h for Classes VI-VIII (see the routine card below) |
 | 4:45-6:15 | Sport, cycling, a class the child chose, or free outdoor play |
 | 6:30 | Instrument practice, reading, or a hobby |
 | 7:00 | Recreational screens (IAP: under 2 h a day at ages 5-10) |
@@ -272,7 +272,7 @@ At this age you cannot hold a timetable. Follow a repeating loop instead. Module
 - **Why this order:** Homework comes before screens. Screens end well before bed.
 - **Flex rule:** The sleep math is tight. Before adding any class, remove something. If dinner in your home cannot move before 8:30, give the child an early plate and keep lights-out fixed.
 
-Rename the heading "12-18 Years (School Day With Tuition or Coaching)". Add one line under the sleep-math box: "National guidelines (2024) say coaching centres should not enrol students under 16, and there is no good evidence that early coaching helps (Module 37). If your 12-15-year-old does go to tuition, use this table to protect sleep, meals and movement."
+### 12-18 Years (School Day With Tuition or Coaching)
 
 ```
 SLEEP MATH FOR AN EARLY-START TEEN
@@ -281,6 +281,8 @@ SLEEP MATH FOR AN EARLY-START TEEN
  coaching ends 7:30 + travel 30 min + dinner + homework ...
  → a 10:00 lights-out only works if homework has a hard stop at 9:30
 ```
+
+National guidelines (2024) say coaching centres should not enrol students under 16, and there is no good evidence that early coaching helps (Module 37). If your 12-15-year-old does go to tuition, use this table to protect sleep, meals and movement.
 
 | Time | What happens |
 |---|---|
@@ -362,6 +364,7 @@ Each card is short enough to tape on a wall. For young children, use pictures. M
 - [ ] The child plans first: "What's due, what's first?"
 - [ ] Work in blocks (about 20 min for younger children, 40-50 min for teens) with short movement breaks
 - [ ] You check that it was done, not how well it was done. Help only when asked (Module 12)
+- [ ] Know the national limits (School Bag Policy 2020): none up to Class II; at most 2 hours a *week* in Classes III-V; at most 1 hour a day in Classes VI-VIII; at most 2 hours a day in Classes IX-XII. If homework often runs over, talk to the class teacher
 - [ ] The evidence: a synthesis of homework research found a stronger link between homework and achievement in Grades 7-12 than in K-6 (Cooper 2006) **[B]**. In primary school, keep homework short, so it does not take the place of play and sleep.
 
 **Screen-down hour**
@@ -473,6 +476,7 @@ What none of them can sell: the same routine carried out by every adult in the c
 - ADA. Fluoride toothpaste amounts by age. https://www.ada.org/resources/ada-library/oral-health-topics/fluoride-topical-and-systemic-supplements **[A]**
 - AAP (2024). Literacy promotion policy statement, summarised for parents. https://www.healthychildren.org/English/news/Pages/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx. Dowdall N et al. (2020). Shared picture book reading interventions: meta-analysis. *Child Dev* 91(2). https://pubmed.ncbi.nlm.nih.gov/30737957/ **[A]**
 - AAP (2014). School start times for adolescents. *Pediatrics* 134(3):642-649. https://pubmed.ncbi.nlm.nih.gov/25156998/ **[A]**
+- Ministry of Education, India (2020). Policy on School Bag 2020 (homework limits by class). https://dsel.education.gov.in/sites/default/files/rte/School_Bag_Policy_2020.pdf
 - Cooper H, Robinson JC, Patall EA (2006). Does homework improve academic achievement? *Rev Educ Res* 76(1):1-62. https://eric.ed.gov/?id=EJ751143 **[B]** Liu W et al. (2026). Physical activity and executive function in preschool children: meta-analysis of RCTs. *Front Psychol*. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1882118/full **[A]** Brushe ME et al. (2024). Screen time and parent-child talk, ages 1-3. *JAMA Pediatr*. https://jamanetwork.com/journals/jamapediatrics/fullarticle/2815514 **[C]**
 - von Suchodoletz A et al. (2023). ECEC quality and child outcomes: meta-analysis. *PLOS ONE*. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0285985 **[A]**. Wang et al. (2024). Grandparental care and child mental health. *JCPP*. https://acamh.onlinelibrary.wiley.com/doi/10.1111/jcpp.13943 **[C]**
 - Price AMH et al. (2012). Five-year follow-up of behavioral infant sleep intervention. *Pediatrics* 130(4):643-651. https://publications.aap.org/pediatrics/article-abstract/130/4/643/30241 **[B]** Owens J et al., IPSA Melatonin Task Force (2025). Melatonin use in typically developing children. *Sleep Med* 128:127-129. https://doi.org/10.1016/j.sleep.2025.02.002 (expert consensus; the authors describe the underlying data as sparse) **[D]**
@@ -483,7 +487,7 @@ What none of them can sell: the same routine carried out by every adult in the c
 
 ## 5-Minute Action Plan
 
-Find your child's age table above and copy only three rows onto a sticky note: **wake time, the outdoor block, and lights-out**. Stick it where every caregiver will see it. Tonight, do the bedtime card in the same order as always, and do it again for the next 3 nights. Tonight, write down two times: when you turn off the light and when your child falls asleep. Do the bedtime card in the same order for the next 3 nights and write down the same two times. On night 4, compare with night 1.
+Find your child's age table above and copy only three rows onto a sticky note: **wake time, the outdoor block, and lights-out**. Stick it where every caregiver will see it. Tonight, do the bedtime card in the same order as always, and write down two times: when you turn off the light and when your child falls asleep. Do the same for the next 3 nights. On night 4, compare with night 1.
 
 ---
 
