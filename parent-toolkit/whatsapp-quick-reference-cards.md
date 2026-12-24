@@ -60,7 +60,7 @@ _(Special Care / Catch-Up Weight Plan)_
 
 ⏰ *10:30 PM — Structured Dream Feed* 🌙
 • Gentle milk feed while semi-asleep (5–6 oz)
-• _Why:_ Prevents a 10-hour fasting drop in blood sugar; delivers ~120 extra calories for steady weight gain!
+• _Why:_ Adds about 100–120 calories for a baby on a catch-up plan. Skip it if your doctor has not asked for one.
 
 🥛 *Total Daily Milk Target:* 24–30 oz (do not drop milk for solids yet!)
 ```
@@ -71,16 +71,17 @@ _(Special Care / Catch-Up Weight Plan)_
 
 ```text
 💊 *Daily Supplements & Fortification Routine* 📋
+⚠️ *Only for a baby whose own doctor prescribed these. Do not copy another baby's doses.*
 
 1️⃣ *Hemfer Drops (Iron Supplement):*
 • *Dose:* As prescribed by pediatrician
 • *Timing:* Mid-morning between feeds (on an empty stomach with Vitamin C)
-• ⚠️ *Rule:* Never give with milk/formula/calcium (calcium blocks iron absorption by 50–60%). Separate by at least 1 hour.
-• 💡 *Tip:* Drop onto inner cheek (not front teeth); wipe gums/teeth with a damp washcloth to prevent harmless staining. Dark green/black poops are completely normal!
+• ⚠️ *Rule:* Milk and calcium cut how much iron is absorbed. Leave about 1 hour between them. Lock the bottle away: too much iron is poisonous.
+• 💡 *Tip:* Drop onto inner cheek (not front teeth); wipe gums/teeth with a damp washcloth to prevent harmless staining. Dark green/black poops are expected. Call the doctor if they are sticky like tar or bloody.
 
 2️⃣ *Vitamin D Drops (800 IU / 2 Drops — only if prescribed; the standard dose is 400 IU):*
 • *Timing:* Give with morning or afternoon milk/food
-• ⚠️ *Rule:* Vitamin D is fat-soluble; giving it with milk or ghee doubles absorption into the bloodstream for bone growth.
+• ⚠️ *Rule:* Check the strength on your own bottle. Brands differ, so 2 drops of one is not 2 drops of another.
 
 3️⃣ *MCT Powder (Calorie Fortification for Weight):*
 • *Dose:* As prescribed by doctor (start with 0.5g–1.0g/feed and titrate)
@@ -109,7 +110,7 @@ _(Special Care / Catch-Up Weight Plan)_
 3. *Butter-Scrambled Egg Yolk & Avocado:*
    • 1 hard-boiled egg yolk mashed with 1 tbsp ripe avocado
    • Add 1/2 tsp unsalted butter or olive oil
-   • High in choline, healthy fats, and epiphyseal bone-building nutrients!
+   • High in choline and healthy fats
 ```
 
 ---
@@ -123,7 +124,7 @@ When baby is overtired or crying inconsolably, trigger the *Calming Reflex*:
 
 1. *Swaddle:* Wrap snugly with hands down (⚠️ stop swaddling completely once baby tries to roll!).
 2. *Side or Stomach:* Hold baby on their side across your forearm while soothing (*ONLY in your arms awake, never asleep in a cot!*).
-3. *Shush:* Loud white noise close to ear ("shhh-shhh" or sound machine at <65 dB).
+3. *Shush:* A soft, steady "shhh-shhh". Keep any sound machine low and at least 7 feet (2 metres) from baby's ears.
 4. *Swing:* Rhythmic, gentle bobbing motion supporting head and neck (never shake).
 5. *Suck:* Offer clean pacifier, finger, or breast.
 

@@ -51,14 +51,15 @@ Never evaluate your baby's health from an isolated scale number. Pediatricians m
 
 ### What Defines "Normal Care" vs. "Special Care"?
 
-* **Normal Care (Standard Growth — 15th to 85th Percentile)**:
-  - Daily caloric baseline: ~100 to 110 kcal/kg/day.
+* **Normal Care (any baby who keeps following their own growth line, high or low)**:
+  - Daily energy need: about 110 kcal/kg/day at 1 month, falling to about 80 by 6 months.
   - Feeding approach: **Responsive on-demand**. As the stomach expands (from ~60 ml at 1 month to ~220 ml at 9–12 months), infants naturally space their feeds further apart and drop nighttime awakenings.
   - Diet: Standard unfortified breastmilk or standard formula (20 kcal/oz), progressing to standard solid meals.
-* **Special Care (Low Weight, Faltering Growth, SGA, Catch-Up Growth, < 10th Percentile)**:
-  - Daily caloric demand: **Catch-up growth requires 120 to 150 kcal/kg/day** (up to 30%–40% more calories per kilogram than average).
+* **Special Care (only when your pediatrician has found slow growth)**:
+  - **A low percentile alone is not a diagnosis.** Many healthy babies are small. The WHO and CDC flag a weight-for-length below about the 2nd percentile. A steady fall across percentile lines also needs a doctor's check.
+  - Daily energy target: your doctor or dietitian sets it, often 120 to 150 kcal/kg/day.
   - The Physiological Challenge: Underweight or small infants often have **smaller stomach capacity** or mild reflux/early satiety. They **cannot tolerate huge single bolus feeds** (giving 8 oz in one sitting leads to vomiting or gut distress).
-  - Clinical Strategy: **Higher feeding frequency + caloric fortification**. Feeds are offered in smaller, frequent intervals, fortified with high-density energy (e.g. MCT powder, healthy lipids, nutrient-dense porridges), with scheduled night or dream feeds to avoid prolonged fasting.
+  - Clinical Strategy: **Higher feeding frequency + caloric fortification**. Feeds are offered in smaller, frequent intervals, fortified with high-density energy (e.g. MCT powder, healthy lipids, nutrient-dense porridges), with scheduled night or dream feeds to avoid prolonged fasting. **Before 6 months, never add anything to breastmilk or formula unless your doctor prescribed it.**
 
 ---
 
@@ -66,9 +67,9 @@ Never evaluate your baby's health from an isolated scale number. Pediatricians m
 
 | Age Window | Metric | Normal Care (Standard Growth) | Special Care (Low Weight / Catch-Up Growth) |
 | :--- | :--- | :--- | :--- |
-| **0 to 1 Month**<br>*(Newborn)* | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **8 to 12 feeds / 24 hrs**<br>Every 2.5 to 3 hours on demand<br>2 to 3 oz (60–90 ml)<br>Feeds on demand; 2–3 night feeds | **10 to 12+ feeds / 24 hrs**<br>Strictly every 2 to 2.5 hours by the clock<br>1.5 to 2.5 oz (45–75 ml) dense feeds<br>**Wake to feed:** Never let sleep exceed 3 hours without feeding |
-| **1 to 3 Months** | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **6 to 8 feeds / 24 hrs**<br>Every 2.5 to 3.5 hours<br>3 to 5 oz (90–150 ml)<br>1 to 2 night feeds; 4–5 hr sleep stretch | **8 to 10 feeds / 24 hrs**<br>Every 2.5 to 3 hours<br>2.5 to 4 oz (75–120 ml) fortified milk<br>2 scheduled night feeds; maximum 3.5–4 hr interval |
-| **3 to 6 Months** | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **5 to 6 feeds / 24 hrs**<br>Every 3 to 4 hours<br>5 to 7 oz (150–210 ml)<br>0 to 1 night feed; 6–8 hr sleep stretches | **6 to 8 feeds / 24 hrs**<br>Every 2.5 to 3 hours during day<br>4 to 5 oz (120–150 ml) high-density feeds<br>Retain 1–2 night feeds or scheduled **10:30 PM dream feed** |
+| **0 to 1 Month**<br>*(Newborn)* | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **8 to 12 feeds / 24 hrs**<br>Every 2.5 to 3 hours on demand<br>2 to 3 oz (60–90 ml)<br>Feeds on demand; 2–3 night feeds | **10 to 12+ feeds / 24 hrs**<br>Strictly every 2 to 2.5 hours by the clock<br>1.5 to 2.5 oz (45–75 ml)<br>**Wake to feed:** Never let sleep exceed 3 hours without feeding |
+| **1 to 3 Months** | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **6 to 8 feeds / 24 hrs**<br>Every 2.5 to 3.5 hours<br>3 to 5 oz (90–150 ml)<br>1 to 2 night feeds; 4–5 hr sleep stretch | **8 to 10 feeds / 24 hrs**<br>Every 2.5 to 3 hours<br>2.5 to 4 oz (75–120 ml); fortified only if prescribed<br>2 scheduled night feeds; maximum 3.5–4 hr interval |
+| **3 to 6 Months** | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **5 to 6 feeds / 24 hrs**<br>Every 3 to 4 hours<br>5 to 7 oz (150–210 ml)<br>0 to 1 night feed; 6–8 hr sleep stretches | **6 to 8 feeds / 24 hrs**<br>Every 2.5 to 3 hours during day<br>4 to 5 oz (120–150 ml); fortified only if prescribed<br>Retain 1–2 night feeds or scheduled **10:30 PM dream feed** |
 | **6 to 9 Months**<br>*(Solids Start)* | **Milk Feeds**<br>**Solid Meals**<br>**Daytime Rhythm**<br>**Fortification** | **4 to 5 milk feeds / day** (24–28 oz total)<br>**1 to 2 solid meals / day** (1–3 tbsp)<br>Milk every 3–4 hours, solids mid-morning<br>Standard single-grain purees & fruits | **5 to 6 milk feeds / day** (26–30 oz total)<br>**2 to 3 solid meals / day** (2–4 tbsp)<br>**Rhythm:** Feed every 2 to 2.5 hrs (alternating milk and dense solids)<br>**Fortification:** Add **MCT powder**, 1 tsp ghee/oil, egg yolk to every solid |
 | **9 to 12 Months** | **Milk Feeds**<br>**Solid Meals**<br>**Daytime Rhythm**<br>**Snacks** | **3 to 4 milk feeds / day** (20–24 oz total)<br>**3 family meals / day**<br>Breakfast, Lunch, Dinner with family<br>1 light snack (fruit or curd); open cup water | **4 to 5 milk feeds / day** (22–26 oz total)<br>**3 calorie-dense meals + 2 snacks / day**<br>**Rhythm:** Structured meal or snack every 2.5 hours<br>**Snacks:** Avocado spears, paneer cubes, whole-milk curd, almond butter |
 | **12 to 18 Months**<br>*(Toddler)* | **Meals & Snacks**<br>**Milk Intake**<br>**Focus** | **3 meals + 2 snacks / day**<br>Whole cow's milk capped at 16–20 oz (480–600 ml)<br>Autonomous self-feeding, family table food | **3 meals + 3 energy-dense mini-meals / day**<br>Milk capped at 16–20 oz (higher amounts block iron absorption)<br>Ghee/butter added to all grains; zero grazing between planned times |
@@ -239,7 +240,7 @@ Medium-Chain Triglyceride (MCT) powder is a specialized clinical medical food pr
 ### Why Pediatricians Prescribe MCT Powder
 1. **Direct Portal Absorption**: Standard dietary fats contain Long-Chain Triglycerides (LCTs), which require bile acids and pancreatic enzymes for emulsification before being absorbed slowly through the lymphatic system. MCTs contain **Caprylic acid (C8)** and **Capric acid (C10)**, which are absorbed **directly across the intestinal brush border into the portal vein straight to the liver**, delivering rapid cellular energy without digestive workload.
 2. **High Caloric Density in Tiny Volume**: An infant's stomach holds only ~20–30 ml per kg of body weight. An underweight infant cannot drink massive additional volumes of liquid without vomiting. MCT powder provides **~8.3 kcal per gram**, packing concentrated energy into tiny, manageable spoonfuls.
-3. **Protein-Sparing Effect for Linear Growth**: When an infant receives concentrated MCT energy, the body stops burning amino acids for daily metabolic maintenance. This frees up bioavailable protein for **collagen matrix synthesis and epiphyseal bone elongation (height)**.
+3. **What It Cannot Promise**: MCT adds calories. It is not proven to add height. A Cochrane review of small trials in preterm babies found no clear difference in weight or length gain between high-MCT and low-MCT formula **[C]**. We found no trial in full-term babies with slow growth.
 
 ### Practical & Safe Administration Rules
 * **Exact Pediatric Dosage**: Strictly adhere to your pediatrician's prescribed dosage (typically starting at 0.5 g to 1.0 g per feed or per day).
@@ -255,18 +256,18 @@ Medium-Chain Triglyceride (MCT) powder is a specialized clinical medical food pr
 ## 6. Pediatric Supplement Protocol: Vitamin D (800 IU) & Hemfer Drops (Iron)
 
 ### 1. Why Was Vitamin D Increased from 400 IU to 800 IU (2 Drops)?
-* **Preventive vs. Therapeutic Dosing**:
-  - **400 IU/day** is the standard preventive recommendation for healthy, average-percentile breastfed infants.
-  - **800 IU/day (2 drops)** is a **therapeutic pediatric dose** indicated when an infant has lower growth percentiles, slower linear length velocity, dark skin pigmentation, or subclinical deficiency.
-* **Mechanism of Action**: Vitamin D is the hormonal trigger that upregulates **calbindin-D9k** calcium-transport proteins in the intestine. Without optimal Vitamin D levels, only 10%–15% of dietary calcium is absorbed. The 800 IU dose ensures the **epiphyseal growth plates are saturated with calcium and phosphorus**, stimulating chondrocytes to calcify into lengthened bone.
-* **Administration Tip**: Vitamin D is fat-soluble. Administer it during or immediately after a milk feed or a meal containing healthy fats (ghee, avocado, breastmilk) for maximum bioavailability.
+* **Standard and Prescribed Doses**:
+  - **400 IU/day** is the standard dose for every baby, whatever their percentile (Modules 03 and 15).
+  - **800 IU/day (2 drops)** is what this baby's pediatrician chose. A higher dose is for a doctor to prescribe, for example when a blood test shows deficiency. Drop strengths differ between brands, so "2 drops" of one bottle is not the same dose as 2 drops of another. Check the label, and use only the dropper that came with it.
+* **What It Does, and Does Not Do**: Vitamin D helps the gut absorb calcium and prevents rickets (soft bones). It is not a height booster. A Cochrane review found that higher doses had little to no effect on children's length compared with lower doses **[B]**.
+* **Administration Tip**: Give it with or just after a milk feed or a meal.
 
 ---
 
 ### 2. Why Were Hemfer Drops (Elemental Iron) Prescribed?
 * **Depletion of Prenatal Iron Reserves**: Infants are born with maternal iron stores that deplete between 4 and 6 months of age. By 6 months, an infant's blood volume and muscle mass are expanding at their fastest lifetime rate.
-* **The "Iron-Appetite Link"**: In low-weight infants, subclinical iron deficiency causes **anorexia (poor appetite)**, lethargy, reduced thyroid metabolism, and blunted Insulin-like Growth Factor 1 (IGF-1) secretion. Babies with low iron eat less, causing a downward weight spiral.
-* **Hemfer's Clinical Role**: Hemfer provides concentrated bioavailable elemental iron. Replenishing ferritin stores **restores appetite, stimulates cellular respiration, and accelerates catch-up growth**.
+* **What Iron Is For**: Low iron can harm the developing brain (Module 15). The drops prevent or treat that.
+* **What It Is Not For**: Do not expect a growth spurt. A review of trials found iron did not improve children's growth, and it may slow growth in breastfed babies who already have enough **[B]**. We found no good trial showing that it restores appetite.
 
 ---
 
@@ -276,21 +277,22 @@ Medium-Chain Triglyceride (MCT) powder is a specialized clinical medical food pr
 * **Protect Emerging Teeth from Staining**: Liquid iron drops can cause temporary dark staining of emerging tooth enamel.
   - Direct the dropper toward the **inner cheek or the back of the tongue**, avoiding the front teeth and gums.
   - Gently wipe baby's teeth or gums with a clean, damp cloth immediately after giving the drops.
-* **Normal Stool Changes**: **Your baby's stools will turn dark green or black.** This is completely harmless, expected, and confirms the iron is passing through the gastrointestinal tract. Mild constipation or looser stools may occur; maintain generous breastmilk or formula hydration.
+* **Normal Stool Changes**: **Your baby's stools will turn dark green or black.** This is expected. Call the doctor if the stools are sticky like tar or have blood in them. Mild constipation or looser stools may occur; keep up breastmilk or formula feeds.
+* **Lock the Bottle Away**: Too much iron is poisonous to a child.
 
 ---
 
 <a name="7-clinical-course-correction-framework"></a>
 ## 7. Clinical Course-Correction Framework for Low Weight & Height
 
-When a baby has low weight and height percentiles or crosses downward on curves, follow this structured pediatric recovery framework:
+This is for a baby over 6 months whose pediatrician has confirmed slow growth. Agree each step with them first:
 
 ```
   STEP 1: Caloric Fortification ──► Ghee, butter, olive oil, MCT powder
   STEP 2: Stop Dilution Trap    ──► Discontinue thin dal water; feed thick purees
   STEP 3: Protect Milk Intake   ──► Maintain 24–30 oz (700–900 ml) daily
-  STEP 4: Supplement Synergy    ──► 800 IU Vit D (bone) + Hemfer Iron (appetite)
-  STEP 5: Rule Out Pathology    ──► Check for silent reflux, UTI, CMPA, celiac
+  STEP 4: Prescribed Only       ──► 400 IU vitamin D for all; more, or iron, only if prescribed
+  STEP 5: Go Back to the Doctor ──► If weight gain has not picked up by the agreed date
   STEP 6: Sleep & Floor Freedom ──► Unbroken deep sleep + active floor loading
 ```
 
@@ -313,9 +315,9 @@ Solids are complementary between 6 and 9 months. Ensure your infant receives **2
 * Force-feeding spikes cortisol and triggers **food aversion**, which worsens growth faltering.
 * Follow Ellyn Satter's Division of Responsibility: You decide *what, when, and where*; baby decides *whether and how much*.
 
-### 5. Rule Out Asymptomatic Medical Conditions
-If weight and length do not accelerate after 4 to 6 weeks of caloric fortification:
-* **Occult Urinary Tract Infection (UTI)**: The single most common silent cause of infant growth faltering.
+### 5. Go Back If It Is Not Working
+Agree a date to weigh again. Go back sooner if weight falls or your baby seems unwell. Most slow growth comes from not taking in enough calories, not from a hidden disease. Your pediatrician may still check for:
+* **Urinary Tract Infection (UTI)**: A simple urine test. In babies it can show few other signs.
 * **Cow's Milk Protein Allergy (CMPA)**: Causes microscopic intestinal inflammation and poor nutrient absorption.
 * **Silent Gastroesophageal Reflux**: Pain during swallowing suppresses appetite.
 * **Celiac Disease or Hypothyroidism**: Screened if linear height stunting is accompanied by fatigue.
@@ -336,9 +338,9 @@ If weight and length do not accelerate after 4 to 6 weeks of caloric fortificati
 * **Why It Helps**: Ragi is packed with calcium and iron; almond butter and ghee provide concentrated calories and healthy fats for brain development.
 
 ### Recipe 3: Butter-Scrambled Egg Yolk & Avocado Mash
-* **Ingredients**: 1 egg yolk (pasteurized), 1/2 tsp butter, 1 tbsp mashed ripe avocado.
-* **Preparation**: Gently scramble the egg yolk in butter over low heat until soft and fluffy. Mash together with ripe avocado.
-* **Why It Helps**: Zero sugar, extraordinarily high in choline, DHA, lutein, and healthy monounsaturated fats.
+* **Ingredients**: 1 egg yolk, 1/2 tsp butter, 1 tbsp mashed ripe avocado.
+* **Preparation**: Scramble the egg yolk in butter until it is firm all the way through, not runny. Mash together with ripe avocado.
+* **Why It Helps**: No sugar, and high in choline and healthy fats.
 
 ### Recipe 4: Sweet Potato & Steamed Chicken Puree
 * **Ingredients**: 1/4 cup peeled diced sweet potato, 2 tbsp minced boneless chicken breast/thigh, 1/2 tsp olive oil.
