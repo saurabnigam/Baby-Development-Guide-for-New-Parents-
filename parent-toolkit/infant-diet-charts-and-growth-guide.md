@@ -39,9 +39,9 @@ Never evaluate your baby's health from an isolated scale number. Pediatricians m
 | :--- | :--- | :--- |
 | **1. Weight-for-Age** | Acute nutritional balance | Drops fastest during illness or low caloric intake. Recovers first when nutrition is fortified. |
 | **2. Length-for-Age** | Chronic skeletal & linear growth | Reflects bone elongation at epiphyseal plates. Stunting or slowing indicates persistent nutritional or mineral deficit over weeks/months. |
-| **3. Weight-for-Length** | **Body Proportionality (Symmetry)** | **The most critical indicator**: Distinguishes between naturally lean babies (proportional length & weight) vs. acute wasting (weight percentile substantially lower than length percentile). |
+| **3. Weight-for-Length** | **Body Proportionality (Symmetry)** | **The most critical indicator**: Distinguishes between naturally lean babies (proportional length & weight) vs. acute wasting (weight percentile substantially lower than length percentile). US guidance (AAP, 2026) asks for a check below about the 5th percentile. |
 | **4. Head Circumference** | Neurocranial & brain volume growth | The body prioritizes brain growth ("brain sparing"). Head circumference should continue tracking steadily along its percentile curve even if weight dips. |
-| **5. Growth Velocity** | **Rate of gain over time (Gold Standard)** | Expected averages:<br>• 0–3 months: 25–30 g/day (~750–900 g/month)<br>• 3–6 months: 15–20 g/day (~450–600 g/month)<br>• 6–9 months: 12–15 g/day (~350–450 g/month)<br>• 9–12 months: 10–12 g/day (~300–400 g/month)<br>• Linear length: ~1.0–1.5 cm/month (6–12 months) |
+| **5. Growth Velocity** | **Rate of gain over time (Gold Standard)** | Average gain on the WHO middle line. **These are averages, not targets.** Healthy babies can gain more or less:<br>• 0–3 months: about 28 g/day for girls, 33 for boys (~850–1,000 g/month)<br>• 3–6 months: 16–17 g/day (~500 g/month)<br>• 6–9 months: 10–11 g/day (~300–330 g/month)<br>• 9–12 months: about 8 g/day (~240 g/month)<br>• Length: about 1.2–1.5 cm/month (6–12 months) |
 | **6. Output & Vitality** | Daily physiological hydration | $\ge 5$ to 6 heavy, clear/pale-yellow wet diapers in 24 hours, moist mucous membranes, alert gaze, bright eyes, and active motor exploration. |
 
 ---
@@ -56,7 +56,7 @@ Never evaluate your baby's health from an isolated scale number. Pediatricians m
   - Feeding approach: **Responsive on-demand**. As the stomach expands (from ~60 ml at 1 month to ~220 ml at 9–12 months), infants naturally space their feeds further apart and drop nighttime awakenings.
   - Diet: Standard unfortified breastmilk or standard formula (20 kcal/oz), progressing to standard solid meals.
 * **Special Care (only when your pediatrician has found slow growth)**:
-  - **A low percentile alone is not a diagnosis.** Many healthy babies are small. The WHO and CDC flag a weight-for-length below about the 2nd percentile. A steady fall across percentile lines also needs a doctor's check.
+  - **A low percentile alone is not a diagnosis.** Many healthy babies are small. US guidance from 2026 (AAP) says **any one** of these needs a check: weight-for-length below about the 5th percentile; very slow weight gain before age 2; or a drop of about one main line on the chart, such as from the 50th to the 15th percentile. Experts agreed these cut-offs by vote **[B]**.
   - Daily energy target: your doctor or dietitian sets it, often 120 to 150 kcal/kg/day.
   - The Physiological Challenge: Underweight or small infants often have **smaller stomach capacity** or mild reflux/early satiety. They **cannot tolerate huge single bolus feeds** (giving 8 oz in one sitting leads to vomiting or gut distress).
   - Clinical Strategy: **Higher feeding frequency + caloric fortification**. Feeds are offered in smaller, frequent intervals, fortified with high-density energy (e.g. MCT powder, healthy lipids, nutrient-dense porridges), with scheduled night or dream feeds to avoid prolonged fasting. **Before 6 months, never add anything to breastmilk or formula unless your doctor prescribed it.**
@@ -70,7 +70,7 @@ Never evaluate your baby's health from an isolated scale number. Pediatricians m
 | **0 to 1 Month**<br>*(Newborn)* | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **8 to 12 feeds / 24 hrs**<br>Every 2.5 to 3 hours on demand<br>2 to 3 oz (60–90 ml)<br>Feeds on demand; 2–3 night feeds | **10 to 12+ feeds / 24 hrs**<br>Strictly every 2 to 2.5 hours by the clock<br>1.5 to 2.5 oz (45–75 ml)<br>**Wake to feed:** Never let sleep exceed 3 hours without feeding |
 | **1 to 3 Months** | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **6 to 8 feeds / 24 hrs**<br>Every 2.5 to 3.5 hours<br>3 to 5 oz (90–150 ml)<br>1 to 2 night feeds; 4–5 hr sleep stretch | **8 to 10 feeds / 24 hrs**<br>Every 2.5 to 3 hours<br>2.5 to 4 oz (75–120 ml); fortified only if prescribed<br>2 scheduled night feeds; maximum 3.5–4 hr interval |
 | **3 to 6 Months** | **Frequency**<br>**Interval**<br>**Volume/Feed**<br>**Night Plan** | **5 to 6 feeds / 24 hrs**<br>Every 3 to 4 hours<br>5 to 7 oz (150–210 ml)<br>0 to 1 night feed; 6–8 hr sleep stretches | **6 to 8 feeds / 24 hrs**<br>Every 2.5 to 3 hours during day<br>4 to 5 oz (120–150 ml); fortified only if prescribed<br>Retain 1–2 night feeds or scheduled **10:30 PM dream feed** |
-| **6 to 9 Months**<br>*(Solids Start)* | **Milk Feeds**<br>**Solid Meals**<br>**Daytime Rhythm**<br>**Fortification** | **4 to 5 milk feeds / day** (24–28 oz total)<br>**1 to 2 solid meals / day** (1–3 tbsp)<br>Milk every 3–4 hours, solids mid-morning<br>Standard single-grain purees & fruits | **5 to 6 milk feeds / day** (26–30 oz total)<br>**2 to 3 solid meals / day** (2–4 tbsp)<br>**Rhythm:** Feed every 2 to 2.5 hrs (alternating milk and dense solids)<br>**Fortification:** Add **MCT powder**, 1 tsp ghee/oil, egg yolk to every solid |
+| **6 to 9 Months**<br>*(Solids Start)* | **Milk Feeds**<br>**Solid Meals**<br>**Daytime Rhythm**<br>**Fortification** | **4 to 5 milk feeds / day** (24–28 oz total)<br>**1 to 2 solid meals / day** (1–3 tbsp)<br>Milk every 3–4 hours, solids mid-morning<br>Standard single-grain purees & fruits | **5 to 6 milk feeds / day** (26–30 oz total)<br>**2 to 3 solid meals / day** (2–4 tbsp)<br>**Rhythm:** Feed every 2 to 2.5 hrs (alternating milk and dense solids)<br>**Fortification:** 1 tsp ghee/oil in each solid meal; whole egg, cooked until firm. MCT powder only if prescribed |
 | **9 to 12 Months** | **Milk Feeds**<br>**Solid Meals**<br>**Daytime Rhythm**<br>**Snacks** | **3 to 4 milk feeds / day** (20–24 oz total)<br>**3 family meals / day**<br>Breakfast, Lunch, Dinner with family<br>1 light snack (fruit or curd); open cup water | **4 to 5 milk feeds / day** (22–26 oz total)<br>**3 calorie-dense meals + 2 snacks / day**<br>**Rhythm:** Structured meal or snack every 2.5 hours<br>**Snacks:** Avocado spears, paneer cubes, whole-milk curd, almond butter |
 | **12 to 18 Months**<br>*(Toddler)* | **Meals & Snacks**<br>**Milk Intake**<br>**Focus** | **3 meals + 2 snacks / day**<br>Whole cow's milk capped at 16–20 oz (480–600 ml)<br>Autonomous self-feeding, family table food | **3 meals + 3 energy-dense mini-meals / day**<br>Milk capped at 16–20 oz (higher amounts block iron absorption)<br>Ghee/butter added to all grains; zero grazing between planned times |
 | **18 to 24 Months** | **Meals & Snacks**<br>**Milk Intake**<br>**Focus** | **3 meals + 2 snacks / day**<br>Whole milk 12–16 oz (360–480 ml)<br>Standard family nutrition, responsive portions | **3 meals + 2 to 3 high-calorie snacks / day**<br>Whole milk / toddler formula 14–18 oz<br>Nutrient density focus (eggs, paneer, meats, nut pastes, healthy oils) |
@@ -79,14 +79,14 @@ Never evaluate your baby's health from an isolated scale number. Pediatricians m
 
 ### Critical Special Care Feeding Rules
 
-1. **Never Let an Underweight Infant Sleep Through Extended Fasts Early On**:
-   - In normal care, parents celebrate a 2-month-old sleeping 7 hours unbroken.
-   - In **special care (growth faltering / low weight)**, an 8-hour overnight fast causes a massive drop in daily caloric totals. Retain a scheduled **"dream feed"** (feeding baby gently at 10:30 PM without fully waking them) to deliver 4–5 oz of fortified calories without disrupting sleep architecture.
-2. **Never Dilute Solids to Force Volume**:
-   - A normal infant can afford a light snack of pureed zucchini.
-   - An infant in special care **cannot afford empty volume**. Every spoonful must be fortified with concentrated fats (pure desi ghee, olive oil, avocado, or doctor-prescribed MCT powder).
-3. **Strictly Prevent Continuous Grazing**:
-   - Spacing meals every 2.5 to 3 hours in special care is essential. Continuous "all-day nibbling" keeps blood sugar flat, blunts the hunger hormone ghrelin, and guarantees the child never feels a robust appetite for a proper energy-dense meal.
+1. **Ask Before You Drop Night Feeds**:
+   - In normal care, a longer night stretch at 2 months is welcome.
+   - With slow growth, a long night without milk can lower the day's total. Your pediatrician may ask you to keep one night feed, or a **"dream feed"** at about 10:30 PM. Hold your baby for it, and never prop the bottle.
+2. **Do Not Water Down Solids**:
+   - Thin dal water and thin purees fill a small stomach with few calories.
+   - After 6 months, your pediatrician may ask you to add a little fat (ghee, olive oil, avocado) to meals. Keep iron-rich food in the meal too, not only fat.
+3. **Space Meals and Snacks**:
+   - After 6 months, offer food or milk about every 2.5 to 3 hours. All-day nibbling can dull the appetite for a proper meal. Babies under 6 months still feed on demand.
 
 ---
 
@@ -95,31 +95,35 @@ Never evaluate your baby's health from an isolated scale number. Pediatricians m
 
 The WHO Child Growth Standards represent the international benchmark for breastfed and formula-fed infants under optimal conditions.
 
+> **Corrected in December 2026.** The head-size columns were wrong before: the range was too narrow, and the 18- and 24-month middle values were too high. If you checked a head measurement against the old table, check it again.
+>
+> These numbers are read from the curves in the [WHO charts published by the US CDC](https://www.cdc.gov/growthcharts/who-charts.html), so a value can differ by 0.1 from WHO's printed table. Birth weights are the exception: the printed curve is too smooth there to read, so they are unchanged.
+
 ### Girls: Complete Growth Standards (0 to 24 Months)
 
 | Age | Metric | 3rd Percentile | 15th Percentile | 50th (Median) | 85th Percentile | 97th Percentile |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Birth** | Weight | 2.4 kg (5.3 lbs) | 2.8 kg (6.2 lbs) | 3.2 kg (7.1 lbs) | 3.7 kg (8.2 lbs) | 4.2 kg (9.3 lbs) |
-| | Length | 45.4 cm (17.9 in) | 47.3 cm (18.6 in) | 49.1 cm (19.3 in) | 51.0 cm (20.1 in) | 52.9 cm (20.8 in) |
-| | Head Circ. | 31.5 cm (12.4 in) | 32.7 cm (12.9 in) | 33.9 cm (13.3 in) | 35.1 cm (13.8 in) | 36.2 cm (14.3 in) |
-| **3 Months** | Weight | 4.5 kg (9.9 lbs) | 5.2 kg (11.5 lbs) | 5.8 kg (12.8 lbs) | 6.6 kg (14.6 lbs) | 7.5 kg (16.5 lbs) |
-| | Length | 55.6 cm (21.9 in) | 57.7 cm (22.7 in) | 59.8 cm (23.5 in) | 61.9 cm (24.4 in) | 64.0 cm (25.2 in) |
-| | Head Circ. | 37.4 cm (14.7 in) | 38.5 cm (15.2 in) | 39.5 cm (15.6 in) | 40.6 cm (16.0 in) | 41.6 cm (16.4 in) |
-| **6 Months** | Weight | 5.7 kg (12.6 lbs) | 6.5 kg (14.3 lbs) | 7.3 kg (16.1 lbs) | 8.3 kg (18.3 lbs) | 9.3 kg (20.5 lbs) |
-| | Length | 61.2 cm (24.1 in) | 63.5 cm (25.0 in) | 65.7 cm (25.9 in) | 68.0 cm (26.8 in) | 70.3 cm (27.7 in) |
-| | Head Circ. | 40.2 cm (15.8 in) | 41.2 cm (16.2 in) | 42.2 cm (16.6 in) | 43.3 cm (17.0 in) | 44.5 cm (17.5 in) |
-| **9 Months** | Weight | 6.5 kg (14.3 lbs) | 7.3 kg (16.1 lbs) | 8.2 kg (18.1 lbs) | 9.3 kg (20.5 lbs) | 10.5 kg (23.1 lbs) |
-| | Length | 65.3 cm (25.7 in) | 67.7 cm (26.7 in) | 70.1 cm (27.6 in) | 72.6 cm (28.6 in) | 75.0 cm (29.5 in) |
-| | Head Circ. | 41.7 cm (16.4 in) | 42.8 cm (16.9 in) | 43.8 cm (17.2 in) | 45.0 cm (17.7 in) | 46.2 cm (18.2 in) |
-| **12 Months** | Weight | 7.0 kg (15.4 lbs) | 7.9 kg (17.4 lbs) | 8.9 kg (19.6 lbs) | 10.1 kg (22.3 lbs) | 11.5 kg (25.4 lbs) |
-| | Length | 68.9 cm (27.1 in) | 71.4 cm (28.1 in) | 74.0 cm (29.1 in) | 76.6 cm (30.2 in) | 79.2 cm (31.2 in) |
-| | Head Circ. | 42.8 cm (16.9 in) | 43.9 cm (17.3 in) | 44.9 cm (17.7 in) | 46.1 cm (18.1 in) | 47.3 cm (18.6 in) |
-| **18 Months** | Weight | 8.1 kg (17.9 lbs) | 9.1 kg (20.1 lbs) | 10.2 kg (22.5 lbs) | 11.6 kg (25.6 lbs) | 13.2 kg (29.1 lbs) |
-| | Length | 74.9 cm (29.5 in) | 77.7 cm (30.6 in) | 80.7 cm (31.8 in) | 83.6 cm (32.9 in) | 86.5 cm (34.1 in) |
-| | Head Circ. | 44.1 cm (17.4 in) | 45.2 cm (17.8 in) | 46.4 cm (18.3 in) | 47.6 cm (18.7 in) | 48.9 cm (19.3 in) |
-| **24 Months** | Weight | 9.0 kg (19.8 lbs) | 10.2 kg (22.5 lbs) | 11.5 kg (25.4 lbs) | 13.0 kg (28.7 lbs) | 14.8 kg (32.6 lbs) |
-| | Length | 80.0 cm (31.5 in) | 83.1 cm (32.7 in) | 86.4 cm (34.0 in) | 89.6 cm (35.3 in) | 92.9 cm (36.6 in) |
-| | Head Circ. | 45.0 cm (17.7 in) | 46.1 cm (18.1 in) | 47.4 cm (18.7 in) | 48.6 cm (19.1 in) | 50.0 cm (19.7 in) |
+| | Length | 45.6 cm (18.0 in) | 47.2 cm (18.6 in) | 49.1 cm (19.3 in) | 51.1 cm (20.1 in) | 52.6 cm (20.7 in) |
+| | Head Circ. | 31.7 cm (12.5 in) | 32.7 cm (12.9 in) | 33.9 cm (13.3 in) | 35.1 cm (13.8 in) | 36.1 cm (14.2 in) |
+| **3 Months** | Weight | 4.6 kg (10.1 lbs) | 5.1 kg (11.2 lbs) | 5.8 kg (12.8 lbs) | 6.6 kg (14.6 lbs) | 7.4 kg (16.3 lbs) |
+| | Length | 55.8 cm (22.0 in) | 57.6 cm (22.7 in) | 59.8 cm (23.5 in) | 62.0 cm (24.4 in) | 63.7 cm (25.1 in) |
+| | Head Circ. | 37.2 cm (14.6 in) | 38.2 cm (15.0 in) | 39.5 cm (15.6 in) | 40.8 cm (16.1 in) | 41.9 cm (16.5 in) |
+| **6 Months** | Weight | 5.8 kg (12.8 lbs) | 6.4 kg (14.1 lbs) | 7.3 kg (16.1 lbs) | 8.3 kg (18.3 lbs) | 9.2 kg (20.3 lbs) |
+| | Length | 61.5 cm (24.2 in) | 63.4 cm (25.0 in) | 65.7 cm (25.9 in) | 68.1 cm (26.8 in) | 70.0 cm (27.6 in) |
+| | Head Circ. | 39.7 cm (15.6 in) | 40.8 cm (16.1 in) | 42.2 cm (16.6 in) | 43.5 cm (17.1 in) | 44.6 cm (17.6 in) |
+| **9 Months** | Weight | 6.5 kg (14.3 lbs) | 7.2 kg (15.9 lbs) | 8.2 kg (18.1 lbs) | 9.3 kg (20.5 lbs) | 10.4 kg (22.9 lbs) |
+| | Length | 65.6 cm (25.8 in) | 67.6 cm (26.6 in) | 70.1 cm (27.6 in) | 72.6 cm (28.6 in) | 74.7 cm (29.4 in) |
+| | Head Circ. | 41.3 cm (16.3 in) | 42.4 cm (16.7 in) | 43.8 cm (17.2 in) | 45.2 cm (17.8 in) | 46.3 cm (18.2 in) |
+| **12 Months** | Weight | 7.1 kg (15.7 lbs) | 7.9 kg (17.4 lbs) | 8.9 kg (19.6 lbs) | 10.2 kg (22.5 lbs) | 11.3 kg (24.9 lbs) |
+| | Length | 69.2 cm (27.2 in) | 71.3 cm (28.1 in) | 74.0 cm (29.1 in) | 76.7 cm (30.2 in) | 78.8 cm (31.0 in) |
+| | Head Circ. | 42.3 cm (16.7 in) | 43.5 cm (17.1 in) | 44.9 cm (17.7 in) | 46.3 cm (18.2 in) | 47.4 cm (18.7 in) |
+| **18 Months** | Weight | 8.2 kg (18.1 lbs) | 9.0 kg (19.8 lbs) | 10.2 kg (22.5 lbs) | 11.6 kg (25.6 lbs) | 13.0 kg (28.7 lbs) |
+| | Length | 75.2 cm (29.6 in) | 77.7 cm (30.6 in) | 80.7 cm (31.8 in) | 83.7 cm (33.0 in) | 86.2 cm (33.9 in) |
+| | Head Circ. | 43.6 cm (17.2 in) | 44.8 cm (17.6 in) | 46.2 cm (18.2 in) | 47.7 cm (18.8 in) | 48.8 cm (19.2 in) |
+| **24 Months** | Weight | 9.2 kg (20.3 lbs) | 10.1 kg (22.3 lbs) | 11.5 kg (25.4 lbs) | 13.1 kg (28.9 lbs) | 14.6 kg (32.2 lbs) |
+| | Length | 80.3 cm (31.6 in) | 83.1 cm (32.7 in) | 86.4 cm (34.0 in) | 89.8 cm (35.4 in) | 92.5 cm (36.4 in) |
+| | Head Circ. | 44.5 cm (17.5 in) | 45.7 cm (18.0 in) | 47.2 cm (18.6 in) | 48.6 cm (19.1 in) | 49.8 cm (19.6 in) |
 
 ---
 
@@ -128,26 +132,26 @@ The WHO Child Growth Standards represent the international benchmark for breastf
 | Age | Metric | 3rd Percentile | 15th Percentile | 50th (Median) | 85th Percentile | 97th Percentile |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Birth** | Weight | 2.5 kg (5.5 lbs) | 2.9 kg (6.4 lbs) | 3.3 kg (7.3 lbs) | 3.9 kg (8.6 lbs) | 4.4 kg (9.7 lbs) |
-| | Length | 46.1 cm (18.1 in) | 48.0 cm (18.9 in) | 49.9 cm (19.6 in) | 51.8 cm (20.4 in) | 53.7 cm (21.1 in) |
-| | Head Circ. | 31.9 cm (12.6 in) | 33.2 cm (13.1 in) | 34.5 cm (13.6 in) | 35.7 cm (14.1 in) | 37.0 cm (14.6 in) |
-| **3 Months** | Weight | 5.0 kg (11.0 lbs) | 5.7 kg (12.6 lbs) | 6.4 kg (14.1 lbs) | 7.2 kg (15.9 lbs) | 8.0 kg (17.6 lbs) |
-| | Length | 57.3 cm (22.6 in) | 59.4 cm (23.4 in) | 61.4 cm (24.2 in) | 63.5 cm (25.0 in) | 65.5 cm (25.8 in) |
-| | Head Circ. | 38.3 cm (15.1 in) | 39.5 cm (15.6 in) | 40.5 cm (15.9 in) | 41.7 cm (16.4 in) | 42.7 cm (16.8 in) |
-| **6 Months** | Weight | 6.4 kg (14.1 lbs) | 7.1 kg (15.7 lbs) | 7.9 kg (17.4 lbs) | 8.9 kg (19.6 lbs) | 9.8 kg (21.6 lbs) |
-| | Length | 63.3 cm (24.9 in) | 65.5 cm (25.8 in) | 67.6 cm (26.6 in) | 70.0 cm (27.6 in) | 71.9 cm (28.3 in) |
-| | Head Circ. | 41.2 cm (16.2 in) | 42.2 cm (16.6 in) | 43.3 cm (17.0 in) | 44.5 cm (17.5 in) | 45.6 cm (18.0 in) |
-| **9 Months** | Weight | 7.1 kg (15.7 lbs) | 8.0 kg (17.6 lbs) | 8.9 kg (19.6 lbs) | 10.0 kg (22.0 lbs) | 11.0 kg (24.3 lbs) |
-| | Length | 67.5 cm (26.6 in) | 69.7 cm (27.4 in) | 72.0 cm (28.3 in) | 74.3 cm (29.3 in) | 76.5 cm (30.1 in) |
-| | Head Circ. | 42.8 cm (16.9 in) | 43.9 cm (17.3 in) | 45.0 cm (17.7 in) | 46.2 cm (18.2 in) | 47.3 cm (18.6 in) |
-| **12 Months** | Weight | 7.7 kg (17.0 lbs) | 8.6 kg (19.0 lbs) | 9.6 kg (21.2 lbs) | 10.8 kg (23.8 lbs) | 12.0 kg (26.5 lbs) |
-| | Length | 71.0 cm (28.0 in) | 73.4 cm (28.9 in) | 75.7 cm (29.8 in) | 78.1 cm (30.7 in) | 80.5 cm (31.7 in) |
-| | Head Circ. | 43.8 cm (17.2 in) | 45.0 cm (17.7 in) | 46.1 cm (18.1 in) | 47.3 cm (18.6 in) | 48.4 cm (19.1 in) |
-| **18 Months** | Weight | 8.8 kg (19.4 lbs) | 9.8 kg (21.6 lbs) | 10.9 kg (24.0 lbs) | 12.3 kg (27.1 lbs) | 13.7 kg (30.2 lbs) |
-| | Length | 76.9 cm (30.3 in) | 79.6 cm (31.3 in) | 82.3 cm (32.4 in) | 85.0 cm (33.5 in) | 87.7 cm (34.5 in) |
-| | Head Circ. | 45.1 cm (17.8 in) | 46.3 cm (18.2 in) | 47.6 cm (18.7 in) | 48.8 cm (19.2 in) | 50.1 cm (19.7 in) |
-| **24 Months** | Weight | 9.7 kg (21.4 lbs) | 10.8 kg (23.8 lbs) | 12.2 kg (26.9 lbs) | 13.7 kg (30.2 lbs) | 15.3 kg (33.7 lbs) |
-| | Length | 81.7 cm (32.2 in) | 84.6 cm (33.3 in) | 87.8 cm (34.6 in) | 90.8 cm (35.7 in) | 93.9 cm (37.0 in) |
-| | Head Circ. | 46.0 cm (18.1 in) | 47.3 cm (18.6 in) | 48.6 cm (19.1 in) | 49.9 cm (19.6 in) | 51.2 cm (20.2 in) |
+| | Length | 46.3 cm (18.2 in) | 47.9 cm (18.9 in) | 49.9 cm (19.6 in) | 51.8 cm (20.4 in) | 53.4 cm (21.0 in) |
+| | Head Circ. | 32.1 cm (12.6 in) | 33.1 cm (13.0 in) | 34.5 cm (13.6 in) | 35.8 cm (14.1 in) | 36.8 cm (14.5 in) |
+| **3 Months** | Weight | 5.1 kg (11.2 lbs) | 5.6 kg (12.3 lbs) | 6.4 kg (14.1 lbs) | 7.2 kg (15.9 lbs) | 7.9 kg (17.4 lbs) |
+| | Length | 57.6 cm (22.7 in) | 59.3 cm (23.3 in) | 61.4 cm (24.2 in) | 63.5 cm (25.0 in) | 65.3 cm (25.7 in) |
+| | Head Circ. | 38.3 cm (15.1 in) | 39.3 cm (15.5 in) | 40.5 cm (15.9 in) | 41.7 cm (16.4 in) | 42.7 cm (16.8 in) |
+| **6 Months** | Weight | 6.4 kg (14.1 lbs) | 7.1 kg (15.7 lbs) | 7.9 kg (17.4 lbs) | 8.9 kg (19.6 lbs) | 9.7 kg (21.4 lbs) |
+| | Length | 63.6 cm (25.0 in) | 65.4 cm (25.7 in) | 67.6 cm (26.6 in) | 69.8 cm (27.5 in) | 71.6 cm (28.2 in) |
+| | Head Circ. | 41.0 cm (16.1 in) | 42.1 cm (16.6 in) | 43.3 cm (17.0 in) | 44.6 cm (17.6 in) | 45.6 cm (18.0 in) |
+| **9 Months** | Weight | 7.2 kg (15.9 lbs) | 7.9 kg (17.4 lbs) | 8.9 kg (19.6 lbs) | 10.0 kg (22.0 lbs) | 10.9 kg (24.0 lbs) |
+| | Length | 67.7 cm (26.7 in) | 69.6 cm (27.4 in) | 72.0 cm (28.3 in) | 74.3 cm (29.3 in) | 76.2 cm (30.0 in) |
+| | Head Circ. | 42.6 cm (16.8 in) | 43.7 cm (17.2 in) | 45.0 cm (17.7 in) | 46.3 cm (18.2 in) | 47.4 cm (18.7 in) |
+| **12 Months** | Weight | 7.8 kg (17.2 lbs) | 8.6 kg (19.0 lbs) | 9.6 kg (21.2 lbs) | 10.8 kg (23.8 lbs) | 11.8 kg (26.0 lbs) |
+| | Length | 71.3 cm (28.1 in) | 73.3 cm (28.9 in) | 75.7 cm (29.8 in) | 78.2 cm (30.8 in) | 80.2 cm (31.6 in) |
+| | Head Circ. | 43.7 cm (17.2 in) | 44.7 cm (17.6 in) | 46.1 cm (18.1 in) | 47.4 cm (18.7 in) | 48.5 cm (19.1 in) |
+| **18 Months** | Weight | 8.9 kg (19.6 lbs) | 9.7 kg (21.4 lbs) | 10.9 kg (24.0 lbs) | 12.3 kg (27.1 lbs) | 13.5 kg (29.8 lbs) |
+| | Length | 77.2 cm (30.4 in) | 79.5 cm (31.3 in) | 82.3 cm (32.4 in) | 85.0 cm (33.5 in) | 87.3 cm (34.4 in) |
+| | Head Circ. | 44.9 cm (17.7 in) | 46.0 cm (18.1 in) | 47.4 cm (18.7 in) | 48.8 cm (19.2 in) | 49.9 cm (19.6 in) |
+| **24 Months** | Weight | 9.8 kg (21.6 lbs) | 10.8 kg (23.8 lbs) | 12.2 kg (26.9 lbs) | 13.7 kg (30.2 lbs) | 15.1 kg (33.3 lbs) |
+| | Length | 82.1 cm (32.3 in) | 84.6 cm (33.3 in) | 87.8 cm (34.6 in) | 91.0 cm (35.8 in) | 93.6 cm (36.9 in) |
+| | Head Circ. | 45.7 cm (18.0 in) | 46.9 cm (18.5 in) | 48.3 cm (19.0 in) | 49.7 cm (19.6 in) | 50.8 cm (20.0 in) |
 
 ---
 
@@ -175,7 +179,7 @@ The WHO Child Growth Standards represent the international benchmark for breastf
 ---
 
 ### Stage 2 Diet Chart: 7 to 8 Months (2 Meals Daily)
-* **Goal:** Fork-mashed texture, lentils, boiled egg yolk, dairy lipids (curd/yogurt), zinc boosting.
+* **Goal:** Fork-mashed texture, lentils, whole egg cooked until firm, dairy lipids (curd/yogurt), zinc boosting.
 * **Texture:** Thick puree and soft lumpy mash.
 
 | Time | Feed | Food Item & Calorie-Dense Fortification |
@@ -183,7 +187,7 @@ The WHO Child Growth Standards represent the international benchmark for breastf
 | **7:00 AM** | Breastmilk / Formula | Morning milk feed (6–8 oz / 180–240 ml) |
 | **9:00 AM** | **Solids 1 (Breakfast)**| **2 to 3 tablespoons**:<br>• Yellow moong dal + rice khichdi (thick mash) cooked with **1 tsp pure ghee** and cumin<br>*OR* Mashed ripe avocado + banana with whole milk curd/yogurt |
 | **11:30 AM** | Breastmilk / Formula | Pre-nap milk feed (5–7 oz / 150–210 ml) |
-| **2:00 PM** | **Solids 2 (Lunch)** | **2 to 3 tablespoons**:<br>• Steamed carrot, green pea, and potato mash with **1/2 tsp butter or ghee**<br>*OR* Hard-boiled egg yolk mashed with breastmilk and a drop of olive oil<br>*OR* Pureed lentil & pumpkin stew |
+| **2:00 PM** | **Solids 2 (Lunch)** | **2 to 3 tablespoons**:<br>• Steamed carrot, green pea, and potato mash with **1/2 tsp butter or ghee**<br>*OR* Whole egg, boiled until firm, mashed with breastmilk and a drop of olive oil<br>*OR* Pureed lentil & pumpkin stew |
 | **4:30 PM** | Breastmilk / Formula | Late afternoon milk feed (5–6 oz / 150–180 ml) |
 | **7:45 PM** | Breastmilk / Formula | Bedtime milk feed (6–8 oz / 180–240 ml) |
 
@@ -196,7 +200,7 @@ The WHO Child Growth Standards represent the international benchmark for breastf
 | Time | Feed | Food Item & Calorie-Dense Fortification |
 | :--- | :--- | :--- |
 | **7:00 AM** | Breastmilk / Formula | Morning milk feed (6–8 oz / 180–240 ml) |
-| **8:30 AM** | **Solids 1 (Breakfast)**| **3 to 4 tablespoons**:<br>• Scrambled egg yolk cooked in butter + soft avocado cubes<br>*OR* Sprouted ragi porridge with date paste and 1 tsp almond butter (thinned) + 1 tsp ghee |
+| **8:30 AM** | **Solids 1 (Breakfast)**| **3 to 4 tablespoons**:<br>• Whole egg scrambled in butter until firm + soft avocado cubes<br>*OR* Sprouted ragi porridge with date paste and 1 tsp almond butter (thinned) + 1 tsp ghee |
 | **11:30 AM** | Breastmilk / Formula | Pre-nap milk feed (5–6 oz / 150–180 ml) |
 | **1:00 PM** | **Solids 2 (Lunch)** | **3 to 4 tablespoons**:<br>• Thick vegetable-dal khichdi with ghee<br>• Finger food: steamed zucchini batons or sweet potato fingers |
 | **3:30 PM** | Breastmilk / Formula | Afternoon milk feed (5–6 oz / 150–180 ml) |
@@ -243,8 +247,8 @@ Medium-Chain Triglyceride (MCT) powder is a specialized clinical medical food pr
 3. **What It Cannot Promise**: MCT adds calories. It is not proven to add height. A Cochrane review of small trials in preterm babies found no clear difference in weight or length gain between high-MCT and low-MCT formula **[C]**. We found no trial in full-term babies with slow growth.
 
 ### Practical & Safe Administration Rules
-* **Exact Pediatric Dosage**: Strictly adhere to your pediatrician's prescribed dosage (typically starting at 0.5 g to 1.0 g per feed or per day).
-* **Gradual Introduction**: Rapid introduction can draw excess fluid into the intestine, leading to osmotic loose stools or mild cramping. Start at 1/4 to 1/2 the target dose for 3–4 days to allow intestinal adaptation, then increase to the full dose.
+* **Dose**: Give exactly the amount your pediatrician wrote down. This guide does not suggest a starting dose, because we found no good evidence for one.
+* **Build Up Slowly**: Too much too soon can draw fluid into the gut and cause loose stools or cramps. Ask your pediatrician how many days to take before the full amount.
 * **How to Mix**:
   - Dissolves easily in expressed breastmilk, prepared infant formula, or warm porridges (khichdi, oats, ragi, purees).
   - Stir thoroughly until fully dissolved.
@@ -288,7 +292,7 @@ Medium-Chain Triglyceride (MCT) powder is a specialized clinical medical food pr
 This is for a baby over 6 months whose pediatrician has confirmed slow growth. Agree each step with them first:
 
 ```
-  STEP 1: Caloric Fortification ──► Ghee, butter, olive oil, MCT powder
+  STEP 1: Caloric Fortification ──► Ghee, butter, olive oil (MCT only if prescribed)
   STEP 2: Stop Dilution Trap    ──► Discontinue thin dal water; feed thick purees
   STEP 3: Protect Milk Intake   ──► Maintain 24–30 oz (700–900 ml) daily
   STEP 4: Prescribed Only       ──► 400 IU vitamin D for all; more, or iron, only if prescribed
@@ -299,8 +303,8 @@ This is for a baby over 6 months whose pediatrician has confirmed slow growth. A
 ### 1. Fortify Every Single Bite (Caloric Density)
 Underweight babies have small stomachs (~200 ml capacity). Every spoonful must deliver maximum energy:
 * Add **1/2 to 1 teaspoon of pure desi ghee, cold-pressed coconut oil, or extra virgin olive oil** to every single bowl of food.
-* Incorporate **boiled egg yolk** (rich in choline and fats needed for nerve myelination). Its iron is poorly absorbed, so rely on dal, meat, fish, or iron-fortified cereal for iron.
-* Add **MCT powder** as prescribed by your pediatrician.
+* Offer **whole egg, cooked until firm** (protein, choline and fat). Egg's iron is poorly absorbed, so rely on dal, meat, fish, or iron-fortified cereal for iron.
+* Add **MCT powder** only if your pediatrician prescribed it.
 * Use full-fat unsweetened whole-milk yogurt, curd, or mashed fresh paneer.
 
 ### 2. Stop the "Caloric Dilution Trap"
@@ -337,10 +341,10 @@ Agree a date to weigh again. Go back sooner if weight falls or your baby seems u
 * **Preparation**: Whisk ragi flour in water until smooth. Cook on medium heat for 4–5 minutes until thick. Remove from heat, stir in thinned almond butter and ghee.
 * **Why It Helps**: Ragi is packed with calcium and iron; almond butter and ghee provide concentrated calories and healthy fats for brain development.
 
-### Recipe 3: Butter-Scrambled Egg Yolk & Avocado Mash
-* **Ingredients**: 1 egg yolk, 1/2 tsp butter, 1 tbsp mashed ripe avocado.
-* **Preparation**: Scramble the egg yolk in butter until it is firm all the way through, not runny. Mash together with ripe avocado.
-* **Why It Helps**: No sugar, and high in choline and healthy fats.
+### Recipe 3: Butter-Scrambled Egg & Avocado Mash
+* **Ingredients**: 1 whole egg, 1/2 tsp butter, 1 tbsp mashed ripe avocado.
+* **Preparation**: Scramble the whole egg in butter until it is firm all the way through, not runny. Mash together with ripe avocado.
+* **Why the Whole Egg**: The white holds most of the proteins that cause egg allergy. In trials, babies who ate cooked egg early had about 40% fewer egg allergies **[A]**. For the first few tries, give a tiny taste and follow the allergen steps in [Module 05](../05-infant-6-9-months/README.md).
 
 ### Recipe 4: Sweet Potato & Steamed Chicken Puree
 * **Ingredients**: 1/4 cup peeled diced sweet potato, 2 tbsp minced boneless chicken breast/thigh, 1/2 tsp olive oil.

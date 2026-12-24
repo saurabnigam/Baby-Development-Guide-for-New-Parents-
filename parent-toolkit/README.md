@@ -72,7 +72,7 @@ Complete nutrition, WHO growth percentiles, and clinical catch-up recovery:
 - Feeding frequency: normal care vs. special care month-by-month
 - Complete WHO Growth Standards reference tables (0 to 24 months) for girls and boys
 - Stage-by-stage diet charts and daily schedules from 6 months onward
-- Dr.-prescribed MCT powder guide (pharmacology, dosage, and mixing)
+- Dr.-prescribed MCT powder guide (how it works, safe mixing, and why only your doctor sets the dose)
 - One baby's prescribed supplement plan (Vitamin D 800 IU, Hemfer iron drops), shown as an example only — not a general recommendation
 - Step-by-step clinical course-correction framework for low weight and height
 - 7 energy-dense growth recipes for infants (6+ months)
@@ -80,7 +80,7 @@ Complete nutrition, WHO growth percentiles, and clinical catch-up recovery:
 ### 7. [Interactive Web Dashboard](../index.html)
 
 A standalone single-page interactive web application you can open directly in any browser:
-- Instant WHO percentile calculator for weight, length, and head circumference
+- Instant WHO percentile calculator for weight, length, and head circumference, with a check for weight that is low for length
 - Side-by-side normal care vs. special care feeding frequency comparator
 - Filterable stage-by-stage diet charts
 - Pharmacology reference and interactive recipe cards

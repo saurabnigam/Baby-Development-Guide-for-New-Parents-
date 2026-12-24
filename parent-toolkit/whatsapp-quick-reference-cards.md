@@ -84,7 +84,7 @@ _(Special Care / Catch-Up Weight Plan)_
 • ⚠️ *Rule:* Check the strength on your own bottle. Brands differ, so 2 drops of one is not 2 drops of another.
 
 3️⃣ *MCT Powder (Calorie Fortification for Weight):*
-• *Dose:* As prescribed by doctor (start with 0.5g–1.0g/feed and titrate)
+• *Dose:* Exactly what your doctor wrote down
 • *How to Mix:* Stir into warm porridge, khichdi, or puree *right before serving*.
 • ⚠️ *Rule:* Never boil MCT powder directly on the stove; do not give raw powder directly into mouth.
 ```
@@ -107,8 +107,9 @@ _(Special Care / Catch-Up Weight Plan)_
    • Stir in: 1/2 tsp smooth almond butter + 1/2 tsp ghee
    • Top with a splash of breastmilk or formula for creaminess
 
-3. *Butter-Scrambled Egg Yolk & Avocado:*
-   • 1 hard-boiled egg yolk mashed with 1 tbsp ripe avocado
+3. *Firm Egg & Avocado:*
+   • 1 whole egg, cooked until firm, mashed with 1 tbsp ripe avocado
+   • First time with egg? Start with a tiny taste
    • Add 1/2 tsp unsalted butter or olive oil
    • High in choline and healthy fats
 ```
@@ -139,8 +140,8 @@ When baby is overtired or crying inconsolably, trigger the *Calming Reflex*:
 🩺 *Checkup Questions for Our Pediatrician* 📝
 
 1. What is baby's current *Weight-for-Age* and *Length-for-Age* percentile on the WHO chart?
-2. What is the *Weight-for-Length* symmetry?
-3. What was our weight velocity (grams/day) over the last 30 days? (Target: ~15–20 g/day for 3–6m, ~12–15 g/day for 6–9m).
+2. Is *Weight-for-Length* above the 5th percentile?
+3. How many grams a day did baby gain since the last visit? (Average: about 16–17 g/day at 3–6m, 10–11 at 6–9m, 8 at 9–12m. These are averages, not targets.)
 4. Shall we continue MCT powder at the current dose or adjust?
 5. How long should we maintain the 800 IU Vitamin D therapeutic dose before stepping down to 400 IU?
 6. Check hemoglobin / iron status.
