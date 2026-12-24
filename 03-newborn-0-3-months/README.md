@@ -134,7 +134,7 @@ That last sentence matters. People shake babies partly because they feel they're
 
 If you're having thoughts of harming your baby or yourself, or you feel numb and nothing toward your baby at all — that is a **medical situation, and it is treatable.** It is not a character verdict.
 
-Call your doctor, midwife, or health visitor **today**. In the US you can also call or text **988**.
+Call your doctor, midwife, or health visitor **today**. In India you can also call **14416** (Tele-MANAS: free, 24 hours, many languages). In the US, call or text **988**. If you think you might act on the thought, hand the baby to someone you trust and call your emergency number (India **112**, US **911**).
 
 ---
 

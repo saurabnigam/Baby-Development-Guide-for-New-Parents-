@@ -6,7 +6,7 @@
 
 ## Key Takeaways
 
-- The "first 1,000 days" of brain development start at conception, not at birth — roughly 60% of that window is pregnancy plus the first months.
+- The "first 1,000 days" of brain development start at conception, not at birth. Pregnancy is about 270 of those days, more than a quarter.
 - A handful of nutrients (folate, iodine, iron, DHA, choline, B12) do disproportionate work in fetal brain construction; most matter *before* many people know they're pregnant.
 - The baby's auditory world begins in the third trimester: newborns arrive already preferring their mother's voice and the rhythms of the languages they heard.
 - Managing maternal stress and sleep is brain care, not self-indulgence — and the evidence says support, not guilt, is what helps.
