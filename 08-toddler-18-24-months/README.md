@@ -266,7 +266,7 @@ Everything from [Module 07](../07-toddler-12-18-months/README.md#safety-a-toddle
 
 - **Climbing is now serious.** They can get onto tables, worktops, and windowsills. Anchor everything; move furniture away from windows; fit window locks or guards
 - **Roads: hold hands, every single time**, no negotiation. Children under about 9 can't reliably judge how fast a car is coming
-- **Water:** never alone near baths, buckets, ponds, or paddling pools. Drowning is the leading cause of death for 1–4 year olds — see [Module 23](../23-life-skills-critical-moments/README.md#part-3-water--swimming)
+- **Water:** never alone near baths, buckets, ponds, or paddling pools. Drowning is one of the leading causes of death at ages 1–4 (first in the US, fourth worldwide) — see [Module 23](../23-life-skills-critical-moments/README.md#part-3-water--swimming)
 - **Button and coin-cell batteries** locked away. Same-day emergency if swallowed
 - **Start teaching, not just preventing.** "Hot", "we hold hands near roads", "we sit to eat". They can learn rules now, and taught rules travel to places you haven't childproofed
 

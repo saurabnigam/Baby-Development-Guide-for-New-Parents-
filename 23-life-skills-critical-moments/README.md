@@ -107,7 +107,7 @@ Typical windows. Individual children vary enormously, and for safety skills you 
 | Handwashing | 2 yr | 4–5 yr | |
 | Toilet independence | 2–3 yr | 3–4 yr | Readiness-led. Never forced |
 | Tidying up | 18 mo | Never fully — it's a family norm | |
-| Swim lessons | 1 yr+ | See Part 3 | AAP: consider from age 1 |
+| Swim lessons | 1 yr+ | See Part 3 | AAP: start after the first birthday |
 | Road safety (holding hand, rules) | 2 yr | **9–10 yr** for crossing alone | See Part 4 |
 | Pouring own drink | 2–3 yr | 4 yr | Small jug, low fill |
 | Scissors | 3 yr | 5 yr | |
@@ -193,7 +193,7 @@ What you actually do at this age is build comfort:
 
 ### 1–3 years: parent-and-child classes
 
-AAP guidance is that swim lessons **may be considered from age 1**, based on evidence that lessons in the 1–4 range are associated with reduced drowning risk. Choose based on your child's readiness, your pool access, and their comfort.
+The AAP updated its drowning policy in 2026. It advises starting swim lessons **after the first birthday**, because lessons at ages 1–4 go with a lower risk of drowning. Lessons are one layer, not the whole plan. The policy says no single method is enough on its own, so keep every layer above in place. Choose a class based on your child's readiness, your pool access, and their comfort.
 
 Skills at this stage:
 - Blowing bubbles (this is the foundation of everything — breath control comes before strokes)
@@ -488,14 +488,15 @@ As Simone Davies outlines in *The Montessori Toddler*, physical home design eith
 
 ### Progressive Real-World Independence Milestones
 
-In *The Anxious Generation*, Jonathan Haidt and Peter Gray document the dangerous loss of childhood real-world independence. Building life skills requires progressively releasing adult surveillance:
+In *The Anxious Generation*, Jonathan Haidt argues that children have lost too much real-world independence. His link from that to teen mental illness is disputed **[C]**. But step-by-step independence is worth building for its own sake. These steps follow the road rules in Part 4. Move a step later if your roads are busy.
 
 | Age | Progressive Autonomy Milestone | Safety & Scaffolding |
 | :--- | :--- | :--- |
-| **Age 5–6** | Walk 50 metres ahead on a familiar quiet sidewalk to wait at the corner | Establish clear boundary rule: *"Stop and plant your feet at every driveway and curb."* |
+| **Age 5–6** | Walk a few steps ahead on a pavement with no road to cross, and stop at a spot you agreed | You stay close enough to reach them. Hold hands near any road until at least 8. Rule: *"Stop and plant your feet at every driveway and curb."* |
 | **Age 7–8** | Go into a local corner shop alone with cash to buy a carton of milk / bread | Parent waits outside the storefront; child conducts transaction independently. |
-| **Age 8–10** | Walk or cycle to school / nearby park with a peer group (no adult) | Rehearsed route, knows emergency procedures, cell phone left at home or basic watch. |
+| **Age 9–11** | Walk to school or a nearby park with friends, on a known, quiet route | Walk it together 20 or more times first. They carry a basic phone or watch and know whom to call. |
 | **Age 11–13** | Navigate public transport (bus / metro) across town alone | Memorized phone numbers, map orientation skills, verified emergency check-in plan. |
+| **Age 12+** | Cycle on roads, after training, on a route you have ridden together | Helmet on every ride. |
 
 ---
 
@@ -607,7 +608,7 @@ Use the [Life Skills Tracker](../parent-toolkit/life-skills-tracker.md) in the P
 
 ## Research & Guidance Notes
 
-- **Drowning epidemiology and prevention:** AAP policy statement *Prevention of Drowning* (2019) — swimming lessons may be considered from age 1; four-sided pool fencing is the most effective single environmental intervention; there is no such thing as drown-proofing. WHO's *Global Report on Drowning* covers the international picture.
+- **Drowning epidemiology and prevention:** AAP policy statement [*Prevention of Drowning* (2026)](https://pubmed.ncbi.nlm.nih.gov/42144630/), which replaced the 2019 one — several layers together, because no single method is enough (we read its summary; the "after the first birthday" advice comes from the AAP's parent page, read in a search extract). [CDC](https://www.cdc.gov/drowning/prevention/index.html): formal lessons can lower the risk, but children still need close supervision. Four-sided pool fencing is the most effective single environmental intervention; there is no such thing as drown-proofing. WHO's *Global Report on Drowning* covers the international picture.
 - **Pool fencing:** systematic reviews consistently find isolation fencing that separates pool from house substantially outperforms perimeter fencing.
 - **Child pedestrian development:** children's ability to judge vehicle speed and distance, and their peripheral visual field, do not approach adult levels until roughly age 10 — the basis for the "hold hands to 8, no solo crossing before 9–10" guidance.
 - **Balance bikes:** motor-learning research and practice both support learning balance before pedalling; stabilisers do not transfer to independent riding.
