@@ -241,7 +241,7 @@ Ranked from highest to lowest expected value for a typical family. Health items 
 
 **Tier 1: Remove constraints (do these first)**
 - [ ] **Iodized salt in the kitchen.** NFHS-5 found 94.3% of Indian households use iodized salt. Check that yours is one of them, especially if you buy loose or "rock" salt (Module 25).
-- [ ] **Anemia screening.** 67.1% of Indian children aged 6-59 months were anemic in NFHS-5, up from 58.6% in NFHS-4. Ask your pediatrician when to check your child's hemoglobin, and whether your child should follow the national programme's preventive iron schedule (Anemia Mukt Bharat). Preventive iron is for preventing anemia, not for boosting IQ. Beyond that, give extra iron only for a deficiency your pediatrician has diagnosed (Module 30).
+- [ ] **Anemia screening.** About 2 in 5 Indian children aged 1-4 are anemic (40.5%, tested in blood from a vein). The often-quoted 67.1% used a finger-prick test that reads high (Module 34). Ask your pediatrician when to test your child's iron, and whether your child should follow the national programme's preventive iron schedule (Anemia Mukt Bharat). Preventive iron is for preventing anemia, not for boosting IQ. Beyond that, give extra iron only for a deficiency your pediatrician has diagnosed (Module 30).
 - [ ] **Cut lead sources.** Stop applying kajal or surma to babies. Surma and some kohl products are among the worst sources measured. Buy turmeric and other spice powders from reputable brands; lead chromate has been found in turmeric across South Asia. Avoid unregulated traditional remedies. Ask about a blood lead test if you live near battery recycling or old paint. A 2025 pooling of 51 Indian studies found an average blood lead of 10.4 µg/dL, nearly 3 times the US reference value of 3.5. Many of those studies were done where lead exposure was already suspected, so the true national average may be lower (Module 33).
 - [ ] **Vegetarian households:** discuss B12 for mother and child with your doctor (Modules 15, 30).
 - [ ] **Birth plan:** ask for delayed cord clamping (at least 1 minute) if the baby does not need resuscitation (Module 25).
@@ -305,7 +305,7 @@ The pattern repeats from Module 29. The expensive products rent the ingredients 
 - Indian children's pooled blood lead 10.4 µg/dL (2025 meta-analysis). https://pubmed.ncbi.nlm.nih.gov/40104047/
 - AAP (2024), lead in traditional cosmetics including surma and kohl. https://pubmed.ncbi.nlm.nih.gov/39352031/
 - Forsyth et al. (2024), lead chromate in turmeric across South Asia. https://pubmed.ncbi.nlm.nih.gov/39053552/
-- NFHS-5 India fact sheet (iodized salt 94.3%; child anemia 67.1%). https://dhsprogram.com/pubs/pdf/OF43/India_National_Fact_Sheet.pdf
+- NFHS-5 India fact sheet (iodized salt 94.3%; child anemia 67.1% by finger prick). https://dhsprogram.com/pubs/pdf/OF43/India_National_Fact_Sheet.pdf ; CNNS child anemia 40.5%, vein blood (Yadav et al. 2024). https://pubmed.ncbi.nlm.nih.gov/38236794/
 - Wai, Lubinski & Benbow (2009), spatial ability and STEM outcomes in long-term studies of talented youth, *Journal of Educational Psychology*.
 - Pasricha et al. (2021), BRISC iron trial, NEJM. https://pubmed.ncbi.nlm.nih.gov/34496174/
 - Andersson et al. (2015), cord clamping, 4-year outcomes; Isacson et al. (2025), 10-year ADHD null. https://pubmed.ncbi.nlm.nih.gov/26010418/ ; https://pubmed.ncbi.nlm.nih.gov/40744000/

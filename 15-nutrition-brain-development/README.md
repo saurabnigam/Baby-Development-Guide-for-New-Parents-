@@ -276,7 +276,7 @@ The nutrient numbers in Modules 13 and 14 are mostly US values (IOM, NIH). India
 
 Indian iron values are much higher partly because iron from cereal-and-dal diets is absorbed less well. ICMR-NIN also advises using its lower EAR (average requirement) values, not the RDA, when planning a family's daily menu. Confirm anything for your own child with your pediatrician.
 
-India's child anemia rate rose between the last two national surveys, from 58.5% to 67.1% of children aged 6-59 months (NFHS-4 to NFHS-5) **[A]**. Module 30 covers India's Anemia Mukt Bharat programme, which offers free iron-folic acid supplements to children, adolescents, and mothers.
+About 2 in 5 Indian children aged 1-4 are anemic (40.5% in the national survey that took blood from a vein) **[A]**. The higher figure you may see, 67.1%, came from finger-prick tests, which read high (Module 34). Module 30 covers India's Anemia Mukt Bharat programme, which offers free iron-folic acid supplements to children, adolescents, and mothers.
 
 ---
 
