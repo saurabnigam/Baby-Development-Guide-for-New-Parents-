@@ -395,7 +395,7 @@ Module 32's sleep and nap table; Module 16's "wake windows" and "sleep regressio
 
 Eight research passes looked for what changed since September 2026, and for older claims that were wrong. They covered infant health, feeding and pregnancy, development, screens and AI, toxins, learning, behaviour and mental health, and India policy.
 
-**What "checked" means here.** A graded claim went in only after its paper was opened: the record and abstract, or the full text where it is free, through Europe PMC, PubMed, OpenAlex or Crossref, or the CDC page itself. The WHO, AAP, FDA, NICE and Indian government sites could not be reached. Facts from them were seen only as search extracts. They carry no grade, are worded as "reported", and are listed below.
+**What "checked" means here.** A graded claim went in only after its paper was opened: the record and abstract, or the full text where it is free, through Europe PMC, PubMed, OpenAlex or Crossref, or the CDC page itself. The WHO, AAP, FDA, NICE and Indian government sites could not be reached. Facts from them were seen only as search extracts. They carry no grade of their own. Most say "reported" in the text or are flagged in the module's reference list. Safety warnings and laws are stated plainly. All are listed below.
 
 ### Errors that could have harmed a child, now fixed
 
@@ -428,11 +428,12 @@ All 297 PubMed, PMC and DOI links were checked by machine against the paper the 
 
 ### In the guide, but seen only in search extracts
 
-- **34:** health-ministry age limits for cough syrups; the "ORS" naming rule; US warning on baby loungers; Section 199A penalties for under-age driving; SAMPADA anaemia figure; India's birth doses; pausing iron syrup in illness.
+- **34:** health-ministry age limits for cough syrups; the "ORS" naming rule; US warning on baby loungers; Section 199A penalties for under-age driving; SAMPADA anaemia figure; India's birth doses; pausing iron syrup in illness, and the thalassaemia caution.
 - **03:** which formula recalls were in the news; loungers. **23:** "start lessons after the first birthday". **35:** FDA warning on head-shaping pillows.
 - **25:** details of the FDA panel on antidepressants; when to stop GLP-1 medicines; India's two diabetes tests.
-- **36:** WHO and AAP positions; the disability rules of November 2026; the CBSE window; stem-cell registration.
-- **37:** the 2-hour removal rule; NCMEC's 2025 count; money-game law dates; the NCPCR draft; the Character.AI sale; AI-toy tests and the California and New York laws; nicotine-pouch order; the 2024 student-suicide figure.
+- **31:** that the anganwadi worker trial was in Tamil Nadu. The paper's summary says only "India's ICDS programme".
+- **36:** WHO and AAP positions; the disability rules of November 2026; the CBSE window; stem-cell registration; that the FDA's 2025 weight-loss warning is about long-acting stimulants.
+- **37:** the 2-hour removal rule; calling 1930 when money was paid; NCMEC's 2025 count; money-game law dates; the NCPCR draft; the Character.AI sale; AI-toy tests and the California and New York laws; nicotine-pouch order; the 2024 student-suicide figure.
 - **14:** the CBSE rule on missing three or more papers in February.
 
 ### Held back until the source can be opened
@@ -458,7 +459,6 @@ These were found but not added: 2026 creche rules; Karnataka's Class 1 entry age
 
 - **Re-check by date:** NCPCR comments close 20 January 2027; India's parental-consent rule starts about May 2027; the US vaccine schedule is in court.
 - The dashboard loads its styling from a Google development address. If that address goes away, all tabs show at once without styling. A local copy would remove the risk.
-- [prd.md](prd.md) lists modules only up to 24.
 - The Phase 10 list of lower-priority readability suggestions, and the missing recurring sections in Modules 21–24.
 
 ---

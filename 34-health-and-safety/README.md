@@ -113,7 +113,7 @@ The HPV vaccine prevents most cervical cancers. It works best when given years b
 
 ### RSV: Ask If Your Baby Was Born Early or Has a Long-Term Illness
 
-RSV is a common virus that can cause a serious chest infection in young babies. The WHO recommends that countries protect babies with a vaccine for the mother, or with one antibody injection for the baby [A]. In the US, the AAP advises protection for every baby under 8 months in the RSV season [A]. India is more cautious for now. The IAP recommends the injection (nirsevimab) for high-risk babies, after a talk with the parents [A]. Ask your pediatrician before you leave the hospital.
+RSV is a common virus that can cause a serious chest infection in young babies. The WHO recommends that countries protect babies with a vaccine for the mother, or with one antibody injection for the baby [A]. In the US, the AAP advises protection for every baby under 8 months in their first RSV season, unless the mother had the vaccine while pregnant [A]. India is more cautious for now. The IAP recommends the injection (nirsevimab) for high-risk babies, after a talk with the parents [A]. Ask your pediatrician before you leave the hospital.
 
 ---
 
