@@ -326,7 +326,7 @@ What helps:
 - **Stop public comparisons.** Relatives' results, cousins' ranks, and WhatsApp toppers' lists are not motivation. They add pressure without adding skill.
 - **Watch for warning signs** during exam season: withdrawal, hopeless talk, not sleeping or sleeping all day, dropping friends and food. Act early (see Red Flags above, and Module 37's crisis plan).
 
-**If your teen talks about suicide or self-harm, act the same day.** Stay with them, remove easy access to medicines and other means, and get help. In India, call Tele-MANAS on **14416** (or 1800-89-14416): free, 24 hours a day, in English and 20 Indian languages. In an emergency, call 112. Module 37 has a full crisis plan to prepare before you ever need it.
+**If your teen talks about suicide or self-harm, act the same day.** Stay with them, remove easy access to medicines and other means, and get help. In India, call Tele-MANAS on **14416** (or 1-800-891-4416): free, 24 hours a day, in English and 20 Indian languages. In an emergency, call 112. Module 37 has a full crisis plan to prepare before you ever need it.
 
 ---
 

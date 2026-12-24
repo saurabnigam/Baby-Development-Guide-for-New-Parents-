@@ -46,7 +46,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 | **22. The Explosive Child**<br>Dr. Ross W. Greene | **4.27 / 5**<br>(26k+ ratings) | Collaborative & Proactive Solutions (Plan B) | • [Module 19](../19-common-challenges/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[B]** In trials, about as good as standard parent training. |
 | **23. The Montessori Toddler / Baby**<br>Simone Davies | **4.32 / 5**<br>(18k+ ratings) | Prepared Environment, Child-Led Independence | • [Module 04](../04-infant-3-6-months/README.md)<br>• [Module 07](../07-toddler-12-18-months/README.md)<br>• [Module 17](../17-play-based-learning/README.md)<br>• [Module 23](../23-life-skills-critical-moments/README.md) | **[C]** for doing it at home. The school version has one good US trial **[B]** (Module 31). |
 | **24. Raising Good Humans**<br>Hunter Clarke-Fields | **4.19 / 5**<br>(15k+ ratings) | Mindful Parenting & Parental Emotional Triggers | • [Module 19](../19-common-challenges/README.md)<br>• [Module 21](../21-building-eq/README.md) | **[C]** Sensible practice for parents. |
-| **25. The Wonder Weeks**<br>Frans Plooij & Hetty van de Rijt | **3.86 / 5**<br>(26k+ ratings) | 10 Predictable "Mental Leaps" & Fussy Phases | • [Module 02](../02-milestones-overview/README.md)<br>• [Module 20](../20-resources-faq/README.md) | **[D]** Not confirmed: a later study (de Weerth) did not find the fixed weekly leaps. |
+| **25. The Wonder Weeks**<br>Frans Plooij & Hetty van de Rijt | **3.86 / 5**<br>(26k+ ratings) | 10 Predictable "Mental Leaps" & Fussy Phases | • [Module 02](../02-milestones-overview/README.md)<br>• [Module 20](../20-resources-faq/README.md) | **[D]** Not confirmed: a small 1998 study (de Weerth) did not find the fixed weekly leaps. |
 
 ---
 
@@ -436,7 +436,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 02 (Milestones Overview):** Natural variability in developmental timing.
   - **Module 20 (Resources, FAQ & What We Got Wrong):** Included in the debunking table of claims that lack empirical replication.
 * **The Scientific Fact-Check & Clinical Reality:**
-  - **Not confirmed:** Carolina de Weerth and a colleague looked for the timed leaps by following babies closely. Her study found **no evidence for fixed leaps** at set calendar weeks.
+  - **Not confirmed:** Carolina de Weerth and Paul van Geert looked for the timed leaps by watching babies every week for 15 months. [Their 1998 study](https://doi.org/10.1111/j.2044-835x.1998.tb00748.x) **did not find the 10 periods**. It followed only four babies, so it cannot settle the question either. The studies behind the book were small too (15 and 18 babies).
   - **The "Baby Horoscope" Effect:** While infants undoubtedly experience non-linear bursts of rapid cognitive and motor development paired with fussy phases, developmental timing is individualized. Fixed weekly leap schedules create unnecessary parental anxiety, leading parents to worry when their child does not exhibit fussy leaps or skill milestones on the app's exact timetable.
   - **What to do:** Value the book for its positive parent-child interaction suggestions, but discard its rigid calendar leap schedules. Observe your baby's individual cues rather than an app's calendar.
 

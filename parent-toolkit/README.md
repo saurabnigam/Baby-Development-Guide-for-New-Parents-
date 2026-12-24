@@ -91,7 +91,7 @@ A standalone single-page interactive web application you can open directly in an
 An exhaustive cross-correlation of 25 best-selling parenting and child psychology books (from Goodreads and Amazon):
 - Ratings, reviews, and foundational theories across 6 categories (Pediatrics, Brain Science & EQ, Communication & Discipline, Feeding & Picky Eating, Cognition & Free Play, Sleep Science)
 - Direct mapping to the 24 guide chapters
-- Scientific consensus fact-checks (e.g. *The Wonder Weeks* replication failure, AAP swaddling safety boundaries for the "5 S's", pure BLW vs. hybrid feeding, sleep training 5-year cortisol outcomes)
+- Scientific consensus fact-checks (e.g. why *The Wonder Weeks* calendar is not proven, AAP swaddling safety boundaries for the "5 S's", pure BLW vs. hybrid feeding, the sleep-training follow-up at age 6)
 - Actionable clinical takeaways for parents
 
 ### 9. [WhatsApp Quick-Reference Cards](whatsapp-quick-reference-cards.md)

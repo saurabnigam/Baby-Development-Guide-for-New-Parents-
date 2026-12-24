@@ -142,7 +142,7 @@ Think of a parent who read the popular books of the 2000s: praise effort, drill 
 | **EQ beats IQ** | Emotional intelligence predicts success better than IQ | IQ remains the stronger single predictor of performance. In a 2011 meta-analysis, EI measures had a modest correlation with job performance (about 0.24-0.30) and added a little on top of IQ and personality. **[B]** |
 | **Bilingual brain advantage** | Bilingual children have better executive function | Probably zero. In children aged 3 to 17, a 2021 meta-analysis found a tiny average advantage (g = 0.08) that vanished after correcting for publication bias. Reviews in adults agree (Lehtonen 2018; Paap 2026). **[B]** Don't choose bilingualism for an IQ or executive-function boost. Two languages are their own reward (Module 26). |
 | **Walking vs talking trade-off** | Babies stall in talking while learning to walk | The one direct test we found (2014) points the other way. In 44 infants followed every 2 weeks, starting to walk went with a *jump* in understood and spoken words. **[C]** small studies |
-| **Wonder Weeks "leaps"** | Fussy "leaps" arrive on fixed weeks for every baby | Based on small observational studies (15 Dutch families originally; a 2002 Catalan follow-up of 18 babies also reported regression periods). We found no large independent study confirming fixed-week leaps. **[D]** Fussy phases are real; the calendar is not proven. |
+| **Wonder Weeks "leaps"** | Fussy "leaps" arrive on fixed weeks for every baby | Based on small observational studies (15 Dutch families originally; a 2002 Catalan follow-up of 18 babies also reported regression periods). A 1998 study that watched four babies every week for 15 months did not find the 10 periods. We found no large independent study confirming fixed-week leaps. **[D]** Fussy phases are real; the calendar is not proven. |
 | **Cash changes baby brains** | 2022 headline: cash to mothers rewires infant brains | At age 4, the same trial found no cognitive effect (2025-2026). **[B]** |
 | **Prenatal DHA for IQ** | Fish oil in pregnancy builds a smarter baby | A 2026 meta-analysis of 21 trials found no neurodevelopmental benefit. **[A]** |
 
@@ -345,7 +345,7 @@ The pattern repeats from Module 29. The expensive products rent the ingredients 
 - O'Boyle et al. (2011), emotional intelligence and job performance. https://onlinelibrary.wiley.com/doi/10.1002/job.714
 - Lowe et al. (2021), bilingual advantage in children. https://pubmed.ncbi.nlm.nih.gov/34213379/ ; Lehtonen et al. (2018), bilingual executive-function advantage. https://doi.org/10.1037/bul0000142 ; Paap et al. (2026). https://pubmed.ncbi.nlm.nih.gov/39946611/
 - Walle & Campos (2014), walking onset and language growth. https://pubmed.ncbi.nlm.nih.gov/23750505/
-- Sadurní & Rostan (2002), regression periods in 18 Catalan infants (the Wonder Weeks basis). https://pubmed.ncbi.nlm.nih.gov/12025364/
+- Sadurní & Rostan (2002), regression periods in 18 Catalan infants (the Wonder Weeks basis). https://pubmed.ncbi.nlm.nih.gov/12025364/ ; de Weerth & van Geert (1998), four infants, no support for 10 timed periods. https://doi.org/10.1111/j.2044-835x.1998.tb00748.x
 - Lubinski & Benbow (2006), SMPY. https://journals.sagepub.com/doi/10.1111/j.1745-6916.2006.00019.x
 - Rogers (2015), acceleration synthesis in *A Nation Empowered*. https://ncrge.uconn.edu/wp-content/uploads/sites/982/2022/12/ch2-A-Nation-Empowered-Vol2-2.pdf
 - Duncan et al. (2007), early maths predicts later achievement. https://pubmed.ncbi.nlm.nih.gov/18020822/

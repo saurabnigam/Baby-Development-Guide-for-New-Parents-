@@ -3,7 +3,7 @@
 > Status of the red-team review and content build.
 > Findings are defined in [RED-TEAM-REVIEW.md](RED-TEAM-REVIEW.md); this file tracks what's been done about them.
 
-**Last updated:** 2026-08-10 — chapter-by-chapter pass complete; post-review consistency fixes applied
+**Last updated:** 2026-12-24 — December 2026 refresh (Phase 11)
 
 ---
 
@@ -32,6 +32,8 @@
 | **7** | Depth parity across age modules | 11 | 11 | ✅ |
 | **8** | **Chapter-by-chapter rewrite pass** | 20 | 20 | ✅ |
 | | **Total** | **158** | **159** | **99%** |
+
+Phases 9 to 11 are research refreshes. They are written up in their own sections below, not counted in this table.
 
 ---
 
@@ -372,7 +374,7 @@ medium fixes (fever threshold for armpit vs rectal readings; bed-sharing harm-re
 children; skin-lightening creams and sambrani smoke as exposures; water testing in India; tobacco in Key
 Takeaways; AAP 2026 screen policy; outdoor-time trial wording; ADHD and CBSE details; M-CHAT access; iodine and
 bilingualism evidence levels; corrected citations). An audit found that the automatic pass had pasted about 8
-reviewer *instructions* into the text; all were resolved and a pattern scan now finds none.
+reviewer *instructions* into the text; all were resolved and a pattern scan now finds none. *(Correction, December 2026: this was wrong. About 30 pasted notes and 2 broken tables were still in Modules 31–34 and 36. See Phase 11.)*
 
 **Unreviewed modules:** Modules 35 and 37 read in full by hand. Both hold up; small fixes to 35 (walker
 citation, safest option for nazar threads first, IAP screen rule on the house rulebook).
@@ -385,7 +387,79 @@ Module 32's sleep and nap table; Module 16's "wake windows" and "sleep regressio
 - About 90 lower-priority reviewer suggestions (mostly structure and readability: split long paragraphs in 31, shorten evidence-heavy table cells in 33 and 36, turn Module 32's Elite Edge into a table, move effect-size detail from 36's body to its Research Notes).
 - Some content repeats across 31 and 36 (SMPY and acceleration figures); a later pass could keep the detail in 31 only.
 - The four recurring sections are still missing from Modules 21–24.
-- NFHS-6 figures quoted in Module 35 could not be independently checked in this pass.
+- NFHS-6 figures quoted in Module 35 could not be independently checked in this pass. *(Closed in Phase 11: they match a 2026 paper that quotes the fact sheets.)*
+
+---
+
+## Phase 11 — December 2026 refresh (2026-12-24) ✅
+
+Eight research passes looked for what changed since September 2026, and for older claims that were wrong. They covered infant health, feeding and pregnancy, development, screens and AI, toxins, learning, behaviour and mental health, and India policy.
+
+**What "checked" means here.** A graded claim went in only after its paper was opened: the record and abstract, or the full text where it is free, through Europe PMC, PubMed, OpenAlex or Crossref, or the CDC page itself. The WHO, AAP, FDA, NICE and Indian government sites could not be reached. Facts from them were seen only as search extracts. They carry no grade, are worded as "reported", and are listed below.
+
+### Errors that could have harmed a child, now fixed
+
+| What was wrong | Where | Now |
+|---|---|---|
+| The dashboard told parents of any baby under the 15th percentile to start one baby's prescription (800 IU vitamin D, iron drops, MCT powder) | index.html, toolkit | It never suggests a supplement or a dose. It says when to call the pediatrician |
+| The growth calculator could call a long, thin baby "within the usual range", and passed blank boxes | index.html | Weight is checked against length (5th percentile, AAP 2026). Blank boxes are named |
+| Head-size table: outer percentiles too narrow, 18- and 24-month medians 0.2–0.3 cm too high | index.html, diet-chart guide | Read again from the WHO-based charts the CDC publishes. Fit error at most 0.02 cm for head size, 0.04 kg for weight |
+| Two-word phrases listed at 30 months, no check for a child with no words at 16 months | 00, 02, 07, 08, 09 | 24 months, per the CDC list; 16 months for no words. Red-team item B10 caused this and is reversed |
+| UK and Ireland text-line numbers wrong; no Indian number next to some low-mood advice | 19, 20, 24, 25 | Corrected and added |
+| Air-quality table let under-5s play outside in "Poor" air | 33 | Under-5s and pregnant women stay in from AQI 201 |
+| The independence table let 8–10 year olds cycle to school alone, against the module's own road rules | 23 | Table follows the road rules: walks with friends at 9–11, cycles on roads from 12 |
+| About 30 reviewer notes and 2 broken tables in the text parents read | 31–34, 36 | Carried out or removed; lost sentences restored |
+| The books tab and footer were hidden by unclosed tags | index.html | Visible, and tested |
+
+### Main evidence changes
+
+- **Development (36, 08):** new MMR and paracetamol studies; the folinic acid trial is retracted; two 2026 autism-therapy studies; the 2025 dyslexia definition.
+- **Feeding and pregnancy (03, 05, 25, 30):** AAP 2026 iron report; calcium in pregnancy now **[C]** after the 2025 Cochrane review; infant formula and botulism outbreaks; diabetes test, aspirin, caffeine and GLP-1 medicines added.
+- **Health (34):** cough syrups, look-alike ORS, RSV, dengue vaccine, water beads, AAP 2026 drowning policy; anaemia is about 2 in 5 by vein blood, not 67% by finger prick.
+- **Toxins (33):** sindoor, unsafe water, coils, gas stoves; fluoride and plastics studies from 2025–26.
+- **Screens and AI (18, 37):** the 2026 AI review is a hospital team's expert opinion, not AAP policy, so it moved from **[A]** to **[C]**; phone-free schools cut phone use but average test scores hardly move.
+- **Sleep, discipline, play (16, 17, 19, 24, 28):** the age-6 sleep-training follow-up reached 225 of 326 families; time-in is untested, not "the better default"; mindfulness is no longer in the "what works" list; physical-punishment review of 189 studies in 92 countries.
+- **Learning (01, 13, 22, 31):** tutoring 0.29 SD in the published review, not 0.37; self-control skills reach adult level at about 18–20; Indian home-visit, anganwadi and market-maths trials added; the bilingual advantage in children is probably zero.
+- **Books (20, toolkit, dashboard):** each of the 25 books has a grade and a fact check. The study against *The Wonder Weeks* followed only four babies, and the text now says so. An unsourced allegation about a named researcher was removed.
+
+### Links
+
+All 297 PubMed, PMC and DOI links were checked by machine against the paper the text names. Three opened unrelated papers and are fixed (word gap, synapse growth, ADHD criteria). No cited paper is retracted, except the folinic acid trial, which the guide cites as retracted. Links to websites (WHO, AAP, government pages, news) were not re-opened.
+
+### In the guide, but seen only in search extracts
+
+- **34:** health-ministry age limits for cough syrups; the "ORS" naming rule; US warning on baby loungers; Section 199A penalties for under-age driving; SAMPADA anaemia figure; India's birth doses; pausing iron syrup in illness.
+- **03:** which formula recalls were in the news; loungers. **23:** "start lessons after the first birthday". **35:** FDA warning on head-shaping pillows.
+- **25:** details of the FDA panel on antidepressants; when to stop GLP-1 medicines; India's two diabetes tests.
+- **36:** WHO and AAP positions; the disability rules of November 2026; the CBSE window; stem-cell registration.
+- **37:** the 2-hour removal rule; NCMEC's 2025 count; money-game law dates; the NCPCR draft; the Character.AI sale; AI-toy tests and the California and New York laws; nicotine-pouch order; the 2024 student-suicide figure.
+- **14:** the CBSE rule on missing three or more papers in February.
+
+### Held back until the source can be opened
+
+These were found but not added: 2026 creche rules; Karnataka's Class 1 entry age; RBSK's move from 32 to 38 conditions; iron drops for low-birth-weight babies; CBSE third-language rules; police-check fee; Tele-MANAS language count; how far 1098 has moved to 112; U-WIN and private-clinic doses; Palna numbers; SAMPADA B12 figures; rules on sugar in packaged baby food; the Supreme Court order on pads and toilets in schools; Karnataka's draft coaching rules; India's under-18 road-death counts; new embryo-score claims and the rulings on them; Australia's official six-month report on its age limit.
+
+### Looked at and not used
+
+| | Item | Why |
+|---|------|-----|
+| ➖ | "195 studies" and "16 of 19 outcomes" for the punishment review | The paper's abstract says 189 studies and gives no such count |
+| ➖ | Cannabis hazard ratios 2.19 and 2.01 | From the simpler model. The guide uses 1.92 and 1.73, which allow for earlier mental illness |
+| ➖ | "20 minutes of recess a day" as an AAP rule | Not in the policy's abstract |
+| ➖ | "All cough syrups now need a prescription" | News and legal sources disagree |
+| ➖ | IQ gain fading by age 7 in Cuttack | Seen only in a search extract. The Bangladesh follow-up, which was opened, makes the same point |
+| ➖ | Anti-choking suction devices | Only a second option after back blows and thrusts fail, and seen only in an extract. Adding it could distract from the first step |
+| ➖ | US court ruling on weighted sleep sacks | The only source was a press release from one side. The advice has not changed |
+| ➖ | A 2026 choline trial (206 women) | About a third of the women were lost to follow-up |
+| ➖ | Blood lead results from Tamil Nadu (39%) | Could not find how many children were tested |
+| ➖ | PFAS and flame retardants | Mixed results and no 2026 meta-analysis |
+
+### Still open
+
+- **Re-check by date:** NCPCR comments close 20 January 2027; India's parental-consent rule starts about May 2027; the US vaccine schedule is in court.
+- The dashboard loads its styling from a Google development address. If that address goes away, all tabs show at once without styling. A local copy would remove the risk.
+- [prd.md](prd.md) lists modules only up to 24.
+- The Phase 10 list of lower-priority readability suggestions, and the missing recurring sections in Modules 21–24.
 
 ---
 

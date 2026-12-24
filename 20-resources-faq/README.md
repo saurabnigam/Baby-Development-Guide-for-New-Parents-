@@ -156,7 +156,7 @@ Every one of these appears constantly in parenting content. Several appeared in 
 | **"Delay peanuts and eggs to prevent allergy"** | **Reversed.** Early introduction reduces allergy substantially. [The trial](../05-infant-6-9-months/README.md#allergens-the-advice-has-reversed) |
 | **"Crawling is a milestone"** | Removed from CDC checklists. 4.3% of healthy children never crawl on hands and knees |
 | **"Baby walkers help babies walk"** | They don't, and may delay it. ~230,000 US emergency visits over 25 years. Banned in Canada. [More](../06-infant-9-12-months/README.md#sit-in-baby-walkers-please-dont) |
-| **"All babies go through 10 strictly timed 'mental leaps' (The Wonder Weeks)"** | **Failed replication.** A detailed longitudinal attempt to replicate the fixed calendar leaps (de Weerth, 1997) found no statistical evidence for fixed weekly timing. Development is non-linear and individualized; rigid leap calendars act like a "baby horoscope" and generate unnecessary parental anxiety. [Full analysis](../parent-toolkit/popular-books-and-literature-correlation.md#25-the-wonder-weeks-a-critical-examination) |
+| **"All babies go through 10 strictly timed 'mental leaps' (The Wonder Weeks)"** | **Not confirmed.** [A 1998 study](https://doi.org/10.1111/j.2044-835x.1998.tb00748.x) watched four babies every week for 15 months and did not find the 10 timed periods. The studies on both sides are tiny (15, 18 and 4 babies). Fussy phases are real. The calendar is not proven, and worrying about it helps nobody. [Full analysis](../parent-toolkit/popular-books-and-literature-correlation.md#25-the-wonder-weeks-a-critical-examination) |
 
 **The pattern worth noticing:** the sticky claims are the dramatic ones. A finding that says *this one thing determines your child's future* travels much further than *it's complicated and the effect is modest*. Be suspicious of parenting advice that is very confident and very simple.
 
@@ -236,7 +236,7 @@ Worth knowing, so you can judge it.
 
 **What was done:** every claim was checked against a primary source during writing. Where a source couldn't be verified, the claim was removed rather than kept — including several well-known figures. Where evidence is contested, the guide says so instead of picking the more compelling side.
 
-**Four citations were caught pointing at completely unrelated papers** during checking — a study on peritoneal dialysis, one on neonatal glucose monitors, one on bacterial sigma factors, and one on brachial plexus injury. All would have looked entirely plausible in a reference list. This is why every reference here carries a link: so you can check.
+**Four citations were caught pointing at completely unrelated papers** during checking — a study on peritoneal dialysis, one on neonatal glucose monitors, one on bacterial sigma factors, and one on brachial plexus injury. All would have looked entirely plausible in a reference list. In December 2026 we checked all of the guide's PubMed, PMC and DOI links by machine and found three more: one opened a paper on bacteria, one a paper on ear injury, and one a different ADHD article. All are fixed. This is why every reference here carries a link: so you can check.
 
 **What's still incomplete** is tracked openly in [TRACKER.md](../TRACKER.md), and the original audit that started this work is in [RED-TEAM-REVIEW.md](../RED-TEAM-REVIEW.md). Known gaps include the specific milligram-per-day nutrient figures, which differ between countries and could not be verified against a primary source.
 

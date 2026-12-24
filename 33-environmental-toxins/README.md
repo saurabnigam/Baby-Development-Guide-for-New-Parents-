@@ -149,7 +149,7 @@ The single most important step is removing the source. Lead in the body falls sl
 - **The IQ link.** A 2024 meta-analysis of 6 studies (4,860 children, mean age at testing about 9) found each extra 1 µg/m³ of long-term PM2.5 was associated with a 0.27-point lower full-scale IQ (Alter et al. 2024) **[B]**. Within the range these studies covered (mostly around 30 µg/m³), a 10 µg/m³ difference would correspond to roughly 2.7 points. The studies are observational: poorer families often live on busier roads. They did not study Delhi-winter levels above 300, so do not multiply this number up to those levels.
 - **The one trial.** In Mongolia, 540 pregnant women were randomly given HEPA air cleaners or none. At age 4, children in the purifier group scored 2.5 IQ points higher (2.8 after adjusting for preterm birth). The confidence interval crossed zero, so the result is a promising trend, not proof (UGAAR trial 2022) **[B]**, single study.
 - **Schools.** After a gas leak in Los Angeles, schools nearby received air filters. Test scores rose by 0.1 to 0.2 standard deviations (Gilraine 2023, *Journal of Human Resources*) **[C]**. This is a single natural experiment, and some statisticians have questioned how large the effect really is. A small, careful trial in China gave 57 pupils real purifiers in one period and fake ones in another. The real ones cut the pollution they breathed in by about half, and total marks rose by 0.20 standard deviations more (Wang et al. 2026) **[C]**. Two larger US school trials are reported to show no gain in attendance or marks; we have not been able to read them. So a purifier is worth it where the air is bad. Do not expect a brain gain where the air is already clean.
-- **India.** An Indian cohort (APiPED, Delhi NCR, target 2,500 pregnancies) is following children to age 2. No results exist yet, so there is no India-specific IQ number to quote (Salve et al. 2025) **[D]**.
+- **India.** An Indian cohort (APiPED, Delhi NCR, target 2,500 pregnancies) is following children to age 2. We found no results yet (checked December 2026), so there is no India-specific IQ number to quote (Salve et al. 2025) **[D]**.
 - **The targets.** WHO's 2021 guideline for PM2.5 is an annual average of 5 µg/m³ and a 24-hour average of 15 µg/m³. India's AQI calls PM2.5 up to 60 µg/m³ "Satisfactory."
 
 ### What to change at each AQI level
@@ -249,7 +249,7 @@ Mapping Indian names to FDA species is this book's judgment; measured mercury da
 
 ### Pesticide residues: wash, don't panic
 
-- **The evidence.** Organophosphate pesticides such as chlorpyrifos have been linked to harm to the developing brain before birth [C]; regulators still disagree (the US has not finished its rule as of August 2026). Food residues are usually a small dose. Household spraying can be a bigger one. If a pest-control service treats your flat, ask for gel baits instead of sprays. Keep the baby out during treatment and until the rooms are aired, then wet-mop floors and wash toys (judgment).
+- **The evidence.** Organophosphate pesticides such as chlorpyrifos have been linked to harm to the developing brain before birth [C]; regulators still disagree (we found no final US rule by December 2026). Food residues are usually a small dose. Household spraying can be a bigger one. If a pest-control service treats your flat, ask for gel baits instead of sprays. Keep the baby out during treatment and until the rooms are aired, then wet-mop floors and wash toys (judgment).
 - **What works at home.** Wash all fruit and vegetables under cold running water (AAP). In a lab study, soaking apples in a baking soda solution (about 10 g per litre, 12–15 minutes) removed surface pesticide residues better than tap water. It could not remove residues that had soaked into the peel; peeling did (Yang et al. 2017) **[C]**, single study.
 - **Organic.** Module 15 is right: the big win is eating produce at all. If you want to spend on organic, spend it on the fruits your child eats most, unpeeled.
 
@@ -375,7 +375,7 @@ The pattern matches the rest of this book: the expensive version is mostly the f
 
 ## 5-Minute Action Plan
 
-Open your kitchen and your child's cosmetics drawer tonight. Put three things in a bag: any kajal, surma or kohl used on the child, any loose unbranded turmeric or chilli powder, and any mosquito coils. Replace them this week with a nazar charm for the cot (Module 35), sealed branded spices, and a bed net. If any of the three had been in regular use, ask your pediatrician about a blood lead test at the next visit.
+Open your kitchen and your child's cosmetics drawer tonight. Put three things in a bag: any kajal, surma or kohl used on the child, any loose unbranded turmeric or chilli powder, and any mosquito coils. Move sindoor and bindi powder out of your child's reach. Replace the three things this week with a nazar charm for the cot (Module 35), sealed branded spices, and a bed net. If any of the three had been in regular use, ask your pediatrician about a blood lead test at the next visit.
 
 ---
 
