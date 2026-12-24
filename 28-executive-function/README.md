@@ -9,7 +9,7 @@
 ## Key Takeaways
 
 - Executive function (EF) — working memory, inhibition, and flexibility — is the mental "air traffic control" that both IQ and EQ run on.
-- Childhood self-control predicts adult health, wealth, and wellbeing at magnitudes rivaling IQ and social class (the Dunedin study) — and unlike genes, EF responds to practice.
+- Childhood self-control predicts adult health, wealth, and wellbeing at magnitudes rivaling IQ and social class (the Dunedin study) — and the skills a child practises do improve.
 - The famous marshmallow test was over-read: delay ability partly reflects whether the child's *environment is reliable* — which parents control.
 - EF is trained by embedding challenge in things children love — games, pretend play, music, sport, real responsibility — not by drilling or brain-training apps.
 - The adult contribution is scaffolding: routines, planning talk, and gradually handing over the controls.
@@ -18,7 +18,7 @@
 
 ## What Executive Function Is
 
-Three interlocking systems, headquartered in the prefrontal cortex (the last brain region to mature — into the mid-20s, per Module 01):
+Three interlocking systems, headquartered in the prefrontal cortex (one of the last brain regions to mature, into the 20s, per Module 01):
 
 | Component | What it does | Looks like (age 4) | Looks like (age 14) |
 |-----------|--------------|--------------------|---------------------|
@@ -34,7 +34,7 @@ Every EQ skill in this book (regulation, empathy-in-action, repair) and most IQ 
 
 - **The Dunedin study** (Moffitt et al.) followed ~1,000 New Zealanders from birth to midlife: childhood self-control predicted adult health, income, savings, and crime even after accounting for IQ and social class. A separate UK twin study found that at age 12 the twin with weaker self-control already had worse outcomes than their co-twin. That is a strong observational case that self-control matters; it is not proof that training it changes adult outcomes **[B]**.
 - **The marshmallow test, correctly understood.** Mischel's delay-of-gratification correlations shrank dramatically once family background was controlled (Watts et al., 2018), and Kidd's elegant variation showed children wait *rationally*: those in a lab that had just broken a promise didn't wait — why would they? **Translation for parents:** delay skill is partly *trust in the environment*. A home where promised things reliably happen ("after dinner" actually arrives) is teaching waiting at the infrastructure level. Keep your small promises; you are calibrating their patience.
-- **The honest limits.** Direct EF drilling shows weak "far transfer" — computer brain-trainers improve the trained game and little else (the FTC fined Lumosity over exactly these claims). What works is EF-demand *embedded in meaningful activity* (Adele Diamond's reviews): pretend play with roles, games with rules, music, martial arts, mindfulness, sport, real jobs. The rest of this module is that list, organized.
+- **The honest limits.** Direct EF drilling shows weak "far transfer" — computer brain-trainers improve the trained game and little else (the FTC fined Lumosity over exactly these claims). What works is EF-demand *embedded in meaningful activity* (Adele Diamond's reviews): pretend play with roles, games with rules, music, martial arts, sport, real jobs. Even there, expect modest gains: a 2026 review of 178 studies found small effects on marks and behaviour, larger for children at risk **[B]**. The rest of this module is that list, organized.
 
 ---
 
@@ -75,7 +75,7 @@ Every EQ skill in this book (regulation, empathy-in-action, repair) and most IQ 
 Look back at this book's decoded programs and notice the pattern: Tools of the Mind (Module 10) — EF via play plans. Montessori practical life (Module 07) — EF via real work. PCIT special time (Module 08) — EF via regulated connection. Elite-preschool observation criteria (Module 09) — EF screening. Music practice, chess academies, martial arts dojos — EF via deliberate practice. **Executive function is the commodity behind most premium childhood products**, which is excellent news, because every delivery mechanism above is free at home.
 
 Two evidence-backed additions the wealthy currently buy:
-- **Martial arts and mindfulness**, decoded: Diamond's 2011 review flagged traditional martial arts (with their emphasis on self-monitoring and respect rituals) and mindfulness as promising for executive function, based mostly on small studies. Since then, the largest trial of school mindfulness (MYRIAD, 85 UK schools, over 8,000 students) found it no better than normal teaching, and martial-arts evidence is still thin. Treat both as promising, not proven **[C]**. Community dojos and free mindfulness resources (a 3-minute nightly body-scan with a parent) deliver the ingredients.
+- **Martial arts and mindfulness**, decoded: Diamond's 2011 review flagged traditional martial arts (with their emphasis on self-monitoring and respect rituals) and mindfulness as promising for executive function, based mostly on small studies. Since then, two very large UK school trials (MYRIAD, 85 schools; INSPIRE, 213 schools, reported in 2026) found that whole-class mindfulness lessons did not improve pupils' mental health **[A]**. They measured mood more than executive function, but they are a reason not to pay for a school mindfulness programme. Martial-arts evidence is still thin **[C]**. A community dojo costs little. A 3-minute body-scan at bedtime with a parent is free, and fine if your child enjoys it.
 - **"Executive function coaches"** for school-age kids ($100–200/hour), decoded: externalized systems (planners, checklists, time-boxing), retrieval practice, and accountability meetings. Section above, plus a Sunday 10-minute "week planning chai" with your child, replicates the frame.
 
 ---

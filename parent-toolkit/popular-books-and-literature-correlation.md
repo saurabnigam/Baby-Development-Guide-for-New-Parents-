@@ -63,7 +63,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 08 (Toddler 18–24m):** Tantrum neuroscience (amygdala hijack vs. immature prefrontal cortex).
   - **Module 21 (Building EQ):** The five rungs of emotional regulation; teaching children to "name it to tame it".
   - **Module 24 (Behaviour & Discipline):** Replacing isolation time-outs with "time-in" connection before cognitive problem-solving.
-* **Fact-Check [C]:** The brain areas for self-control do mature late, into the mid-20s. But "upstairs" and "downstairs" is a teaching picture: real brains do not work as two floors. Use the advice, not the anatomy.
+* **Fact-Check [C]:** The brain areas for self-control do mature late, into the 20s. But "upstairs" and "downstairs" is a teaching picture: real brains do not work as two floors. Use the advice, not the anatomy.
 
 ---
 
@@ -216,7 +216,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **The Breakthrough Concept:**
   - Medina applies strict evidentiary criteria: a claim is only included if it has been published in peer-reviewed journals and independently replicated.
   - **Core Pillars:**
-    1. *Impulse control (executive function) matters for school success.* (The book says it matters far more than IQ. This guide does not agree: see Module 31.)
+    1. *Impulse control (executive function) matters for school success.* (The book says it matters far more than IQ. This guide does not agree: see Module 22.)
     2. *Praise effort and strategy, never fixed intelligence.*
     3. *Screens under age 2 impair language acquisition and attentional regulation.*
     4. *The best predictor of a baby's future emotional health is the emotional safety of the parents' relationship.*
@@ -355,7 +355,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **The Breakthrough Concept:**
   - Applies econometric methodology to parenting debates, cutting through parental guilt and alarmist headlines:
     - *Breastfeeding vs. Formula:* When controlled for maternal education and socioeconomic status (e.g., sibling comparison studies), benefits exist for minor ear infections and gastrointestinal illnesses in infancy, but the long-term IQ and obesity benefits look much smaller or vanish.
-    - *Sleep Training:* Randomized trials confirm behavioral sleep methods significantly reduce maternal depression without harming attachment.
+    - *Sleep Training:* Trials show that behavioral sleep methods ease sleep problems and can lower signs of depression in mothers. The one long follow-up found no harm to attachment at age 6 (it reached 69% of its 326 families).
     - *Allergies:* Supports early peanut and egg introduction based on the LEAP trial.
 * **Where It Correlates in This Guide:**
   - **Module 00 (Prerequisites):** Evidence evaluation and parenting choices.

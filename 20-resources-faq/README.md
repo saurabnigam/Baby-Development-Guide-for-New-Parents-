@@ -142,7 +142,7 @@ Every one of these appears constantly in parenting content. Several appeared in 
 
 | The claim | What the evidence says |
 |-----------|----------------------|
-| **"90% of brain development happens before age 5"** | Misreading. **Brain volume** reaches ~90% by 5. Development — myelination, pruning, judgement and self-control — continues into the mid-20s. [More](../01-brain-science-fundamentals/README.md#what-doesnt-hold-up) |
+| **"90% of brain development happens before age 5"** | Misreading. **Brain volume** reaches ~90% by 5. Development — myelination, pruning, judgement and self-control — continues into the 20s. [More](../01-brain-science-fundamentals/README.md#what-doesnt-hold-up) |
 | **"EQ matters more than IQ"** | From a 1995 trade book, not the literature. Meta-analysis finds emotional skills add *on top of* cognitive ability rather than exceeding it. They predict different things. [More](../00-prerequisites/README.md#a-claim-this-guide-will-not-repeat) |
 | **"The marshmallow test predicts your child's future"** | The effect is real but far smaller than reported, and largely attenuates after accounting for family background. Waiting also depends on whether a child has learned adults' promises hold. [More](../21-building-eq/README.md#first-an-honest-note-on-the-marshmallow-test) |
 | **"Poor children hear 30 million fewer words"** | Failed to replicate. Rested on 42 families. The better-supported finding is about conversational **turns**, not word counts. [More](../22-building-iq/README.md) |
@@ -151,7 +151,7 @@ Every one of these appears constantly in parenting content. Several appeared in 
 | **"Growth mindset transforms achievement"** | Two meta-analyses (365,915 and 57,155 people): overall effects weak. A real signal for students who are academically at risk or low-income. [More](../12-age-5-7/README.md#praise-what-actually-holds-up) |
 | **"Screen time is driving the teen mental health crisis"** | The most careful analysis (n = 355,358) found the association explains **at most 0.4%** of variation in wellbeing. The strong screen findings are about under-2s, sleep, and displacement instead. [More](../18-screen-time-technology/README.md#weak-total-hours-and-teenage-mental-health) |
 | **"Learning styles" — visual, auditory, kinesthetic** | Repeatedly tested, repeatedly unsupported |
-| **"Sleep training damages attachment"** | Followed up at age 6 across 326 children — no difference on any outcome, including cortisol-based stress regulation. Genuinely your choice. [More](../16-sleep-and-development/README.md#sleep-training--night-settling-an-honest-evidence-based-guide) |
+| **"Sleep training damages attachment"** | One trial followed families to age 6 and found no difference on any outcome, including stress. It reached 225 of 326 families. Genuinely your choice. [More](../16-sleep-and-development/README.md#sleep-training--night-settling-an-honest-evidence-based-guide) |
 | **"You can spoil a baby by holding them"** | Not in the first year. Responsive comfort builds security |
 | **"Delay peanuts and eggs to prevent allergy"** | **Reversed.** Early introduction reduces allergy substantially. [The trial](../05-infant-6-9-months/README.md#allergens-the-advice-has-reversed) |
 | **"Crawling is a milestone"** | Removed from CDC checklists. 4.3% of healthy children never crawl on hands and knees |

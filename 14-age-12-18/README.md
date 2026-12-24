@@ -25,7 +25,7 @@ The popular version is "the prefrontal cortex isn't finished". That's true but i
 **Two systems mature on different schedules:**
 
 - **The reward and social-sensitivity system** comes online early and runs hot. Rewards feel more rewarding. Peer approval feels enormous. Novelty is compelling.
-- **The control system** — planning, weighing consequences, resisting an impulse — matures slowly, into the mid-20s.
+- **The control system** — planning, weighing consequences, resisting an impulse — matures slowly, into the 20s.
 
 **The gap between them is adolescence.** It's why a teenager can explain exactly why something is a bad idea and then do it anyway, especially with friends watching. They weren't lying to you. Knowing and stopping are different systems, and only one is finished.
 
@@ -318,13 +318,13 @@ Picture a Class 9 student in Bengaluru: school until 3:30, JEE coaching until 8,
 
 What has changed:
 - **Coaching age limits.** The Ministry of Education's 2024 guidelines tell coaching centres not to enrol students under 16, not to promise ranks, and not to run more than 5 hours of classes a day. States enforce them unevenly, so check any centre yourself.
-- **Two chances at CBSE Class 10 boards.** From 2026 the first sitting (February) is compulsory and a second (May) is optional, with the better score counted. One bad day no longer decides the result.
+- **Two chances at CBSE Class 10 boards.** From 2026 the first sitting (February) is compulsory and a second (May) is optional, with the better score counted. One bad day no longer decides the result. **Do not skip February.** News reports quoting CBSE say that a child who misses three or more papers then cannot sit the May exam. Check the current notice on cbse.gov.in.
 
 What helps:
 - **Guard 8 hours of sleep as a study tool.** Teens who sleep less than their range have worse attention, memory, and mood, and higher rates of depression and self-harm thoughts **[A]**. Cut a coaching slot before you cut sleep.
 - **Separate the child from the rank.** Say out loud that your love and respect do not depend on a percentile. Talk about Plan B and Plan C colleges early, calmly, and often.
 - **Stop public comparisons.** Relatives' results, cousins' ranks, and WhatsApp toppers' lists are not motivation. They add pressure without adding skill.
-- **Watch for warning signs** during exam season: withdrawal, hopeless talk, not sleeping or sleeping all day, dropping friends and food. Act early (see Red Flags below, and Module 37's crisis plan).
+- **Watch for warning signs** during exam season: withdrawal, hopeless talk, not sleeping or sleeping all day, dropping friends and food. Act early (see Red Flags above, and Module 37's crisis plan).
 
 **If your teen talks about suicide or self-harm, act the same day.** Stay with them, remove easy access to medicines and other means, and get help. In India, call Tele-MANAS on **14416** (or 1800-89-14416): free, 24 hours a day, in English and 20 Indian languages. In an emergency, call 112. Module 37 has a full crisis plan to prepare before you ever need it.
 

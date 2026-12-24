@@ -194,6 +194,8 @@ The AAP's 2018 policy statement, drawing on a large body of research including m
 - shows a **dose-response relationship** — more is worse
 - and works short-term only through fear, which stops working as the child grows and does damage while it lasts
 
+Newer evidence says the same about poorer countries. A 2025 review of 189 studies from 92 low- and middle-income countries linked physical punishment with worse mental health, worse relationships with parents, worse school results and more behaviour problems **[A]**.
+
 The AAP recommends that parents do not use physical punishment, in any form, at any age. Verbal humiliation and shaming are included in the same recommendation and show similar associations.
 
 **If you were hit as a child and turned out fine, that is real and it doesn't change the population-level evidence.** Many people are fine despite something, not because of it.
@@ -224,7 +226,7 @@ Time-out isn't inherently harmful — it's a well-studied component of behaviour
 | Duration as punishment | Ends when they're calm |
 | Framed as exclusion | Framed as regulation |
 
-For under-5s, **time-in is the better default.** For older children who *want* space, respect that — many children over 6 genuinely regulate better alone, and forcing connection then is its own error. Ask them.
+**Which is better? Nobody has tested that properly.** Under 2, skip time-out. After that, both can work. A short, calm time-out for one clear rule is part of the parenting programmes with the strongest trials **[B]**. Time-in has hardly been studied: there are few studies, and one 2022 pilot in a small group of mothers called itself a first test **[D]**. Pick the one that calms your child. If your child panics when alone, stay close. For older children who *want* space, respect that — many children over 6 genuinely regulate better alone, and forcing connection then is its own error. Ask them.
 
 ---
 
@@ -477,7 +479,8 @@ Good options: your paediatrician first, then a child psychologist, a parent-beha
 
 ## Research Notes
 
-- **Physical punishment:** AAP policy statement, *Effective Discipline to Raise Healthy Children* (2018). Gershoff & Grogan-Kaylor (2016) meta-analysed 75 studies covering 160,000+ children and found spanking associated with 13 of 17 measured outcomes in the undesired direction, and none in the desired one.
+- **Physical punishment:** AAP policy statement, *Effective Discipline to Raise Healthy Children* (2018). Gershoff & Grogan-Kaylor (2016) meta-analysed 75 studies covering 160,000+ children and found spanking associated with 13 of 17 measured outcomes in the undesired direction, and none in the desired one. [Cuartas et al. (2025)](https://pubmed.ncbi.nlm.nih.gov/40325199/) pooled 189 studies from 92 low- and middle-income countries and found the same pattern.
+- **Time-in:** [Holden et al. (2022)](https://pubmed.ncbi.nlm.nih.gov/35645369/), a small pilot, notes that few studies have tested time-in.
 - **Parenting styles:** Baumrind's typology and the large subsequent literature consistently favour authoritative (warm + high expectations) over authoritarian and permissive across academic, behavioural, and mental-health outcomes.
 - **Behavioural parent training:** Programmes including Parent–Child Interaction Therapy, Incredible Years, and Triple P have strong randomised-trial evidence for reducing disruptive behaviour. Child-led one-on-one play time is a core component of nearly all of them.
 - **Feeding and pressure:** Studies of parental pressure to eat consistently find associations with *more* food fussiness, lower intake, and poorer self-regulation — the opposite of the intended effect. Satter's Division of Responsibility is the standard clinical framework.
