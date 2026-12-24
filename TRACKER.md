@@ -79,7 +79,7 @@
 | ✅ | B7 | Transgenerational epigenetics overclaimed | Explicit "not established in humans" callout | [01](01-brain-science-fundamentals/README.md) |
 | ✅ | B8 | "The Golden Ratio: 70/30 Rule" | Replaced with "Mostly Follow, Sometimes Stretch"; invented numbers removed | [02](02-milestones-overview/README.md) |
 | ✅ | B9 | Attachment % as fact, disorganized at 5% | Corrected to ~15%, sourced, with a cultural-variation caveat | [02](02-milestones-overview/README.md) |
-| ✅ | B10 | Two-word phrases by 24 mo as referral trigger | Moved to 30 mo per CDC 2022, with an explanation of why | [02](02-milestones-overview/README.md) |
+| ✅ | B10 | Two-word phrases by 24 mo as referral trigger | **Reversed 24 Dec 2026: the red-team finding was wrong.** CDC lists two words together at 24 months, and two words with an action word at 30. Moved back to 24 mo in Modules 00, 02, 08, 09 | [02](02-milestones-overview/README.md) |
 | ✅ | B11 | Crawling listed as a milestone | Reframed as one of several normal patterns; CDC removal noted | [02](02-milestones-overview/README.md) |
 | ✅ | B12 | Garbled breastfed-iron guidance | Corrected to 1 mg/kg/day from 4 months; screening vs supplementation separated | [03](03-newborn-0-3-months/README.md) |
 | ✅ | B13 | "Research by pediatrician Donald Winnicott" | Corrected to a clinical concept, with what the research does support | [00](00-prerequisites/README.md) |

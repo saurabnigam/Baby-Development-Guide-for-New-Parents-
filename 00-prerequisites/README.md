@@ -99,7 +99,7 @@ Look at the walking row. A child who walks at 9 months and a child who walks at 
 |-------|-------------|
 | First social smile | 6–8 weeks |
 | First words | 8–15 months |
-| Two words together ("more milk") | 18–30 months |
+| Two words together ("more milk") | 18–24 months |
 
 ### A worked example
 

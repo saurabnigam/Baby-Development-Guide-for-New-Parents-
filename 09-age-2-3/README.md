@@ -272,7 +272,7 @@ They're mostly not, and the ones who are were often ready earlier. See above. **
 
 Familiar adults understanding around three-quarters of a 3-year-old's speech is normal.
 
-**Worth checking if:** *you* often can't understand them. They aren't putting words together at all by around 30 months. They've stopped using words they had. Or you have any doubt about their hearing.
+**Worth checking if:** *you* often can't understand them. They aren't putting two words together by 24 months. They've stopped using words they had. Or you have any doubt about their hearing.
 
 Ask for a hearing test. It's quick. Glue ear is common at this age and quietly affects everything.
 
@@ -280,7 +280,7 @@ Ask for a hearing test. It's quick. Glue ear is common at this age and quietly a
 
 ## Red Flags: Call a Doctor If
 
-- Very limited language progress, or **no two-word phrases by 30 months**
+- Very limited language progress, **no two-word phrases by 24 months**, or fewer than about 50 words by 30 months
 - **No pretend play**
 - Very little interest in other people, adults or children
 - **Loses skills** they previously had — always, at any age

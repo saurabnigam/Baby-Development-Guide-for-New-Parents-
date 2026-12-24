@@ -268,7 +268,7 @@ At 12–18 months the spread is huge. Check the other things first: do they unde
 
 ## Red Flags: Call a Doctor If
 
-- No words and few attempts to communicate by the end of this stage
+- **No words by 16 months**, or few attempts to communicate at any point in this stage
 - **No pointing, showing, or bringing you things to share**
 - No copying of simple actions
 - Little interest in interacting, or no pretend play at all by around 18 months
