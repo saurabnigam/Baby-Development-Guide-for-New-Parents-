@@ -251,7 +251,7 @@ Ranges, not deadlines. Every band covers thinking, feeling, moving, and talking.
 
 | | |
 |---|---|
-| **Thinking (IQ)** | Abstract and hypothetical thinking. Systematic problem-solving. Questions everything, including you. Judgement systems still maturing into the mid-20s |
+| **Thinking (IQ)** | Abstract and hypothetical thinking. Systematic problem-solving. Questions everything, including you. Judgement systems still maturing, into the 20s |
 | **Feeling (EQ)** | Identity work. Intense need to belong. Deep friendships, first romances. Emotions run high. Privacy matters enormously |
 | **Moving** | Puberty completes. Adult height. Body clock naturally shifts later — which is a biological fact, not laziness |
 | **Talking** | Adult vocabulary and grammar. Talks differently to friends than to teachers than to you. All three are real |

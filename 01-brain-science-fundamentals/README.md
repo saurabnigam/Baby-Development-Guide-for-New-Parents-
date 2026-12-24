@@ -34,7 +34,7 @@ Some real figures, and some popular ones that don't hold up.
 >
 > You will see this everywhere. It's a misreading. What reaches roughly 90% by age 5 is brain **size**. Size is not development.
 >
-> The parts of the brain that handle planning, judgement, and self-control keep maturing into the **mid-20s** — as the myelination table further down this page shows. The early years matter hugely. They are not a door that closes.
+> The parts of the brain that handle planning, judgement, and self-control keep maturing through the teens and **into the 20s** — as the myelination table further down this page shows. The early years matter hugely. They are not a door that closes.
 >
 > If you're reading this with a seven-year-old, or a fourteen-year-old, you have not missed anything.
 
@@ -50,7 +50,7 @@ Brains are built like houses: foundation first, then the upper floors. Each laye
 
 ```
    ┌──────────────────────────────────┐
-   │  PLANNING & SELF-CONTROL          │  Age 3 into the mid-20s
+   │  PLANNING & SELF-CONTROL          │  Age 3 into the 20s
    │  (prefrontal cortex)              │  Deciding, waiting, judging
    ├──────────────────────────────────┤
    │  THINKING & LANGUAGE              │  Roughly ages 1–12
@@ -76,7 +76,7 @@ Different systems have different windows when they learn fastest.
 | **Language** | 0–5 years, fastest 0–3 | Talk, sing, read. Answer their sounds |
 | **Managing feelings** | 0–5 years | Comfort, routine, calm adults |
 | **Thinking and reasoning** | 2–7 years | Play, exploring, solving problems |
-| **Planning and self-control** | 3–25 years, big gains 4–7 | Games with rules, waiting practice, real responsibility |
+| **Planning and self-control** | Age 3 into the 20s, big gains 4–7 | Games with rules, waiting practice, real responsibility |
 
 > **The difference between the two words:**
 >
@@ -229,7 +229,7 @@ The brain makes far more connections than it needs, then removes the ones it isn
 
 Think of it as a garden. Overgrowth first, then trimming, so the plants that stay grow strong.
 
-**Pruning is not one event on one schedule.** Different regions peak and prune at very different times: the vision areas early, within roughly the first year; the planning and self-control areas years later, with trimming continuing right through the teenage years. Any single number for "when the brain peaks" is an oversimplification. ([Huttenlocher & Dabholkar, 1997](https://pubmed.ncbi.nlm.nih.gov/9331312/))
+**Pruning is not one event on one schedule.** Different regions peak and prune at very different times: the vision areas early, within roughly the first year; the planning and self-control areas years later, with trimming continuing right through the teenage years. Any single number for "when the brain peaks" is an oversimplification. ([Huttenlocher & Dabholkar, 1997](https://pubmed.ncbi.nlm.nih.gov/9336221/))
 
 ### What this means practically
 
@@ -248,7 +248,7 @@ Connections that get used survive. Connections that don't, go.
 
 Myelin is a fatty coating that forms around nerve pathways, like insulation on a wire. A coated pathway carries signals **dramatically faster** than a bare one.
 
-Myelination runs from the bottom of the brain upward, and it takes about 25 years.
+Myelination runs from the bottom of the brain upward, and it goes on into adult life.
 
 | Age | What's being insulated | What you see |
 |-----|----------------------|--------------|
@@ -257,7 +257,9 @@ Myelination runs from the bottom of the brain upward, and it takes about 25 year
 | 1–3 years | Language | The word explosion |
 | 3–6 years | Connecting ideas | Imagination, "why" questions |
 | 6–12 years | Reading and number | School skills |
-| **12–25 years** | **Planning and judgement** | **Slowly improving decisions** |
+| **12 into the 20s** | **Planning and judgement** | **Slowly improving decisions** |
+
+No switch flips at 25. In four studies of 10,766 people, planning and self-control skills reached adult levels at about **18 to 20**. The wiring keeps changing after that: a 2025 study of 4,216 brain scans placed turning points at about ages 9 and 32 **[B]**.
 
 Look at the last row. The part of the brain that weighs consequences is **the last thing to finish**, years after the body looks adult.
 
@@ -393,18 +395,21 @@ That's the whole technique: **talk, pause, answer.** It builds language, teaches
 
 Children who hear more speech **directed at them** — not overheard in the background — have larger vocabularies by age two and process language faster ([Weisleder & Fernald, 2013](https://pubmed.ncbi.nlm.nih.gov/24022649/)).
 
-> **On the "30 million word gap":** you may have heard that poorer children hear 30 million fewer words. That figure comes from Hart & Risley (1995), a study of 42 families. It has **failed to replicate** ([Sperry, Sperry & Miller, 2019](https://pubmed.ncbi.nlm.nih.gov/30354941/)), and has been criticised for how it characterised low-income and minority families. The better-supported finding is about back-and-forth **turns**, not word counts. See [Module 22](../22-building-iq/README.md).
+> **On the "30 million word gap":** you may have heard that poorer children hear 30 million fewer words. That figure comes from Hart & Risley (1995), a study of 42 families. It has **failed to replicate** ([Sperry, Sperry & Miller, 2019](https://pubmed.ncbi.nlm.nih.gov/29707767/)), and has been criticised for how it characterised low-income and minority families. The better-supported finding is about back-and-forth **turns**, not word counts. See [Module 22](../22-building-iq/README.md).
 
 ---
 
 ## References
 
-Every link checked on 2026-08-06.
+Links checked on 2026-08-06. The two items on brain maturing were added on 2026-12-24, after reading their abstracts.
 
 **Brain architecture and growth**
 - Harvard Center on the Developing Child — [Brain Architecture](https://developingchild.harvard.edu/key-concept/brain-architecture/)
 - Knickmeyer, R. C., et al. (2008). *A Structural MRI Study of Human Brain Development from Birth to 2 Years.* Journal of Neuroscience, 28(47), 12176–12182. [PubMed — free full text](https://pubmed.ncbi.nlm.nih.gov/19020011/)
-- Huttenlocher, P. R., & Dabholkar, A. S. (1997). *Regional differences in synaptogenesis in human cerebral cortex.* J Comp Neurol, 387(2), 167–178. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9331312/)
+- Huttenlocher, P. R., & Dabholkar, A. S. (1997). *Regional differences in synaptogenesis in human cerebral cortex.* J Comp Neurol, 387(2), 167–178. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9336221/)
+
+- Tervo-Clemmens, B., et al. (2023). *A canonical trajectory of executive function maturation from adolescence to adulthood.* Nature Communications. [PubMed](https://pubmed.ncbi.nlm.nih.gov/37903830/)
+- Mousley, A., et al. (2025). *Topological turning points across the human lifespan.* Nature Communications. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41290675/)
 
 **Serve and return, and the still face**
 - Tronick, E., Als, H., Adamson, L., Wise, S., & Brazelton, T. B. (1978). The original still-face study.
@@ -417,7 +422,7 @@ Every link checked on 2026-08-06.
 
 **Language**
 - Weisleder, A., & Fernald, A. (2013). *Talking to children matters: early language experience strengthens processing and builds vocabulary.* Psychological Science. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24022649/)
-- Sperry, D. E., Sperry, L. L., & Miller, P. J. (2019). *Reexamining the verbal environments of children from different socioeconomic backgrounds.* Child Development. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30354941/)
+- Sperry, D. E., Sperry, L. L., & Miller, P. J. (2019). *Reexamining the verbal environments of children from different socioeconomic backgrounds.* Child Development. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29707767/)
 
 **Myths**
 - Pietschnig, J., Voracek, M., & Formann, A. K. (2010). *Mozart effect–Shmozart effect: A meta-analysis.* Intelligence, 38(3), 314–323. [ERIC record](https://eric.ed.gov/?id=EJ882611) · [Journal page](https://www.sciencedirect.com/science/article/abs/pii/S0160289610000267)

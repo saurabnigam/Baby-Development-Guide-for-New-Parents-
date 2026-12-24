@@ -201,7 +201,7 @@ A friend in Koramangala hired a nanny in two days through a neighbour. She was w
 - [ ] "Never shake" and what to do when crying becomes too much (Module 34).
 - [ ] A basic first-aid and infant CPR course (Module 34). Pay for it and count it as work time.
 - [ ] Phone away while the child is awake, except for calls to you.
-- [ ] The talk-while-you-work habit: name what you are doing, pause for the baby's reply, and follow what the baby looks at. This is serve-and-return (Module 01). An Indian trial trained local women volunteers to coach responsive care through home visits. By 24 months, the children's cognitive scores were 0.31 standard deviations higher (one rural trial, not yet replicated) [B]. Non-parents can learn this.
+- [ ] The talk-while-you-work habit: name what you are doing, pause for the baby's reply, and follow what the baby looks at. This is serve-and-return (Module 01). An Indian trial trained local women volunteers to coach responsive care through home visits. By 24 months, the children's cognitive scores were 0.31 standard deviations higher (two other Indian trials found similar gains) [A]. Non-parents can learn this.
 
 ### What to never delegate
 

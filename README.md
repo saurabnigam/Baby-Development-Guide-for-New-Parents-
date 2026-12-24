@@ -18,7 +18,7 @@ What you provide in those years — attention, food, safety, and calm — genuin
 
 You may have heard that "90% of brain development happens before age 5." That's a misreading. What reaches about 90% by age 5 is brain **size**.
 
-Development is not size. The systems behind judgement and self-control keep maturing into the mid-20s.
+Development is not size. The systems behind judgement and self-control keep maturing through the teens and into the 20s.
 
 So the early years matter enormously. **They are not a closing door.** If you're reading this with a seven-year-old, or a fourteen-year-old, you have not missed anything.
 
@@ -194,7 +194,7 @@ No toy, app, or program can replace a responsive, loving parent. You don't need 
 ## The Science at a Glance
 
 ```
-Birth ─────────────────────────────────────────────── Age 18 ──── Mid-20s
+Birth ─────────────────────────────────────────────── Age 18 ──── The 20s
   │                                                       │           │
   ▼                                                       ▼           ▼
   ┌─────────────────────────────────────────────────────────────────┐

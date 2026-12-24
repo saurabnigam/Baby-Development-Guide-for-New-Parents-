@@ -122,7 +122,7 @@ The PEER sequence, applied to any page:
 - **E**xpand — "He's climbing the tall tree to get the kite."
 - **R**epeat — "Can you say it? He's climbing the tall tree."
 
-Studies of dialogic reading consistently show larger vocabulary gains than ordinary read-aloud with the same books and the same time.
+Some studies of dialogic reading show larger vocabulary gains than ordinary read-aloud. Reviews disagree on how much larger, and a 2019 one found almost no difference when the comparison children also got an active programme **[B]**. It is free and children enjoy it, so it is still worth doing.
 
 **5–8:** keep reading aloud *above* their independent reading level. Listening comprehension outruns reading comprehension until around age 13 — so read-alouds are where the vocabulary and ideas come from, while their own reading builds fluency.
 
@@ -224,7 +224,7 @@ School will teach your child that questions have right answers and that having t
 
 # Part 4: Working Memory & Executive Function
 
-Executive function is the set of three: **working memory** (holding information while using it), **inhibitory control** (stopping an automatic response), and **cognitive flexibility** (switching rules). It predicts academic achievement roughly as well as IQ does, and unlike IQ it responds reliably to practice.
+Executive function is the set of three: **working memory** (holding information while using it), **inhibitory control** (stopping an automatic response), and **cognitive flexibility** (switching rules). It goes along with doing well at school. But a 2015 review found no convincing proof that raising it raises marks. Children get better at the skill they practise. The spread to other skills or to marks is small and uncertain **[B]**. So build it through everyday play and routines, not training apps.
 
 The best-supported way to train it is not an app. It's games — specifically games that require holding a rule in mind and inhibiting an automatic response.
 
@@ -317,7 +317,7 @@ Teaching a 10-year-old these two things is worth more than years of homework sup
 
 Early math ability is one of the strongest predictors of later academic outcomes — stronger, in some analyses, than early reading. And "math talk" at home varies enormously between families in a way that shows up in school.
 
-None of this requires worksheets.
+None of this requires worksheets. But do join the two worlds up. In a 2025 study in Kolkata and Delhi, children who sold goods in markets did hard sums in their heads, yet could not solve easier ones written the school way. Schoolchildren were the opposite: only 1% could solve a market problem that more than a third of the working children got right **[B]** ([Banerjee et al., 2025, *Nature*](https://pubmed.ncbi.nlm.nih.gov/39910295/)). So after the shop, write the sum down together. When homework has a sum, ask what it would look like at the shop.
 
 | Age | What to build | How, in the ordinary day |
 |-----|---------------|--------------------------|
@@ -408,8 +408,8 @@ Use the [EQ & IQ Skills Tracker](../parent-toolkit/eq-iq-skills-tracker.md). Tra
 
 - **Conversational turns:** Romeo et al. (2018, *Psychological Science*) found conversational turns — not adult word count — predicted both language scores and Broca's-area activation, and did so independent of socioeconomic status. Ferjan Ramírez, Lytle & Kuhl (2020, *PNAS*) showed parent coaching increased turns and infant language.
 - **The "word gap":** Hart & Risley (1995) is widely cited but has failed to replicate (Sperry, Sperry & Miller, 2019) and rested on 42 families. Treat the turn-taking evidence as the stronger claim.
-- **Dialogic reading:** Whitehurst and colleagues' interactive shared-reading technique shows consistent vocabulary advantages over standard read-aloud in randomised studies.
-- **Executive function:** Diamond & Lee (2011, *Science*) reviewed interventions and found EF improves with practice that continually increases in difficulty — and that gains are largest for children who start lowest.
+- **Dialogic reading:** Whitehurst and colleagues' interactive shared-reading technique showed vocabulary gains in early randomised studies. Later reviews are mixed: [Noble et al. (2019)](https://doi.org/10.1016/j.edurev.2019.100290) found almost no effect against active comparison groups. Module 31 gives the 2026 figures.
+- **Executive function:** Diamond & Lee (2011, *Science*) reviewed interventions and found EF improves with practice that continually increases in difficulty — and that gains are largest for children who start lowest. [Jacob & Parkinson (2015)](https://doi.org/10.3102/0034654314561338) found a moderate link with school results but no convincing proof of cause. [Kassai et al. (2019)](https://pubmed.ncbi.nlm.nih.gov/30652908/) found that training one skill did not improve the others. A [2026 review of 178 studies](https://doi.org/10.1525/collabra.162294) found small gains in marks, larger for children at risk and probably a little inflated.
 - **Praise:** Mueller & Dweck (1998) established the intelligence-praise problem; later work (e.g. Gunderson et al., 2013) refined it to process- and strategy-focused praise specifically.
 - **Retrieval practice and spacing:** Roediger & Karpicke (2006) and the broader distributed-practice literature are among the most robust findings in cognitive psychology.
 - **Early math:** Duncan et al. (2007) found early math skills the strongest school-entry predictor of later achievement across six longitudinal datasets.
