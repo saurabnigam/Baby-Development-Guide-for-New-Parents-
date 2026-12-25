@@ -458,7 +458,7 @@ These were found but not added: 2026 creche rules; Karnataka's Class 1 entry age
 ### Still open
 
 - **Re-check by date:** NCPCR comments close 20 January 2027; India's parental-consent rule starts about May 2027; the US vaccine schedule is in court.
-- The dashboard loads its styling from a Google development address. If that address goes away, all tabs show at once without styling. A local copy would remove the risk.
+- *(Closed 2026-12-25.)* The dashboard loaded its styling from a Google development address. It now uses [assets/dashboard.css](assets/dashboard.css), kept in this repository, and loads nothing from other sites. After you add or change class names in `index.html`, rebuild that file with the command written in the page's head.
 - The Phase 10 list of lower-priority readability suggestions, and the missing recurring sections in Modules 21–24.
 
 ---
