@@ -35,7 +35,7 @@ That mismatch is the whole stage. It's why the same child can seem impressively 
 
 **Why "more milk" is a big deal.** Single words label things. Two words together express a *relationship* between ideas. That's the beginning of grammar, and it's a genuine cognitive jump — not just more vocabulary.
 
-> **A note on timing.** Many charts say two-word phrases by 24 months. CDC deliberately moved this to **30 months**, because at 24 months it was flagging huge numbers of children who turned out fine. If your 23-month-old has single words and understands you well, that's usually normal.
+> **A note on timing (corrected December 2026).** The CDC lists two words together at **24 months**. If your 21-month-old has single words and understands you well, that's usually normal. If there are no two-word phrases by the second birthday, ask for a hearing test and a speech check. Do not wait for 30 months, as this guide used to say.
 
 ## What to Expect: Feeling
 
@@ -266,7 +266,7 @@ Everything from [Module 07](../07-toddler-12-18-months/README.md#safety-a-toddle
 
 - **Climbing is now serious.** They can get onto tables, worktops, and windowsills. Anchor everything; move furniture away from windows; fit window locks or guards
 - **Roads: hold hands, every single time**, no negotiation. Children under about 9 can't reliably judge how fast a car is coming
-- **Water:** never alone near baths, buckets, ponds, or paddling pools. Drowning is the leading cause of death for 1–4 year olds — see [Module 23](../23-life-skills-critical-moments/README.md#part-3-water--swimming)
+- **Water:** never alone near baths, buckets, ponds, or paddling pools. Drowning is one of the leading causes of death at ages 1–4 (first in the US, fourth worldwide) — see [Module 23](../23-life-skills-critical-moments/README.md#part-3-water--swimming)
 - **Button and coin-cell batteries** locked away. Same-day emergency if swallowed
 - **Start teaching, not just preventing.** "Hot", "we hold hands near roads", "we sit to eat". They can learn rules now, and taught rules travel to places you haven't childproofed
 
@@ -298,7 +298,8 @@ Autonomy, again. Reduce the number of yes/no questions you ask. "Time for the ba
 
 ## Red Flags: Call a Doctor If
 
-- **No meaningful words** by the end of this stage
+- **No words by 16 months**, or still only "mama" and "dada" at 18 months
+- **No two-word phrases by 24 months**
 - Very limited eye contact or shared attention
 - No copying, and no pretend play
 - **Loses language, social interest, or physical skills** — always, at any age

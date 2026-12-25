@@ -30,7 +30,7 @@ The reason appears to be **contingency**. Early learning depends on it: you do s
 
 A screen can't do that. See [Module 01](../01-brain-science-fundamentals/README.md#serve-and-return-the-single-most-important-thing).
 
-The AAP's policy statement for ages 0–5 reviews this literature. It emphasises that what matters is not only content and time limits, but **shared parent–child engagement** with the media ([Council on Communications and Media, 2016, *Pediatrics*](https://europepmc.org/article/MED/27940793)).
+The AAP's 2016 statement for ages 0–5 reviews this literature. (In 2026 the AAP added a wider policy for all ages; see the update below.) The 2016 statement emphasises that what matters is not only content and time limits, but **shared parent–child engagement** with the media ([Council on Communications and Media, 2016, *Pediatrics*](https://europepmc.org/article/MED/27940793)).
 
 **Video calls are different.** A grandparent on a video call is responding to your child in real time — that's contingent interaction, and it doesn't carry the same problem.
 
@@ -125,9 +125,9 @@ If disclosure costs access, you have guaranteed non-disclosure.
 
 ## The Great Rewiring: Play-Based vs. Phone-Based Childhood
 
-In *The Anxious Generation* (2024), social psychologist Jonathan Haidt synthesizes epidemiology and developmental science to explain the unprecedented surge in adolescent anxiety, depression, and self-harm that began between 2010 and 2015.
+In *The Anxious Generation* (2024), social psychologist Jonathan Haidt argues that phones and social media are a main cause of the rise in teen anxiety, depression, and self-harm since the early 2010s. Other researchers dispute this **[C]**. A 2026 review of 37 studies found only a very small link between social media use and depression (r = .08) or anxiety (r = .09). It concluded that social media is unlikely to explain the youth mental health crisis ([Peachey et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42845154/)). So read this section as one well-known argument, not as settled fact.
 
-Haidt's core thesis is that society committed two simultaneous catastrophic errors: **overprotecting children in the real world while completely underprotecting them in the virtual world.** 
+Haidt's main point is that society made two mistakes: **overprotecting children in the real world, and underprotecting them in the virtual world.**
 
 ### Play-Based vs. Phone-Based Architecture
 
@@ -140,12 +140,12 @@ Haidt's core thesis is that society committed two simultaneous catastrophic erro
 
 ### Haidt's 4 Foundational Norms
 
-To counteract this rewiring, Haidt outlines four collective norms that families, schools, and communities can establish together:
+Haidt proposes four shared norms that families, schools, and communities can set together:
 
 1. **No smartphones before high school (around age 14):** Give children basic communication tools (flip phones, calling/texting-only watches) without internet browsers or app stores.
 2. **No social media before age 16:** Delay access to algorithmic, metric-driven feeds (TikTok, Instagram, Snapchat) until frontal lobe executive function and identity stability have matured.
-3. **Phone-free schools:** Restrict phones bell-to-bell (in lockers or magnetic pouches like Yondr). Schools that eliminate phones see immediate rebounds in social play, hallway conversation, and academic focus.
-4. **Restore childhood independence and unsupervised free play:** Re-introduce children to the real world. Allow them to walk to school, run neighborhood errands, and play in parks with peers without direct adult surveillance (aligning with Peter Gray's *Free to Learn*).
+3. **Phone-free schools:** Keep phones away for the whole school day, in lockers or locked pouches. This does cut phone use. It does not bring a quick jump in marks. In US schools that used locked pouches, average test scores hardly changed. Discipline problems rose in the first year and then faded, and student wellbeing seemed to dip before it recovered **[B]** ([*Quarterly Journal of Economics*, 2026](https://doi.org/10.1093/qje/qjag050)). In a very large college trial in India, taking phones away in class helped learning, and weaker students gained most **[B]** ([Sungu et al., 2026, *Science*](https://pubmed.ncbi.nlm.nih.gov/42848881/)). Support the rule to cut phone use in school hours, not because it promises higher marks.
+4. **Restore childhood independence and unsupervised free play:** Re-introduce children to the real world. Let them walk to school, run neighborhood errands, and play in parks with friends without an adult watching every minute, at the ages and with the road rules in [Module 23](../23-life-skills-critical-moments/README.md) (Peter Gray's *Free to Learn* makes a similar case).
 
 ---
 
@@ -249,7 +249,7 @@ Then deal with the settings, quietly, afterwards.
 |-----|---------------------|-------------------|----------------|
 | Under 2 | No screen time under 1. For 1-year-olds, no sedentary screen time | No screens of any type | Babies under 18 months learn little from screens. Brief, occasional high-quality video is not harmful |
 | 2 to 4 | No more than 1 hour a day; less is better | At most 1 hour a day, supervised (up to 59 months) | If a family wants a number: under 1 hour a day for toddlers and preschoolers |
-| 5 to 10 | Limit recreational screen time; no fixed number | Less than 2 hours a day | About 1 to 2 hours a day of entertainment media, set to fit the family |
+| 5 to 10 | Limit recreational screen time; no fixed number | Less than 2 hours a day | No fixed limit. If a family wants a number: 1 to 2 hours a day, or more, of entertainment media, set to fit the family |
 
 All three are expert guidelines built mostly on observational studies **[A]**. They agree on the shape: little or nothing before 2, an hour at most from 2 to 5, and protected sleep, meals, and play after that. Video calls with family are the usual exception (Module 06). In India, your pediatrician will likely follow the IAP, which is stricter for under-2s. Where the rules differ, the stricter one is the safe default. The AAP's 2026 policy statement drops fixed limits as its headline advice. It focuses on content quality, app design, and what screens push out, and it recommends phone-free meals, bedrooms, and the hour before bed.
 
@@ -259,11 +259,11 @@ Short sight (myopia) is now very common in schoolchildren in East Asia and still
 
 ### New in 2026: AI Chatbots, Voice Assistants, and the First Phone
 
-A 4-year-old asks the smart speaker for a story, then says goodnight to it. That is normal for the age. It is also why the AAP now has advice on AI.
+A 4-year-old asks the smart speaker for a story, then says goodnight to it. That is normal for the age. It is also why pediatricians now give advice on AI.
 
-In April 2026 the AAP published its first review of generative AI for families (in *Pediatrics*). It is expert guidance, not trial evidence, and it sorts advice by age **[A]**:
+In April 2026 *Pediatrics*, the AAP's journal, published a review of generative AI for families. A team at the Children's Hospital of Philadelphia wrote it. It is expert opinion, not AAP policy and not trial evidence **[C]**. It sorts its advice by age:
 
-| Age | What the AAP advises |
+| Age | What the review advises |
 |-----|----------------------|
 | 0 to 5 | Young children have a limited ability to tell AI from a person. Put human interaction and ordinary play first. If AI is used, use it together |
 | 6 to 11 | Build critical thinking. Ask together: "How would we tell if these things were real or not?" |
@@ -271,7 +271,7 @@ In April 2026 the AAP published its first review of generative AI for families (
 
 The review says voice assistants can reinforce basic concepts and vocabulary. It also warns that children may come to see AI as a friend or caregiver, and its message for children is plain: "AI is not your friend." It cites a 2025 US survey in which 72% of teens had used AI chatbots as companions. At home, treat AI chat as screen time: same limits, used together with young children, and no private companion apps.
 
-**The first phone.** The AAP's 2026 digital-media policy says research does not point to one right age for a smartphone. Readiness depends on the teen: media literacy, honesty with parents, handling conflict with friends, and practical need. A basic phone or watch can cover logistics first, and the AAP's free PhoneReady questionnaire can start the conversation. Module 37 covers AI chatbots, online safety, and a step-by-step first-phone plan.
+**The first phone.** The AAP's 2026 digital-media policy says research does not point to one right age for a smartphone. Readiness depends on the teen: media literacy, honesty with parents, handling conflict with friends, and practical need. A basic phone or watch can cover logistics first, and the AAP's free PhoneReady questionnaire can start the conversation. There is no hurry. In a US study of 10,588 children, those who owned a smartphone at 12 had higher odds of depression (1.31 times), obesity (1.40 times), and too little sleep (1.62 times) than those who did not ([Barzilay et al., 2026](https://pubmed.ncbi.nlm.nih.gov/41324306/)). It cannot show that the phone was the cause **[C]**. Module 37 covers AI chatbots, online safety, and a step-by-step first-phone plan.
 
 ---
 
@@ -342,11 +342,14 @@ One reliable protected window does more for your child's development than a hund
 
 ## References
 
-Every link checked on 2026-08-06.
+Links checked on 2026-08-06. Items marked "December 2026" were added on 2026-12-24, after reading their abstracts.
 
 - **Council on Communications and Media (2016).** *Media and Young Minds.* Pediatrics, 138(5), e20162591. [Europe PMC](https://europepmc.org/article/MED/27940793) — AAP policy statement for ages 0–5
 - **Orben, A., & Przybylski, A. K. (2019).** *The association between adolescent well-being and digital technology use.* Nature Human Behaviour, 3, 173–182. [Europe PMC](https://europepmc.org/article/MED/30944443) — specification curve analysis, n = 355,358
 - **Radesky, J. S., et al. (2014).** *Patterns of mobile device use by caregivers and children during meals in fast food restaurants.* Pediatrics. [PubMed](https://pubmed.ncbi.nlm.nih.gov/24616357/)
+- **Munzer, T., et al. (2026).** *Digital Ecosystems, Children, and Adolescents: Policy Statement.* Pediatrics. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41556917/) — the AAP's 2026 policy (December 2026)
+- **Grundmeier, R. W., et al. (2026).** *Generative Artificial Intelligence: Implications for Families and Pediatricians.* Pediatrics. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41775335/) — a hospital team's review, not AAP policy (December 2026)
+- **Peachey, W., et al. (2026).** *Social media exposure and anxiety and depression in young people.* British Journal of Clinical Psychology. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42845154/) (December 2026)
 - **AAP** — [Family Media Plan](https://www.healthychildren.org/English/fmp/Pages/MediaPlan.aspx) · [Media and Children](https://www.aap.org/en/patient-care/media-and-children/)
 - **Haidt, J. (2024).** *The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness.* Penguin Press.
 - **Gray, P. (2013).** *Free to Learn: Why Unleashing the Instinct to Play Will Make Our Children Happier, More Self-Reliant, and Better Students for Life.* Basic Books.

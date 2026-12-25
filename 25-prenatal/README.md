@@ -6,7 +6,7 @@
 
 ## Key Takeaways
 
-- The "first 1,000 days" of brain development start at conception, not at birth — roughly 60% of that window is pregnancy plus the first months.
+- The "first 1,000 days" of brain development start at conception, not at birth. Pregnancy is about 270 of those days, more than a quarter.
 - A handful of nutrients (folate, iodine, iron, DHA, choline, B12) do disproportionate work in fetal brain construction; most matter *before* many people know they're pregnant.
 - The baby's auditory world begins in the third trimester: newborns arrive already preferring their mother's voice and the rhythms of the languages they heard.
 - Managing maternal stress and sleep is brain care, not self-indulgence — and the evidence says support, not guilt, is what helps.
@@ -91,20 +91,36 @@ The pattern of every chapter holds prenatally too: money buys calm and convenien
 - [ ] **Folic acid, 400 micrograms a day,** starting at least a month before you try. The neural tube closes before most pregnancy tests turn positive.
 - [ ] **A pre-pregnancy check:** haemoglobin, thyroid (TSH), blood sugar, and rubella immunity. If you need the MMR vaccine, wait a month after it before conceiving.
 - [ ] **Review every regular medicine with your doctor.** A few (for example valproate for epilepsy and isotretinoin for acne) can harm a developing baby and need a planned switch. Never stop a medicine on your own.
-- [ ] **Vegetarian or vegan?** Ask about B12 now, not in the third trimester (Module 30).
+- [ ] **Taking an antidepressant? Do not stop it because of a headline.** In July 2025 a panel at the US drug regulator (FDA) called SSRI antidepressants in pregnancy risky. Many experts disagreed. ACOG, the US obstetricians' body, is reported as saying that untreated depression has serious risks of its own. Talk to your doctor before you change anything.
+- [ ] **On a weight-loss or diabetes injection (semaglutide, tirzepatide, liraglutide)?** Tell your doctor before you try for a baby. These medicines are not approved for use in pregnancy. UK and US advice is to stop them 1–2 months before, and to use reliable contraception until then. Tirzepatide can weaken the contraceptive pill, so ask about adding condoms. If you became pregnant while on one, do not panic, but call your doctor soon. In a Danish study of 529 such pregnancies, early birth was more common only when the medicine was taken for diabetes, so the diabetes itself may be the reason **[C]**.
+- [ ] **Vegetarian, vegan, or rarely eat eggs, fish, or meat?** Ask about B12 now, not in the third trimester. India's free iron-folic acid tablet has no B12. In a trial of vegetarian women in India and Nepal (531 completed it), babies of mothers on a higher daily dose scored slightly better on a mental development test at 9–12 months (103.7 vs 101.7) **[B]**. Your doctor should choose the dose (Module 30).
 - [ ] **Both partners:** stop smoking and alcohol, and keep the home smoke-free.
+
+### Ask at your first pregnancy visit
+
+- [ ] **Diabetes test.** India's national programme asks for one at the first visit and again at 24–28 weeks.
+- [ ] **"Am I at high risk of pre-eclampsia?"** This is dangerously high blood pressure in pregnancy. For women at high risk, low-dose aspirin after 12 weeks lowers the chance of it, and of an early birth **[A]**. Do not start it yourself.
+- [ ] **Caffeine.** Keep it under 200 mg a day, about two small cups of coffee. ACOG found no major effect on miscarriage or early birth at that level **[B]**. Tea, cola, and energy drinks count too.
 
 ### India's standard pregnancy supplements
 
-India's national protocol gives every pregnant woman a daily iron-folic acid tablet (60 mg elemental iron + 500 micrograms folic acid) for at least 180 days in pregnancy and 180 days after birth, plus calcium (about 1 g a day in two doses) from the second trimester **[A]**. About half of pregnant women in India are anemic (52.2%, NFHS-5), so this is the baseline, not a boutique add-on. Your obstetrician may adjust the doses.
+India's national protocol gives every pregnant woman a daily iron-folic acid tablet (60 mg elemental iron + 500 micrograms folic acid) for at least 180 days in pregnancy and 180 days after birth **[A]**. Anemia in pregnancy is common in India: 52.2% in NFHS-5, which used a finger-prick test that reads high. So this is the baseline, not a boutique add-on.
+
+The protocol also gives calcium (about 1 g a day in two doses) from the second trimester. This one is less certain. A 2025 Cochrane review of 10 trials found that calcium may make little or no difference to pre-eclampsia **[C]**. Keep taking it if your doctor prescribed it, above all if you eat little milk, curd, ragi, or til. Your obstetrician may adjust the doses.
 
 ### Vaccines in pregnancy
 
 Your obstetrician will offer tetanus-diphtheria protection (Td in the government schedule; many obstetric societies prefer Tdap because it also protects the newborn against whooping cough) and a flu vaccine **[A]**. The antibodies cross the placenta and protect the baby in the first months, before the baby's own vaccines take effect.
 
+**RSV** is a virus that can cause serious chest infections in young babies. Some countries give one vaccine dose in late pregnancy to protect the newborn **[A]**. We could not confirm that this vaccine is sold in India, so ask. There is also an injection for the baby (Module 34).
+
 ### Paracetamol and the 2025 headlines
 
-In September 2025 the US government announced that paracetamol (acetaminophen) in pregnancy "can be associated with" autism. The FDA's own notice acknowledged "conflicting literature and lack of clear causal evidence" **[D]**. The strongest studies compare siblings, one exposed in the womb and one not. A Swedish study of 2,480,797 children found hazard ratios of 0.98 for both autism and ADHD, and a 2026 Hong Kong sibling study found 1.00 and 1.01: no link **[C]**. Pooled studies without sibling control show a small association (autism odds ratio 1.17), which family factors and the reasons for taking the medicine can explain. As of September 2026 the US label had not changed, and ACOG still regards paracetamol as appropriate in pregnancy.
+In September 2025 the US government announced that paracetamol (acetaminophen) in pregnancy "can be associated with" autism. The FDA's own notice acknowledged "conflicting literature and lack of clear causal evidence" **[D]**. The strongest studies compare siblings, one exposed in the womb and one not. A January 2026 review pooled them and found no link with autism (odds ratio 0.98), ADHD (0.95), or intellectual disability (0.93) **[C]**. A Hong Kong sibling study in September 2026 agreed (1.00 for autism, 1.01 for ADHD).
+
+Studies without sibling control do show a small link. The Hong Kong team found the same small link when mothers took the medicine only *before* pregnancy. That points to family factors, not to the medicine. One caution: a 2026 study of about 2 million children in Taiwan showed that the sibling method can mislead too, so the question is not fully closed.
+
+As of December 2026 we found no change to the US label. The US society for high-risk pregnancy (SMFM) still calls paracetamol the first-choice medicine for pain and fever in pregnancy.
 
 **The practical rule:** do not leave a fever or severe pain untreated, because fever in pregnancy carries its own risks. Use paracetamol when your doctor advises, at the lowest dose that works, for the shortest time. Do not switch to ibuprofen-type painkillers without asking; they are usually avoided from mid-pregnancy onward. Module 36 has the full evidence table.
 
@@ -118,7 +134,7 @@ WHO recommends waiting at least 1 minute before clamping the umbilical cord of a
 
 - Reduced fetal movement after the point you've been told to monitor it
 - Bleeding, severe headache, vision changes, sudden swelling (possible pre-eclampsia — an emergency)
-- Persistent low mood, hopelessness, or anxiety that colors most days
+- Persistent low mood, hopelessness, or anxiety that colors most days. In India you can also call Tele-MANAS on **14416** (free, 24 hours). In the US, call or text **988**
 - Any substance you're struggling to stop — help exists and works, without judgment
 
 ---
@@ -129,6 +145,17 @@ WHO recommends waiting at least 1 minute before clamping the umbilical cord of a
 - Iodine sufficiency in pregnancy is repeatedly linked to child cognitive outcomes; salt iodization remains among the highest-ROI public health policies known.
 - DeCasper & Fifer (1980) and subsequent work established prenatal auditory learning of voice, rhythm, and familiar passages.
 - Cohort studies (including Oberlander et al., 2008) link chronic prenatal stress to infant stress-system calibration — with caregiving quality after birth remaining a powerful modifier.
+
+**Added in December 2026 (abstracts read unless marked):**
+
+- Paracetamol: 2026 systematic review, *Lancet Obstetrics, Gynaecology & Women's Health*: https://doi.org/10.1016/s3050-5038(25)00211-0 ; Hong Kong siblings (Luo et al. 2026, *JAMA Internal Medicine*): https://pubmed.ncbi.nlm.nih.gov/42371637/ ; Taiwan (Lee et al. 2026, *JAMA Pediatrics*): https://pubmed.ncbi.nlm.nih.gov/41801232/ ; SMFM statement (2026): https://pubmed.ncbi.nlm.nih.gov/42596981/
+- Calcium: Cluver et al. (2025), Cochrane: https://pubmed.ncbi.nlm.nih.gov/41330480/
+- Vitamin B12: Nagpal et al. (2026), *BMJ Paediatrics Open*: https://pubmed.ncbi.nlm.nih.gov/41850742/
+- GLP-1 medicines: Danish cohort (2026), *Human Reproduction Open*: https://pubmed.ncbi.nlm.nih.gov/41852577/ . The 1–2 month advice and the pill warning were read in search extracts of UK and US guidance, not in the originals.
+- Low-dose aspirin: US Preventive Services Task Force (2021), *JAMA*: https://pubmed.ncbi.nlm.nih.gov/34581729/
+- Caffeine: ACOG Committee Opinion 462: https://pubmed.ncbi.nlm.nih.gov/20664420/
+- Antidepressants: *JAMA* news report on the FDA panel (2025; only the title and record were open to us): https://pubmed.ncbi.nlm.nih.gov/40815508/ ; ACOG guideline on mental health treatment in pregnancy (2023): https://pubmed.ncbi.nlm.nih.gov/37486661/
+- RSV: AAP policy (2026): https://pubmed.ncbi.nlm.nih.gov/42683691/
 
 ---
 

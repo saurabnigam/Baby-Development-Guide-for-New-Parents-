@@ -23,7 +23,7 @@ The short list with genuine research and guideline support, consolidated from th
 | Supplement | Who actually needs it | Standard reference amounts | The evidence in one line |
 |-----------|----------------------|---------------------------|--------------------------|
 | **Vitamin D** | Nearly all breastfed infants; many children and teens with limited sun/dietary intake | 400 IU/day infants; 600 IU/day age 1+ | The most defensible routine supplement in pediatrics; deficiency is common worldwide, including sunny countries |
-| **Iron** | *Routine for some, tested for others*: exclusively or mostly breastfed babies are advised iron drops (1 mg/kg/day) from 4 months under AAP guidance, and India's Anemia Mukt Bharat gives iron syrup to all children 6–59 months (see below). Preemies, toddlers who drink a lot of milk, menstruating teens, and low-intake vegetarians need a pediatrician's check, ideally with a blood test | Per prescription only | Iron deficiency demonstrably harms cognition (Module 15); iron *excess* is toxic — this is the nutrient where "more" is genuinely dangerous |
+| **Iron** | *Routine for some, tested for others*: babies fed only breast milk are advised iron drops (1 mg/kg/day) by 4 months under the AAP's 2026 guidance, which accepts waiting until 6 months, and India's Anemia Mukt Bharat gives iron syrup to all children 6–59 months (see below). Preemies, toddlers who drink a lot of milk, menstruating teens, and low-intake vegetarians need a pediatrician's check, ideally with a blood test | Per prescription only | Iron deficiency demonstrably harms cognition (Module 15); iron *excess* is toxic — this is the nutrient where "more" is genuinely dangerous |
 | **Vitamin B12** | Non-negotiable for vegan children and breastfeeding vegan mothers; often sensible in strict vegetarian households (dairy amounts vary) | Age-based; discuss | Deficiency injures the infant nervous system, sometimes irreversibly, and is entirely preventable for pennies |
 | **DHA / omega-3** | Pregnant and lactating women who don't eat fish (strongest case, Module 25); children whose diets never include oily fish | Algae or fish oil; discuss | Clear structural role; supplementation evidence strongest around pregnancy/infancy, modest and mixed for typically-developing older children |
 | **Iodine** | Whole household, via iodized salt; pregnant women per prenatal guidance | Iodized salt covers most families | One of public health's greatest cognitive wins; check your salt packet (Module 25) |
@@ -87,11 +87,13 @@ In every case the loop is the same: **suspect → test or assess with the pediat
 | Children 9 months–5 years | Vitamin A: 1 lakh IU at 9 months, then 2 lakh IU every 6 months (9 doses in all) | National programme |
 | Children 1–19 years | Albendazole deworming twice a year (half a tablet for ages 1–2) | National Deworming Day (February and August) |
 
-These are standard public-health doses, delivered free through Anganwadis, schools, and government clinics **[A]**. Coverage is improving but incomplete: national iron-folic acid coverage rose from 35.5% to 57.6% between 2018-19 and 2022-23 **[C]**, while 67.1% of Indian children aged 6–59 months were anemic in NFHS-5 **[A]**. If your pediatrician uses private iron drops instead, do not give both.
+These are standard public-health doses, delivered free through Anganwadis, schools, and government clinics **[A]**. Coverage is improving but incomplete: national iron-folic acid coverage rose from 35.5% to 57.6% between 2018-19 and 2022-23 **[C]**, and about 2 in 5 Indian children aged 1–4 are anemic (40.5% when blood is taken from a vein) **[A]**. If your pediatrician uses private iron drops instead, do not give both.
 
 ### What changed in 2023–2026
 
-- **Iron:** in July 2026 the AAP replaced its 2010 iron guidance with a new clinical report on preventing, screening for, and treating iron deficiency from infancy to adolescence **[A]**. It ties the screening age to how the baby is fed. Ask your pediatrician which schedule applies to your child.
+- **Iron:** in 2026 the AAP replaced its 2010 iron guidance **[A]**. The blood tests (a blood count plus ferritin, which shows stored iron) now depend on how the baby is fed: 9–12 months if mainly breast milk, 15–18 months if mainly formula. Modules 03 and 34 have the details. Ask your pediatrician which schedule applies to your child.
+- **Vitamin D: more is not better.** In a Finnish trial, babies got either 400 IU or 1,200 IU a day until age 2. By age 6–8, the higher dose had given no bone benefit, and there were signs of slightly slower growth **[B]**. Keep to the standard amount unless a blood test shows a shortage.
+- **B12 in pregnancy:** a 2026 trial in India and Nepal backs asking for it early if you eat little or no animal food (Module 25) **[B]**.
 - **Melatonin:** in a US test of 25 melatonin gummies, 22 were mislabeled, with actual content from 74% to 347% of the label **[B]**. US emergency visits for children aged 5 and under who swallowed melatonin unsupervised totalled about 10,930 in 2019–2022, most often gummies **[A]**. Treat it as a medicine: only on a doctor's advice, stored out of reach.
 - **Probiotics for colic:** a 2024 meta-analysis found probiotics cut colic crying by about 51 minutes a day, and the *L. reuteri* DSM 17938 strain by about 65 minutes, with the biggest effect in exclusively breastfed babies **[A]**. Evidence in formula-fed and C-section babies is limited. Ask your pediatrician before starting.
 - **Preterm babies:** in 2023 the US FDA warned against giving probiotic products to preterm infants in hospital, because these products are not approved as drugs and quality control is a concern **[B]**. For a premature baby, probiotic decisions belong to the neonatal team.
@@ -106,6 +108,10 @@ These are standard public-health doses, delivered free through Anganwadis, schoo
 - Trials of omega-3 supplementation in typically developing children show mixed, modest results; pregnancy/lactation and low-fish-intake populations show the clearest signals.
 - Health-agency analyses (including FDA and published surveys) have repeatedly documented heavy-metal contamination in unregulated traditional and imported supplement products.
 - Poison-control surveillance shows pediatric melatonin ingestions rising sharply in the 2020s, alongside independent testing finding significant label-dose mismatches in gummy products.
+- AAP iron report (Powers et al. 2026; abstract read): https://pubmed.ncbi.nlm.nih.gov/42324084/ ; test ages and dose as quoted in a 2026 review: https://pmc.ncbi.nlm.nih.gov/articles/PMC13806287/
+- Child anemia measured in vein blood, CNNS 2016–18 (Yadav et al. 2024): https://pubmed.ncbi.nlm.nih.gov/38236794/
+- Vitamin D dose trial, follow-up to age 6–8 (Hauta-alus et al. 2026, *JAMA Network Open*): https://pubmed.ncbi.nlm.nih.gov/43153224/
+- B12 in vegetarian pregnancies (Nagpal et al. 2026, *BMJ Paediatrics Open*): https://pubmed.ncbi.nlm.nih.gov/41850742/
 
 ---
 

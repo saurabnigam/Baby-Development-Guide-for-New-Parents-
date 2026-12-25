@@ -272,7 +272,7 @@ They're mostly not, and the ones who are were often ready earlier. See above. **
 
 Familiar adults understanding around three-quarters of a 3-year-old's speech is normal.
 
-**Worth checking if:** *you* often can't understand them. They aren't putting words together at all by around 30 months. They've stopped using words they had. Or you have any doubt about their hearing.
+**Worth checking if:** *you* often can't understand them. They aren't putting two words together by 24 months. They've stopped using words they had. Or you have any doubt about their hearing.
 
 Ask for a hearing test. It's quick. Glue ear is common at this age and quietly affects everything.
 
@@ -280,7 +280,7 @@ Ask for a hearing test. It's quick. Glue ear is common at this age and quietly a
 
 ## Red Flags: Call a Doctor If
 
-- Very limited language progress, or **no two-word phrases by 30 months**
+- Very limited language progress, **no two-word phrases by 24 months**, or fewer than about 50 words by 30 months
 - **No pretend play**
 - Very little interest in other people, adults or children
 - **Loses skills** they previously had — always, at any age
@@ -340,7 +340,7 @@ In big cities, families pay admissions consultants ($1,000–10,000) to prep 2-y
 
 Notice what's missing: letters, numbers, colors-on-command, or any drillable academic skill. The most selective early-childhood institutions in the world screen for *regulation, language, and curiosity* — the exact outputs of the free practices in this guide. The consultants know this; now you do too.
 
-**Also decoded — the bilingual nanny premium.** Wealthy families pay steep premiums for Mandarin/French/Spanish-speaking nannies. The research: children this age acquire a second language from *live, sustained, emotionally warm interaction* — not from apps or videos. If your family has a second language, one grandparent or parent consistently using it is the same mechanism at zero cost. Dose matters, though: children's skill in each language tracks how much of it they hear, so light exposure often gives a child who understands the language but doesn't speak it. If your family has no second language, relax: whether bilingualism sharpens thinking is genuinely disputed. One large meta-analysis found the small advantage disappeared after correcting for publication bias **[C]**. The real prizes are family connection and a second language. A monolingual child with rich language input is not behind anyone.
+**Also decoded — the bilingual nanny premium.** Wealthy families pay steep premiums for Mandarin/French/Spanish-speaking nannies. The research: children this age acquire a second language from *live, sustained, emotionally warm interaction* — not from apps or videos. If your family has a second language, one grandparent or parent consistently using it is the same mechanism at zero cost. Dose matters, though: children's skill in each language tracks how much of it they hear, so light exposure often gives a child who understands the language but doesn't speak it. If your family has no second language, relax: whether bilingualism sharpens thinking is genuinely disputed. Large reviews, one of adults and one of children aged 3 to 17, both found that the small advantage disappeared after correcting for publication bias **[B]**. The real prizes are family connection and a second language. A monolingual child with rich language input is not behind anyone.
 
 ---
 

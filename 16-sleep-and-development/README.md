@@ -12,7 +12,7 @@
 - Sleep isn't downtime. It's when memories get consolidated and emotional regulation gets restored.
 - **An under-slept child doesn't look sleepy.** They look inattentive, impulsive, and difficult.
 - A consistent bedtime routine works, and it works **fast** — most of the improvement shows up in the first three nights.
-- The long-term worry about sleep training has been studied. At five-year follow-up, researchers found **no difference** between trained and untrained children on any outcome they measured.
+- The long-term worry about sleep training has been studied. When the children were 6, a trial found **no difference** between trained and untrained children on any outcome it measured. It reached 225 of the 326 families, and the babies were 8 to 10 months old at the start.
 
 ---
 
@@ -182,19 +182,19 @@ Different methods suit different family temperaments. As economist Emily Oster (
 
 ### What's Actually Known: What the Data Shows
 
-**Short term, behavioural interventions work.** Multiple randomised controlled trials show that behavioural sleep interventions reduce nighttime awakenings, improve infant sleep continuity, and dramatically lower maternal postpartum depression rates.
+**Short term, behavioural interventions work.** Randomised trials show that they ease infant sleep problems **[A]**. They can help mothers too. In an Australian trial of 328 mothers, nurses taught settling methods when the babies were 8 to 10 months old. At age 2, fewer of those mothers had signs of depression: 15.4%, against 26.4% with usual care **[B]** ([Hiscock et al., 2008, *Pediatrics*](https://europepmc.org/article/MED/18762495)). Sleep training does not treat depression. If you feel low for two weeks or more, talk to a doctor.
 
-**The long-term worry has been thoroughly tested.** The most common parental fear is that letting a baby cry during settling damages infant attachment security, spikes chronic cortisol, or impairs emotional development. 
+**The long-term worry has been tested, in one good trial.** The most common fear is that letting a baby cry during settling harms attachment, raises long-term stress, or hurts emotional development.
 
-Researchers followed up a large randomised trial when the children were **6 years old** (326 children, roughly half of whom had behavioural sleep interventions as babies). They measured child mental health, sleep, psychosocial functioning, stress regulation via cortisol, parent-child attachment, and maternal mental health.
+Researchers followed up the same Australian trial when the children were **6 years old**. They measured child mental health, sleep, social functioning, stress, the parent-child relationship, and mothers' mental health.
 
-**They found zero evidence of differences between the groups on any outcome.** Attachment was equally secure; stress regulation and mental health were identical ([Price et al., 2012, *Pediatrics*](https://europepmc.org/article/MED/22966034)). Subsequent meta-analyses (reviewed in Oster's *Cribsheet*) confirm that sleep training does not elevate chronic infant stress or harm parent-infant bonds.
+**They found no evidence of a difference between the groups on any outcome** ([Price et al., 2012, *Pediatrics*](https://europepmc.org/article/MED/22966034)) **[B]**. Two limits matter. They reached 225 of the 326 families (69%), so a small effect could have been missed. And the methods were gentle and taught by nurses to babies aged 8 to 10 months. The trial says nothing about leaving a much younger baby to cry.
 
 ### What That Means for You
 
 **It means this is genuinely your family's choice**, and neither answer is the wrong one:
 
-- If chronic sleep deprivation is damaging your physical health, your mental health, your marriage, or your capacity to parent safely — **behavioural sleep support is a legitimate, scientifically validated option. The long-term attachment fears are not supported by data.**
+- If chronic sleep deprivation is damaging your physical health, your mental health, your marriage, or your capacity to parent safely — **behavioural sleep support is a legitimate, tested option from about 6 months. The best long-term trial we have found no harm to attachment.**
 - If you do not want to sleep train, you do not have to. Night waking in the first year is biologically normal, children eventually consolidate sleep without training, and there is no developmental gold medal for early independent sleep.
 - **Do not make this decision out of guilt, judgment, or social media pressure.** 
 - **Whatever you choose, infant safe sleep rules (ABCs) remain absolute.**
@@ -360,6 +360,7 @@ Every link checked on 2026-08-06.
 - Mindell, J. A., & Williamson, A. A. (2018). *Benefits of a bedtime routine in young children: Sleep, development, and beyond.* Sleep Medicine Reviews. [Europe PMC](https://europepmc.org/article/MED/29195725)
 
 **Sleep training follow-up**
+- Hiscock, H., Bayer, J. K., Hampton, A., Ukoumunne, O. C., & Wake, M. (2008). *Long-term mother and child mental health effects of a population-based infant sleep intervention.* Pediatrics. [Europe PMC](https://europepmc.org/article/MED/18762495)
 - Price, A. M., Wake, M., Ukoumunne, O. C., & Hiscock, H. (2012). *Five-year follow-up of harms and benefits of behavioral infant sleep intervention: randomized trial.* Pediatrics, 130(4), 643–651. [Europe PMC](https://europepmc.org/article/MED/22966034)
 
 **Popular Sleep Literature & Methodologies**

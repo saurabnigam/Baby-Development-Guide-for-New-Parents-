@@ -755,7 +755,7 @@ Ask for help if:
 
 ### Formula Feeding
 
-Use iron-fortified infant formula unless your paediatrician recommends something else.
+Use iron-fortified infant formula unless your paediatrician recommends something else. Keep the tin until it is empty, so you can check its batch number against recalls. Module 03 explains the 2025-26 recalls and the danger signs.
 
 Practical expectations:
 
@@ -791,7 +791,7 @@ Ask at the 4-month checkup:
 - Does prematurity or low birth weight change the plan?
 - When should we start iron-rich foods?
 
-Formula usually contains iron. Breastfed or mixed-fed babies may need individualized advice before 6 months. Around 6 months, iron-rich foods become a priority.
+Formula usually contains iron. For babies fed only breast milk, the AAP (2026) advises iron drops by 4 months, and accepts that some families may wait until 6 months. If your baby has both breast milk and formula, ask your paediatrician. Around 6 months, iron-rich foods become a priority. Module 03 has the details.
 
 ### What Not to Give Before 6 Months Unless Your Paediatrician Says So
 
@@ -913,6 +913,7 @@ Safety notes:
 - Never give whole nuts.
 - Thin smooth peanut butter with warm water, breast milk, formula, or puree until it is runny.
 - Introduce one new allergen at a time, in the morning or earlier in the day, when you can observe.
+- Once a food is in, keep offering it about once or twice a week. A few early tastes may not be enough (Module 05).
 
 ---
 

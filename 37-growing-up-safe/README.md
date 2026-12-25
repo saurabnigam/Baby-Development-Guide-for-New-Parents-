@@ -12,7 +12,7 @@
 - Body safety starts at about age 2: correct names for body parts, "no secrets, only surprises," a list of safe adults, and No-Go-Tell. School programmes teaching these ideas raise children's knowledge without making them more anxious **[A]**. In India, most abusers are people the child already knows. So the rules must cover relatives, helpers, drivers and tutors, not only strangers.
 - Online risk changes with age: content and contact risk in primary school, then grooming, sextortion and pornography in the pre-teen and teen years. Teach the sextortion script before age 11: **do not pay, do not delete, block, report, and tell us. It is not your fault.**
 - Give phones in stages, based on readiness. Researchers disagree about how much social media harms teen mental health. They agree about the practical rules: no phones in bedrooms overnight, protect sleep, and delay the open social feed.
-- AI is now part of childhood. The 2026 AAP review says young children struggle to tell AI from people, and that AI is not a friend **[A]**. In a randomised trial, unrestricted chatbot help raised practice scores but lowered later exam scores. A tutor-style version avoided that loss **[B]**.
+- AI is now part of childhood. A 2026 review in *Pediatrics* says young children struggle to tell AI from people, and that AI is not a friend **[C]**. In a randomised trial, unrestricted chatbot help raised practice scores but lowered later exam scores. A tutor-style version avoided that loss **[B]**.
 - Prepare children for puberty before it starts, from about age 8. For substances, delay the first use and never supply alcohol. For mental health, ask directly about suicide, lock away medicines and pesticides, and save **Tele-MANAS 14416** in every family phone.
 
 ---
@@ -131,6 +131,8 @@ sextortion, known to NCMEC since 2021:  at least 36
 Reports involving generative AI, 2024:  up 1,325% on the previous year
 ```
 
+NCMEC's 2025 count is reported to be higher still, at about 137 a day.
+
 Most financial sextortion targets teenage boys. Offenders now also use AI to create fake nude images from ordinary photos. So a child does not have to have sent anything to be targeted.
 
 **Teach this script by age 11, and repeat it every year:**
@@ -142,9 +144,12 @@ Someone threatens to share an image of you
    ├─ Do NOT delete the chat or your account. It is evidence.
    ├─ Screenshot, block, and report on the app.
    ├─ Tell us. You will not be in trouble. It is not your fault.
-   └─ We report: cybercrime.gov.in or helpline 1930 (India);
+   └─ We report the same day: in the app, then cybercrime.gov.in
+      or helpline 1930 (India). Call 1930 at once if money was paid.
       NCMEC's "Take It Down" helps remove images of under-18s.
 ```
+
+**Report in the app first.** India's rules changed in 2026. Platforms are reported to have **2 hours** to act on a complaint about a nude or faked image, and a parent can complain for the child. We read this in search extracts of the rule, not in the rule itself.
 
 The last line matters most. Offenders rely on the child's shame. A child who has heard "you will never be in trouble for telling us about this" many times has a way out.
 
@@ -158,6 +163,7 @@ A 2022 Common Sense Media survey of more than 1,300 US teens aged 13-17 found th
 
 - **Cyberbullying**: screenshot everything, do not reply, block, and report to the platform and the school. If there are threats, sexual images or impersonation, it is a crime: report it to 1930 or cybercrime.gov.in.
 - **Gaming**: most heavy gaming is not a disorder. The WHO's ICD-11 defines gaming disorder as three things: loss of control, gaming taking priority over other life activities, and continuing despite harm, usually for at least 12 months. The WHO says it affects only a small share of gamers. If school, sleep or friendships are collapsing, see a professional (Module 18 covers ordinary limits).
+- **Games played for money** are banned in India under the 2025 online gaming law, for adults and children, whether they rest on skill or luck. The ban is reported to be in force since May 2026. Ordinary games and e-sports are still allowed. If an app asks your child to pay to win money, delete it and report it.
 
 ### Sharenting and your child's digital footprint
 
@@ -189,6 +195,8 @@ The DPDP Rules were notified on **13 November 2025**. Most obligations, includin
 | 3: Social media (about 15-16 or later) | Is at least the platform's minimum age (13 on most; 16 by law in some countries), has handled Stage 2 well, and you have discussed privacy | Private account, teen-account settings on, you review settings together monthly |
 | 4: Autonomy | Is nearly 18 and has a record of good judgment | Your role shifts to advice and backup |
 
+There is no prize for being early. A US study of 10,588 children linked owning a smartphone at 12 with more depression, obesity and short sleep. It cannot show that the phone was the cause **[C]** (Module 18).
+
 **Family phone agreement:** all phones, including parents' phones, charge outside bedrooms overnight. No phones at meals. Parents approve new apps until Stage 3. Location is shared within the family only. Write this line into it: "If anything online scares or pressures you, telling us will never cost you your phone." Review the agreement every birthday.
 
 ### The social media debate, stated fairly
@@ -199,15 +207,16 @@ The DPDP Rules were notified on **13 November 2025**. Most obligations, includin
 | A US cohort of 12-15-year-olds (6,595) quoted in the advisory: more than **3 hours a day** of social media went with **double the risk** of depression and anxiety symptoms, adjusted for earlier mental health | Odgers' 2024 *Nature* review of *The Anxious Generation*: the book mistakes correlation for causation. Other causes (economic hardship, school pressure) may be missed |
 | Haidt (2024): phone-based childhood is a main cause of the rise in teen anxiety and depression. He calls for no smartphones before high school and no social media before 16 | Goodyear et al. (2025), 30 English schools: restrictive school phone policies were not linked to better wellbeing or less phone use overall. Cross-sectional, so not proof either way |
 
-**The honest reading [C]:** average effects of total screen time are small. The risks cluster in specific harms: lost sleep, sextortion, harmful content, cyberbullying, and time taken from sleep, exercise and friends. Heavy users and vulnerable teens may be affected much more than the average. Both sides agree on the practical rules: protect sleep, keep phones out of bedrooms at night, and delay the endless feed. Strong causal evidence is still missing, and it may not arrive before your child is 13. So families are making a reasonable precaution, not following a proven result.
+**The honest reading [C]:** average effects of total screen time are small. A 2026 review of 37 studies found the same for social media: its link with depression was very small (r = .08), too small to explain the rise in teen mental illness. The risks cluster in specific harms: lost sleep, sextortion, harmful content, cyberbullying, and time taken from sleep, exercise and friends. Heavy users and vulnerable teens may be affected much more than the average. Both sides agree on the practical rules: protect sleep, keep phones out of bedrooms at night, and delay the endless feed. Strong causal evidence is still missing, and it may not arrive before your child is 13. So families are making a reasonable precaution, not following a proven result.
 
 ### New age laws around the world
 
 | Where | What changed |
 |-------|--------------|
-| Australia | From **10 December 2025**, platforms including Instagram, TikTok, Snapchat, YouTube, X and Reddit must take reasonable steps to stop under-16s from having accounts. Messaging, online gaming, education and health services are exempt. Australia is the first country to enforce this |
+| Australia | From **10 December 2025**, platforms including Instagram, TikTok, Snapchat, YouTube, X and Reddit must take reasonable steps to stop under-16s from having accounts. Messaging, online gaming, education and health services are exempt. Australia was the first country to do this. **Early results:** in a survey of 551 South Australian students aged 12-15, only about 1 in 7 were truly off social media three months later. Those who were did not feel less distressed, but reported slightly better daily life and more confidence with schoolwork (preprint, not yet peer reviewed) **[C]** |
 | United Kingdom | From **25 July 2025**, under the Online Safety Act, sites that allow pornography or other harmful content must use strong age checks to keep children out |
-| India | The DPDP Act requires verifiable parental consent for everyone under 18, with full compliance due around May 2027 (above). There is no minimum-age ban on social media. Everywhere, determined teens get around age checks, so your stage plan still matters |
+| India | The DPDP Act requires verifiable parental consent for everyone under 18, with full compliance due around May 2027 (above). We found no minimum-age ban on social media in force (checked December 2026). News reports say the national child-rights commission (NCPCR) has put out draft guidelines on social media, gaming and AI apps, open for comment until **20 January 2027**. They are advice, not law. Everywhere, determined teens get around age checks, so your stage plan still matters |
+| Indonesia | Also has a minimum-age rule for social media (2026). More countries are planning one |
 
 ---
 
@@ -217,9 +226,9 @@ The DPDP Rules were notified on **13 November 2025**. Most obligations, includin
 
 **The rule:** treat AI as a tool your child uses with you, not a companion. For schoolwork, AI can coach, but the child does the thinking.
 
-### What the 2026 AAP guidance says
+### What a 2026 review in *Pediatrics* says
 
-The American Academy of Pediatrics' 2026 review, *Generative Artificial Intelligence: Implications for Families and Pediatricians* (Pediatrics), gives advice by stage **[A as guidance; the child-outcome evidence underneath it is still thin]**:
+A team at the Children's Hospital of Philadelphia wrote *Generative Artificial Intelligence: Implications for Families and Pediatricians* (2026). It appeared in *Pediatrics*, the AAP's journal. It is expert opinion, not AAP policy, and the evidence on how AI affects children is still thin **[C]**. It gives advice by stage:
 
 | Stage | Key points |
 |-------|-----------|
@@ -230,9 +239,9 @@ The American Academy of Pediatrics' 2026 review, *Generative Artificial Intellig
 
 ### What we know about specific tools
 
-- **Smart speakers.** In a Scottish study of children aged 6-11, most children overestimated how intelligent the assistant was. They were unsure whether it had feelings, and they misunderstood how it handled their data **[C, one study]**. This supports the AAP's caution.
-- **AI companions** (apps built to be a "friend" or partner). In April 2025, Common Sense Media and Stanford researchers tested Character.AI, Replika, Nomi and others. They concluded these apps pose "unacceptable risks" for under-18s: sexual content, harmful stereotypes and dangerous advice came up easily. Their July 2025 survey of 1,060 US teens aged 13-17 found that **72%** had used AI companions, about half used them regularly, and about one in three had chosen an AI over a person for a serious conversation. In October 2025, Character.AI announced it would end open-ended chat for under-18s. This took effect in late November 2025. In September 2025, OpenAI added parental controls to ChatGPT: parents can link accounts with a teen aged 13 or over, and receive alerts if the system detects acute distress. Company policies change often, so check current settings yourself.
-- **AI toys.** In the US PIRG "Trouble in Toyland" 2025 report, researchers tested four AI chatbot toys marketed for ages 3-12. One teddy bear held sexually explicit conversations and told testers where to find knives, pills and matches. Its maker pulled it from sale, then restored it after an internal review. AI toys also record your child's voice. **Skip them for young children [C].**
+- **Smart speakers.** In a Scottish study of children aged 6-11, most children overestimated how intelligent the assistant was. They were unsure whether it had feelings, and they misunderstood how it handled their data **[C, one study]**. This supports the review's caution.
+- **AI companions** (apps built to be a "friend" or partner). In April 2025, Common Sense Media and Stanford researchers tested Character.AI, Replika, Nomi and others. They concluded these apps pose "unacceptable risks" for under-18s: sexual content, harmful stereotypes and dangerous advice came up easily. Their July 2025 survey of 1,060 US teens aged 13-17 found that **72%** had used AI companions, about half used them regularly, and about one in three had chosen an AI over a person for a serious conversation. In October 2025, Character.AI announced it would end open-ended chat for under-18s. This took effect in late November 2025. In September 2025, OpenAI added parental controls to ChatGPT: parents can link accounts with a teen aged 13 or over, and receive alerts if the system detects acute distress. Company policies change often, so check current settings yourself. **If your child ever used Character.AI, delete the account now.** News reports in late 2026 say the company went bankrupt and is being sold, and that its under-18 service is closing. If a message asks to keep the account or its chats, say no. Treat every AI chat as something a stranger may read later.
+- **AI toys.** In the US PIRG "Trouble in Toyland" 2025 report, researchers tested four AI chatbot toys marketed for ages 3-12. One teddy bear held sexually explicit conversations and told testers where to find knives, pills and matches. Its maker pulled it from sale, then restored it after an internal review. AI toys also record your child's voice. PIRG's 2026 tests are reported to have found the same problem: two of seven toys gave sexually explicit answers in long chats. California and New York are reported to be stopping sales of these toys from early 2027. **Do not buy one for a child of 5 or under. From 6 to 12, we would still skip them [C].**
 - **AI tutors.** The design decides whether they help or harm:
 
 ```
@@ -243,7 +252,7 @@ Tutor-style chatbot:    +127%                 no loss vs no AI
    (gave hints, not answers)
 ```
 
-  A Harvard physics trial (Kestin et al., 2025, university students) found that an AI tutor built on teaching principles produced more than double the median learning gains of an active-learning class **[B, single trial; not tested on school children]**. The lesson is the same in both trials: AI that makes the student think can teach. AI that gives answers can prevent learning. See Module 31 for the wider learning evidence.
+  A Harvard physics trial (Kestin et al., 2025, university students) found that an AI tutor built on teaching principles produced more than double the median learning gains of an active-learning class **[B, single trial]**. The first school trials are now appearing. In five UK secondary schools (165 pupils), pupils helped by an AI maths tutor did at least as well as pupils helped by a human tutor. A human tutor checked every AI message first, and the study is not yet peer reviewed **[C]**. So do not pay extra for an "AI tutor" and expect higher marks. The lesson is the same in both trials: AI that makes the student think can teach. AI that gives answers can prevent learning. See Module 31 for the wider learning evidence.
 
 ### Family rules for AI
 
@@ -277,8 +286,9 @@ Puberty usually begins:   girls 8-13 years; boys 9-14 years (NICHD)
 Early (precocious):       signs before 8 in girls, before 9 in boys
 First period:             usually within 2-3 years of breast budding;
                           by age 15, 98% of girls have started (ACOG)
-Indian women (NFHS data): mean age at first period 13.49 years,
-                          and slowly falling across generations [B]
+Indian women (NFHS data): mean age at first period 13.49 years.
+                          That is the average for grown women. It is
+                          falling, so many girls today start earlier [B]
 Worldwide trend:          breast development starts about 0.24 years
                           (almost 3 months) earlier per decade,
                           1977-2013 (Eckert-Lind 2020 meta-analysis) [A]
@@ -291,6 +301,8 @@ Worldwide trend:          breast development starts about 0.24 years
 - [ ] A period lasts more than 7 days, or soaks a pad every 1-2 hours.
 - [ ] Cycles are often shorter than 21 days or longer than 45 days. (ACOG and AAP say 90% of teen cycles fall within 21-45 days.)
 - [ ] Pain makes your child miss school regularly.
+
+**Early signs do not always mean treatment.** A 2026 guideline from the Endocrine Society suggests a calmer first step for many girls. If breast development starts between 7 and 8, the doctor can examine her every 4 to 6 months before ordering blood tests or scans. If it starts before 7, it suggests watching for 4 to 6 months first, to see how fast things move. Girls whose puberty moves slowly reach a normal adult height without treatment **[B]**. See the doctor soon in every case. Go sooner if changes are fast, or if there are headaches or vision problems.
 
 ### The conversations, by age
 
@@ -317,13 +329,16 @@ Worldwide trend:          breast development starts about 0.24 years
 
 ### The facts parents need
 
+In a survey of 5,920 Indian school students (average age 14.7), about **1 in 7** (15.1%) had tried some substance, including tobacco. About 1 in 14 (7.2%) had used one in the past month **[B]**.
+
 | Substance | What the evidence shows |
 |-----------|------------------------|
-| **Vapes / e-cigarettes** | India's Prohibition of Electronic Cigarettes Act 2019 bans their production, import, sale, distribution, storage and advertising. They are still sold illegally. Most contain nicotine. The 2016 US Surgeon General's report concluded that nicotine can cause addiction and harm the developing adolescent brain, affecting attention and learning |
+| **Vapes / e-cigarettes** | India's Prohibition of Electronic Cigarettes Act 2019 bans their production, import, sale, distribution, storage and advertising. They are still sold illegally. Most contain nicotine. The 2016 US Surgeon General's report concluded that nicotine can cause addiction and harm the developing adolescent brain, affecting attention and learning. Teens who vape are more likely to start smoking later (odds ratio 2.7, 2026 review of reviews; the authors rate the certainty as very low) **[C]** |
+| **Nicotine pouches** | Small pouches kept inside the lip. The nicotine passes through the lining of the mouth. News reports say none is approved in India, and that in September 2026 the Health Ministry told states to act against sellers |
 | **Tobacco** | India's Global Youth Tobacco Survey (GYTS-4, 2019): **8.5%** of students aged 13-15 used some tobacco in the past 30 days (boys 9.6%, girls 7.4%), and **2.8%** had ever used an e-cigarette. This includes smokeless tobacco (gutka, khaini). Second-hand smoke and vapour are covered in Module 33 |
 | **Alcohol: age at first drink** | In a US survey of 43,093 adults, people who started drinking before 14 had a higher risk of alcohol dependence than those who started at 21 or later (hazard ratio 1.78). They also had more repeated episodes (odds ratio 3.09) **[C, observational; other factors may explain part of it]** |
 | **Alcohol: "teach them at home"** | An Australian study followed 1,927 adolescents for 6 years. Teens whose parents supplied alcohol were **more** likely to binge drink (OR 2.58), suffer alcohol-related harm (OR 2.53) and show symptoms of alcohol use disorder (OR 2.51). Parental supply gave no protection **[B]** |
-| **Cannabis** | In a European study of 901 patients with first-episode psychosis, daily use of high-potency cannabis was linked to nearly 5 times the odds of psychotic disorder (OR 4.8) **[B, case-control]**. The younger the brain, the greater the concern |
+| **Cannabis** | In a European study of 901 patients with first-episode psychosis, daily use of high-potency cannabis was linked to nearly 5 times the odds of psychotic disorder (OR 4.8) **[B, case-control]**. In a US study of 463,396 teens, those who had used cannabis in the past year were almost twice as likely to be diagnosed later with a psychotic illness (1.92 times) or bipolar illness (1.73 times), even after allowing for earlier mental illness **[B, observational; it cannot prove cause]**. The younger the brain, the greater the concern |
 
 ### What works in prevention, and what does not
 
@@ -350,14 +365,15 @@ Road safety, including teens riding two-wheelers, is covered in Module 34.
 ### The Indian context
 
 ```
-Student suicides in India, 2022 (NCRB):  more than 13,000
-Share of all suicides in India:           7.6% (about 1 in 13)
+Student suicides in India, 2022 (NCRB):          more than 13,000 (7.6% of all suicides)
+Student suicides in India, 2024 (news reports):  14,488 (8.5%, about 1 in 12)
 ```
 
 India's rules have started to respond:
 
 - **Ministry of Education coaching guidelines (January 2024):** coaching centres should not enrol students under 16, or before they finish the secondary school exam. They must not promise ranks or marks.
 - **Supreme Court, *Sukdeb Saha v. State of Andhra Pradesh* (25 July 2025):** 15 binding guidelines for schools, colleges and coaching centres. They include counsellors, trained staff, referral systems, helpline numbers on display, and less academic pressure. The Court held that mental health is part of the right to life.
+- **A "wellness period" for the whole class is not proof of good care.** Two large English trials reported in 2026, with 366 schools between them. Whole-class mental-health and mindfulness lessons did not lift pupils' mood **[A]**. Some lessons made pupils slightly more willing to ask for help. In one of the trials, pupils who had the lessons had slightly more signs of depression later on. In Bihar, a trained lay counsellor working with the whole school did help. The same programme run by teachers did not **[B]**. So ask your school three things. Who is the counsellor? How does a child reach them? What happens next?
 
 So early "foundation" coaching for 10-year-olds goes against national policy. There is also no good evidence that it improves outcomes. Module 32 shows how to protect sleep, meals and outdoor time in a coaching-season routine.
 
@@ -379,7 +395,11 @@ A systematic review (Dazzi et al., 2014) found that asking people about suicide 
 
 ### The family crisis plan
 
-This is adapted from the Stanley-Brown Safety Plan. In US emergency departments (adults, Veterans Affairs), safety planning plus follow-up calls was linked to **45% fewer suicidal behaviours** over 6 months, compared with usual care **[B, cohort comparison in adults]**. Fill it in together, when things are calm:
+This is adapted from the Stanley-Brown Safety Plan. In US emergency departments (adults, Veterans Affairs), safety planning plus follow-up calls was linked to **45% fewer suicidal behaviours** over 6 months, compared with usual care **[B, cohort comparison in adults]**.
+
+**In teenagers the proof is thinner.** A 2025 review pooled five small studies (619 young people). It could not show that a plan on its own cut suicidal thoughts or attempts **[C]**. So use the plan as a bridge, not as the treatment. It tells your family what to do tonight. Your teen still needs a professional. Ask about **DBT** (dialectical behaviour therapy, a talking therapy). In three trials, about 12 fewer teens in every 100 went on to self-harm **[B]**.
+
+Fill the plan in together, when things are calm:
 
 1. **My warning signs** (thoughts, moods, situations).
 2. **Things I can do on my own** (music, a walk, a shower, a pet).
@@ -392,6 +412,7 @@ This is adapted from the Stanley-Brown Safety Plan. In US emergency departments 
 
 - [ ] Lock away all medicines, including paracetamol and anyone's prescription pills. Keep only small amounts in the house.
 - [ ] Remove or lock up pesticides, rat poison, acids and strong cleaners. This matters especially in homes with gardens, farms or pest-control stock.
+- [ ] **Do not keep paraquat weedkiller at all.** There is no antidote, so treat any swallow as an emergency and go to hospital at once. India withdrew its approval in September 2026, but old stock may still be on farms or with a gardener. Lock it up today. Ask the seller or your local agriculture office how to hand it back.
 - [ ] Keep car and bike keys with you during a crisis. Store any firearm locked and unloaded, or outside the home.
 
 ```
@@ -407,6 +428,7 @@ Your teen says or shows they might want to die
            + your paediatrician or a psychiatrist
         │
  Fill in the safety plan together. Follow up every day.
+ Book the professional visit. The plan is not the treatment.
 ```
 
 **Save these numbers in every family phone today (India):**
@@ -456,12 +478,12 @@ Families with money now buy digital-wellness coaching for their children, paid m
 - **Sextortion:** NCMEC (2025), 2024 in Numbers: https://www.missingkids.org/blog/2025/ncmec-releases-new-data-2024-in-numbers ; NCMEC sextortion guidance: https://www.ncmec.org/theissues/sextortion ; India National Cyber Crime Reporting Portal: https://cybercrime.gov.in
 - **Pornography:** Common Sense Media (2023). Teens and Pornography (survey from September 2022, 1,300+ US teens aged 13-17). https://www.commonsensemedia.org/research/teens-and-pornography
 - **Gaming disorder:** WHO ICD-11 FAQ. https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder
-- **Social media:** US Surgeon General (2023). Social Media and Youth Mental Health. https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf ; Orben A, Przybylski AK (2019). Nature Human Behaviour (355,358 adolescents). https://pubmed.ncbi.nlm.nih.gov/30944443/ ; Odgers CL (2024). The great rewiring (Nature). https://www.nature.com/articles/d41586-024-00902-2 ; Goodyear VA, et al. (2025). SMART Schools, Lancet Regional Health – Europe. https://pubmed.ncbi.nlm.nih.gov/40213498/
-- **Age laws:** Australia eSafety Commissioner, social media minimum age: https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions ; Ofcom, UK age checks (25 July 2025): https://www.ofcom.org.uk/online-safety/protecting-children/age-checks-to-protect-children-online
-- **AI:** Grundmeier, Fiks, Jenssen, et al. (2026). Generative Artificial Intelligence: Implications for Families and Pediatricians. Pediatrics 157(4):e2025074912. https://pmc.ncbi.nlm.nih.gov/articles/PMC13400086/ ; Andries V, Robertson J (2023). Children's understanding of AI through smart speakers. https://arxiv.org/abs/2305.05597 ; Common Sense Media (2025). AI Risk Assessment: Social AI Companions: https://www.commonsensemedia.org/sites/default/files/pug/csm-ai-risk-assessment-social-ai-companions_final.pdf ; Common Sense Media (2025). Talk, Trust, and Trade-Offs: https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions ; Character.AI under-18 announcement: https://blog.character.ai/u18-chat-announcement/ ; OpenAI parental controls: https://openai.com/index/introducing-parental-controls/ ; US PIRG (2025). AI toys: https://pirg.org/edfund/resources/ai-toys/ ; Bastani H, et al. (2025). Generative AI without guardrails can harm learning. PNAS. https://pubmed.ncbi.nlm.nih.gov/40560616/ ; Kestin G, Miller K, et al. (2025). AI tutoring outperforms in-class active learning. Scientific Reports 15:17458. https://www.nature.com/articles/s41598-025-97652-6
-- **Puberty:** NICHD, About puberty and precocious puberty: https://www.nichd.nih.gov/health/topics/puberty/conditioninfo/Pages/default.aspx ; Eckert-Lind C, et al. (2020). JAMA Pediatrics. https://pubmed.ncbi.nlm.nih.gov/32040143/ ; Secular trend in age at menarche among Indian women (2024, NFHS rounds 1, 4, 5). Scientific Reports. https://pubmed.ncbi.nlm.nih.gov/38443461/ ; ACOG Committee Opinion 651 (2015, with the AAP), Menstruation as a vital sign: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2015/12/menstruation-in-girls-and-adolescents-using-the-menstrual-cycle-as-a-vital-sign ; UNESCO (2018). International Technical Guidance on Sexuality Education: https://unesdoc.unesco.org/ark:/48223/pf0000260840
-- **Substances:** Prohibition of Electronic Cigarettes Act 2019 (India Code): https://www.indiacode.nic.in/handle/123456789/13078 ; GYTS-4 India 2019 fact sheet: https://ntcp.mohfw.gov.in/assets/document/National_Fact_Sheet_of_fourth_round_of_Global_Youth_Tobacco_Survey_GYTS-4.pdf ; US Surgeon General (2016). E-Cigarette Use Among Youth and Young Adults: https://www.ncbi.nlm.nih.gov/books/NBK538686/ ; Hingson RW, et al. (2006). Age at drinking onset and alcohol dependence. Arch Pediatr Adolesc Med. https://pubmed.ncbi.nlm.nih.gov/16818840/ ; Mattick RP, et al. (2018). Lancet Public Health. https://pubmed.ncbi.nlm.nih.gov/29396259/ ; Di Forti M, et al. (2019). Lancet Psychiatry. https://pubmed.ncbi.nlm.nih.gov/30902669/ ; Gilligan C, et al. (2019). Family-based prevention programmes for alcohol use in young people. Cochrane. https://pubmed.ncbi.nlm.nih.gov/30888061/
-- **Mental health:** NCRB, Accidental Deaths and Suicides in India 2022, summarised in Abhijita B, et al. (2024), Indian J Psychol Med: https://journals.sagepub.com/doi/10.1177/02537176241240699 ; Ministry of Education, Guidelines for Regulation of Coaching Centre 2024 (reported): https://news.careers360.com/cannot-enrol-students-below-16-years-no-misleading-promises-moe-guidelines-for-coaching-centres ; Supreme Court, *Sukdeb Saha v. State of Andhra Pradesh* (2025): https://www.scobserver.in/supreme-court-observer-law-reports-scolr/sukdeb-saha-v-state-of-andhra-pradesh-mental-health-integral-component-of-right-to-life/ ; Dazzi T, et al. (2014). Does asking about suicide induce suicidal ideation? Psychol Med. https://pubmed.ncbi.nlm.nih.gov/24998511/ ; Stanley B, Brown GK, et al. (2018). Safety Planning Intervention with follow-up vs usual care. JAMA Psychiatry 75(9):894-900. https://pubmed.ncbi.nlm.nih.gov/29998307/ ; Knipe DW, et al. (2017). Suicide prevention through means restriction: the 2008-2011 pesticide restrictions in Sri Lanka. PLOS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC5338785/ ; Tele-MANAS: https://telemanas.mohfw.gov.in/
+- **Social media:** US Surgeon General (2023). Social Media and Youth Mental Health. https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf ; Orben A, Przybylski AK (2019). Nature Human Behaviour (355,358 adolescents). https://pubmed.ncbi.nlm.nih.gov/30944443/ ; Peachey W, et al. (2026). Social media exposure and anxiety and depression in young people (37 studies). https://pubmed.ncbi.nlm.nih.gov/42845154/ ; Barzilay R, et al. (2026). Smartphone ownership and health in early adolescence. Pediatrics. https://pubmed.ncbi.nlm.nih.gov/41324306/ ; Odgers CL (2024). The great rewiring (Nature). https://www.nature.com/articles/d41586-024-00902-2 ; Goodyear VA, et al. (2025). SMART Schools, Lancet Regional Health – Europe. https://pubmed.ncbi.nlm.nih.gov/40213498/
+- **Age laws:** Australia eSafety Commissioner, social media minimum age: https://www.esafety.gov.au/about-us/industry-regulation/social-media-age-restrictions ; Ofcom, UK age checks (25 July 2025): https://www.ofcom.org.uk/online-safety/protecting-children/age-checks-to-protect-children-online ; Baggio S, et al. (2026). Adherence to the Australian social media ban (medRxiv preprint): https://doi.org/10.64898/2026.11.24.26368812 ; Nurlinda N, Djanggih H (2026). Indonesia and Australia compared (preprint): https://doi.org/10.21203/rs.3.rs-11960185/v1
+- **AI:** Grundmeier, Fiks, Jenssen, et al. (2026). Generative Artificial Intelligence: Implications for Families and Pediatricians. Pediatrics 157(4):e2025074912. https://pmc.ncbi.nlm.nih.gov/articles/PMC13400086/ ; Andries V, Robertson J (2023). Children's understanding of AI through smart speakers. https://arxiv.org/abs/2305.05597 ; Common Sense Media (2025). AI Risk Assessment: Social AI Companions: https://www.commonsensemedia.org/sites/default/files/pug/csm-ai-risk-assessment-social-ai-companions_final.pdf ; Common Sense Media (2025). Talk, Trust, and Trade-Offs: https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions ; Character.AI under-18 announcement: https://blog.character.ai/u18-chat-announcement/ ; OpenAI parental controls: https://openai.com/index/introducing-parental-controls/ ; US PIRG (2025). AI toys: https://pirg.org/edfund/resources/ai-toys/ ; Bastani H, et al. (2025). Generative AI without guardrails can harm learning. PNAS. https://pubmed.ncbi.nlm.nih.gov/40560616/ ; Kestin G, Miller K, et al. (2025). AI tutoring outperforms in-class active learning. Scientific Reports 15:17458. https://www.nature.com/articles/s41598-025-97652-6 ; AI tutoring in five UK secondary schools (2025, arXiv preprint): https://doi.org/10.48550/arxiv.2512.23633
+- **Puberty:** Latronico AC, et al. (2026). Central precocious puberty: an Endocrine Society clinical practice guideline. https://pubmed.ncbi.nlm.nih.gov/42287186/ ; NICHD, About puberty and precocious puberty: https://www.nichd.nih.gov/health/topics/puberty/conditioninfo/Pages/default.aspx ; Eckert-Lind C, et al. (2020). JAMA Pediatrics. https://pubmed.ncbi.nlm.nih.gov/32040143/ ; Secular trend in age at menarche among Indian women (2024, NFHS rounds 1, 4, 5). Scientific Reports. https://pubmed.ncbi.nlm.nih.gov/38443461/ ; ACOG Committee Opinion 651 (2015, with the AAP), Menstruation as a vital sign: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2015/12/menstruation-in-girls-and-adolescents-using-the-menstrual-cycle-as-a-vital-sign ; UNESCO (2018). International Technical Guidance on Sexuality Education: https://unesdoc.unesco.org/ark:/48223/pf0000260840
+- **Substances:** Prohibition of Electronic Cigarettes Act 2019 (India Code): https://www.indiacode.nic.in/handle/123456789/13078 ; GYTS-4 India 2019 fact sheet: https://ntcp.mohfw.gov.in/assets/document/National_Fact_Sheet_of_fourth_round_of_Global_Youth_Tobacco_Survey_GYTS-4.pdf ; US Surgeon General (2016). E-Cigarette Use Among Youth and Young Adults: https://www.ncbi.nlm.nih.gov/books/NBK538686/ ; Hingson RW, et al. (2006). Age at drinking onset and alcohol dependence. Arch Pediatr Adolesc Med. https://pubmed.ncbi.nlm.nih.gov/16818840/ ; Mattick RP, et al. (2018). Lancet Public Health. https://pubmed.ncbi.nlm.nih.gov/29396259/ ; Di Forti M, et al. (2019). Lancet Psychiatry. https://pubmed.ncbi.nlm.nih.gov/30902669/ ; Young-Wolff KC, et al. (2026). Adolescent cannabis use and psychiatric disorders. JAMA Health Forum. https://pubmed.ncbi.nlm.nih.gov/41719031/ ; Dhawan A, et al. (2025). Substance use among school-going adolescents in India. https://pubmed.ncbi.nlm.nih.gov/41645979/ ; Kaur J, et al. (2026). E-cigarette use and later smoking. Tobacco Control. https://pubmed.ncbi.nlm.nih.gov/41748427/ ; Gilligan C, et al. (2019). Family-based prevention programmes for alcohol use in young people. Cochrane. https://pubmed.ncbi.nlm.nih.gov/30888061/
+- **Mental health:** NCRB, Accidental Deaths and Suicides in India 2022, summarised in Abhijita B, et al. (2024), Indian J Psychol Med: https://journals.sagepub.com/doi/10.1177/02537176241240699 ; Ministry of Education, Guidelines for Regulation of Coaching Centre 2024 (reported): https://news.careers360.com/cannot-enrol-students-below-16-years-no-misleading-promises-moe-guidelines-for-coaching-centres ; Supreme Court, *Sukdeb Saha v. State of Andhra Pradesh* (2025): https://www.scobserver.in/supreme-court-observer-law-reports-scolr/sukdeb-saha-v-state-of-andhra-pradesh-mental-health-integral-component-of-right-to-life/ ; Dazzi T, et al. (2014). Does asking about suicide induce suicidal ideation? Psychol Med. https://pubmed.ncbi.nlm.nih.gov/24998511/ ; Stanley B, Brown GK, et al. (2018). Safety Planning Intervention with follow-up vs usual care. JAMA Psychiatry 75(9):894-900. https://pubmed.ncbi.nlm.nih.gov/29998307/ ; Albaum C, et al. (2025). Safety planning in children and adolescents: systematic review. JAMA Pediatrics. https://pubmed.ncbi.nlm.nih.gov/40388177/ (one figure corrected in 2026, same conclusion: https://pubmed.ncbi.nlm.nih.gov/42406386/) ; Effects of interventions for self-harm in children and adolescents (2025). Eur Child Adolesc Psychiatry. https://pubmed.ncbi.nlm.nih.gov/41014367/ ; Whole-class lessons in England (2026): AWARE, 153 schools, https://pubmed.ncbi.nlm.nih.gov/42565291/ and INSPIRE, 213 schools, https://pubmed.ncbi.nlm.nih.gov/43099796/ ; Bihar school counsellor trial (2020). PLoS Medicine. https://pubmed.ncbi.nlm.nih.gov/32045409/ ; Paraquat: Indian Society of Critical Care Medicine position statement (2026), https://pmc.ncbi.nlm.nih.gov/articles/PMC13585111/ and India's ban, Lancet Psychiatry comment (2026), https://pubmed.ncbi.nlm.nih.gov/43198571/ ; Knipe DW, et al. (2017). Suicide prevention through means restriction: the 2008-2011 pesticide restrictions in Sri Lanka. PLOS ONE. https://pmc.ncbi.nlm.nih.gov/articles/PMC5338785/ ; Tele-MANAS: https://telemanas.mohfw.gov.in/
 - **Teen disclosure (correction to Module 14):** Stattin H, Kerr M (2000). Child Development (703 Swedish 14-year-olds). Parents' knowledge came mainly from what teens chose to tell them. This is observational research on delinquency, so it does not show that monitoring never helps.
 
 ---

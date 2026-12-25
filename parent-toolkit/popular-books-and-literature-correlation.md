@@ -1,7 +1,7 @@
-# Master Correlation Guide: Popular Parenting Books & Scientific Consensus
+# 25 Popular Parenting Books, Checked Against the Evidence
 
-> **A Comprehensive Cross-Reference of the World's Most Acclaimed Parenting Books, Goodreads Reader Ratings, Core Frameworks, and Clinical Pediatric Science**  
-> Grounded in the World Health Organization (WHO), American Academy of Pediatrics (AAP), Cochrane Systematic Reviews, and Developmental Neuroscience.
+> What each book is known for, where its ideas appear in this guide, and how strong the evidence is.  
+> Letters rate the evidence for the book's **main idea**, not how good the book is: **[A]** strong (several trials or official guidance) · **[B]** good · **[C]** mixed, observational, or expert advice · **[D]** weak or not confirmed. Goodreads ratings change over time.
 
 ---
 
@@ -13,40 +13,40 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 1. **Bibliographic & Goodreads Data** (rating, review count, author background)
 2. **The Core Breakthrough Concept** (what made the book famous)
 3. **Where It Correlates in This Curriculum** (specific chapters and modules)
-4. **The Scientific Fact-Check** (what peer-reviewed clinical research confirms vs. what is author opinion or failed replication)
+4. **The Fact-Check** (what research supports, and what is the author's opinion)
 5. **The Actionable Takeaway for Parents**
 
 ---
 
 ## Master Comparison Matrix (25 Bestselling Books)
 
-| Book Title & Author | Goodreads Rating | Primary Focus | Where in This Guide | Scientific Consensus Status |
+| Book Title & Author | Goodreads Rating | Primary Focus | Where in This Guide | How Strong Is the Evidence? |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. The Whole-Brain Child**<br>Dr. Daniel Siegel & Dr. Tina Payne Bryson | **4.29 / 5**<br>(115k+ ratings) | Neurobiology, Tantrums & Emotional Integration | • [Module 08](../08-toddler-18-24-months/README.md)<br>• [Module 21](../21-building-eq/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **Clinically Supported**: Amygdala/PFC dual-system models match neuroimaging. |
-| **2. Good Inside**<br>Dr. Becky Kennedy | **4.41 / 5**<br>(55k+ ratings) | Internal Goodness, Boundaries, Co-Regulation | • [Module 19](../19-common-challenges/README.md)<br>• [Module 21](../21-building-eq/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **Clinically Supported**: Firm boundaries + connection aligns with authoritative parenting data. |
-| **3. How to Talk So Little Kids Will Listen**<br>Joanna Faber & Julie King | **4.40 / 5**<br>(28k+ ratings) | Practical Communication, Descriptive Praise | • [Module 09](../09-age-2-3/README.md)<br>• [Module 10](../10-age-3-4/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **Strongly Supported**: Reduces oppositional defiance and stress in behavioral trials. |
-| **4. Raising an Emotionally Intelligent Child**<br>Dr. John Gottman | **4.25 / 5**<br>(22k+ ratings) | Longitudinal Emotion Coaching vs Dismissing | • [Module 08](../08-toddler-18-24-months/README.md)<br>• [Module 21](../21-building-eq/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **Gold Standard**: Backed by 20+ years of longitudinal physiological data (vagal tone). |
-| **5. The Boy Who Was Raised as a Dog**<br>Dr. Bruce D. Perry & Maia Szalavitz | **4.45 / 5**<br>(65k+ ratings) | Neurosequential Model (Regulate $\to$ Relate $\to$ Reason) | • [Module 01](../01-brain-science-fundamentals/README.md)<br>• [Module 21](../21-building-eq/README.md) | **Neurobiologically Grounded**: Bottom-up brainstem-to-cortex processing is neuroanatomical consensus. |
-| **6. Child of Mine: Feeding with Love & Sense**<br>Ellyn Satter, MS, RD, LCSW | **4.20 / 5**<br>(2k+ ratings) | Division of Responsibility in Feeding (sDOR) | • [Module 05](../05-infant-6-9-months/README.md)<br>• [Module 15](../15-nutrition-brain-development/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md)<br>• [Diet Guide](infant-diet-charts-and-growth-guide.md) | **Clinical Gold Standard**: Endorsed by AAP, Academy of Nutrition & Dietetics, and ESPGHAN. |
-| **7. Baby-Led Weaning**<br>Gill Rapley & Tracey Murkett | **3.92 / 5**<br>(10k+ ratings) | Self-Feeding Finger Foods vs Traditional Purees | • [Module 05](../05-infant-6-9-months/README.md)<br>• [Module 06](../06-infant-9-12-months/README.md)<br>• [Diet Guide](infant-diet-charts-and-growth-guide.md) | **Partially Supported**: BLIS trial proves safe for choking if soft batons used, but pure BLW risks iron/caloric deficit. |
-| **8. Helping Your Child with Extreme Picky Eating**<br>Dr. Katja Rowell & Jenny McGlothlin | **4.35 / 5**<br>(1.2k+ ratings) | Sensory Food Aversion, Pressure-Free Tables | • [Module 15](../15-nutrition-brain-development/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **Clinically Supported**: Stepping down feeding anxiety prevents chronic pediatric feeding disorders. |
-| **9. The Scientist in the Crib**<br>Alison Gopnik, Andrew Meltzoff, Patricia Kuhl | **4.04 / 5**<br>(5k+ ratings) | Infant Cognitive Learning, Bayesian Inference | • [Module 01](../01-brain-science-fundamentals/README.md)<br>• [Module 05](../05-infant-6-9-months/README.md)<br>• [Module 22](../22-building-iq/README.md) | **Peer-Reviewed Science**: Landmark research on social gating, statistical language learning, and infant experimentation. |
-| **10. The Gardener and the Carpenter**<br>Alison Gopnik | **4.13 / 5**<br>(14k+ ratings) | Critique of Hyper-Parenting ("Gardening" vs "Carpentry") | • [Module 00](../00-prerequisites/README.md)<br>• [Module 17](../17-play-based-learning/README.md)<br>• [Module 22](../22-building-iq/README.md) | **Developmentally Sound**: Demonstrates that nurturing an open ecosystem fosters resilience over micromanaged shaping. |
-| **11. Brain Rules for Baby**<br>Dr. John Medina | **4.30 / 5**<br>(16k+ ratings) | Molecular Biology of Early Brain Growth (0–5) | • [Module 01](../01-brain-science-fundamentals/README.md)<br>• [Module 12](../12-age-5-7/README.md)<br>• [Module 18](../18-screen-time-technology/README.md)<br>• [Module 22](../22-building-iq/README.md) | **Evidence-Based**: Rigorously requires 2+ independent peer-reviewed replications for every rule. |
-| **12. Mindset: The New Psychology of Success**<br>Dr. Carol S. Dweck | **4.09 / 5**<br>(510k+ ratings) | Fixed vs Growth Mindset, Effort Praise | • [Module 12](../12-age-5-7/README.md)<br>• [Module 22](../22-building-iq/README.md) | **Supported with Nuance**: Two meta-analyses show general effects are modest, but strongest for at-risk children. |
-| **13. Free to Learn**<br>Dr. Peter Gray | **4.29 / 5**<br>(5.5k+ ratings) | Evolutionary Need for Self-Directed Free Play | • [Module 17](../17-play-based-learning/README.md)<br>• [Module 22](../22-building-iq/README.md) | **Evolutionarily & Neurologically Supported**: Play stimulates BDNF and prefrontal executive circuits. |
-| **14. The Anxious Generation**<br>Jonathan Haidt | **4.30 / 5**<br>(225k+ ratings) | Phone-Based Childhood vs Play-Based Childhood | • [Module 17](../17-play-based-learning/README.md)<br>• [Module 18](../18-screen-time-technology/README.md) | **Major Public Health Impact**: Strong evidence for sleep disruption, real-world play displacement, and early social media harm. |
-| **15. Precious Little Sleep**<br>Alexis Dubief | **4.31 / 5**<br>(16k+ ratings) | Sleep Onset Associations, SWAP/SLIP Methods | • [Module 16](../16-sleep-and-development/README.md) | **Pediatrically Supported**: Translates behavioral extinction and sleep association science into practical home steps. |
-| **16. Solve Your Child's Sleep Problems**<br>Dr. Richard Ferber, MD | **4.02 / 5**<br>(12k+ ratings) | Circadian Physiology, Graduated Extinction | • [Module 16](../16-sleep-and-development/README.md) | **Clinically Proven**: Graduated extinction followed up at 6 years shows zero adverse attachment or cortisol outcomes. |
-| **17. Healthy Sleep Habits, Happy Child**<br>Dr. Marc Weissbluth, MD | **3.98 / 5**<br>(11k+ ratings) | Biological Sleep Need, Preventing Overtired Cortisol | • [Module 16](../16-sleep-and-development/README.md) | **Medically Sound**: Emphasizes circadian wake windows; sometimes overly rigid for variable infant temperaments. |
-| **18. The Happiest Baby on the Block**<br>Dr. Harvey Karp, MD | **3.94 / 5**<br>(52k+ ratings) | The 4th Trimester & The 5 S's Soothing Reflex | • [Module 03](../03-newborn-0-3-months/README.md)<br>• [Module 16](../16-sleep-and-development/README.md) | **Supported for Soothing; Strict Safe Sleep Caveat**: Side/stomach is strictly for soothing awake in arms; back-to-sleep mandatory in crib. |
-| **19. Caring for Your Baby and Young Child (AAP)**<br>American Academy of Pediatrics | **4.12 / 5**<br>(2.5k+ ratings) | Official Pediatric Care, Safety & Checkup Schedules | • Across all modules (00–24) | **The Pediatric Benchmark**: Direct consensus guidelines from 67,000+ board-certified pediatricians. |
-| **20. Cribsheet**<br>Emily Oster | **4.19 / 5**<br>(48k+ ratings) | Econometric & Epidemiological Data Checking | • [Module 00](../00-prerequisites/README.md)<br>• [Module 16](../16-sleep-and-development/README.md)<br>• [Module 20](../20-resources-faq/README.md) | **Statistically Rigorous**: Evaluates causal identification vs observational confounding. |
-| **21. Hunt, Gather, Parent**<br>Michaeleen Doucleff | **4.22 / 5**<br>(36k+ ratings) | TEAM Model: Chores, Autonomy, Inuit Emotional Calm | • [Module 10](../10-age-3-4/README.md)<br>• [Module 23](../23-life-skills-critical-moments/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **Cross-Culturally Validated**: Moving away from child-centered entertainment reduces parent burnout and builds competence. |
-| **22. The Explosive Child**<br>Dr. Ross W. Greene | **4.27 / 5**<br>(26k+ ratings) | Collaborative & Proactive Solutions (Plan B) | • [Module 19](../19-common-challenges/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **Clinically Supported**: CPS demonstrates equal or superior outcomes to standard behavioral modification in clinical trials. |
-| **23. The Montessori Toddler / Baby**<br>Simone Davies | **4.32 / 5**<br>(18k+ ratings) | Prepared Environment, Child-Led Independence | • [Module 04](../04-infant-3-6-months/README.md)<br>• [Module 07](../07-toddler-12-18-months/README.md)<br>• [Module 17](../17-play-based-learning/README.md)<br>• [Module 23](../23-life-skills-critical-moments/README.md) | **Developmentally Enriching**: Low shelves, floor freedom, and self-directed choice promote fine motor and executive control. |
-| **24. Raising Good Humans**<br>Hunter Clarke-Fields | **4.19 / 5**<br>(15k+ ratings) | Mindful Parenting & Parental Emotional Triggers | • [Module 19](../19-common-challenges/README.md)<br>• [Module 21](../21-building-eq/README.md) | **Psychologically Supported**: Caregiver emotional self-regulation directly predicts child co-regulation success. |
-| **25. The Wonder Weeks**<br>Frans Plooij & Hetty van de Rijt | **3.86 / 5**<br>(26k+ ratings) | 10 Predictable "Mental Leaps" & Fussy Phases | • [Module 02](../02-milestones-overview/README.md)<br>• [Module 20](../20-resources-faq/README.md) | **Scientifically Disproven**: Failed independent replication (Carolina de Weerth, 1997); functions like a "baby horoscope". |
+| **1. The Whole-Brain Child**<br>Dr. Daniel Siegel & Dr. Tina Payne Bryson | **4.29 / 5**<br>(115k+ ratings) | Neurobiology, Tantrums & Emotional Integration | • [Module 08](../08-toddler-18-24-months/README.md)<br>• [Module 21](../21-building-eq/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[C]** Useful advice. The upstairs/downstairs brain is a teaching picture, not real anatomy. |
+| **2. Good Inside**<br>Dr. Becky Kennedy | **4.41 / 5**<br>(55k+ ratings) | Internal Goodness, Boundaries, Co-Regulation | • [Module 19](../19-common-challenges/README.md)<br>• [Module 21](../21-building-eq/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[C]** Expert advice. It fits the wider research on warm, firm parenting. |
+| **3. How to Talk So Little Kids Will Listen**<br>Joanna Faber & Julie King | **4.40 / 5**<br>(28k+ ratings) | Practical Communication, Descriptive Praise | • [Module 09](../09-age-2-3/README.md)<br>• [Module 10](../10-age-3-4/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[C]** Practical scripts. Several overlap with tested parent programs (Module 24). |
+| **4. Raising an Emotionally Intelligent Child**<br>Dr. John Gottman | **4.25 / 5**<br>(22k+ ratings) | Longitudinal Emotion Coaching vs Dismissing | • [Module 08](../08-toddler-18-24-months/README.md)<br>• [Module 21](../21-building-eq/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[B]** Long-running studies link emotion coaching with better regulation. A link is not proof of cause. |
+| **5. The Boy Who Was Raised as a Dog**<br>Dr. Bruce D. Perry & Maia Szalavitz | **4.45 / 5**<br>(65k+ ratings) | Neurosequential Model (Regulate $\to$ Relate $\to$ Reason) | • [Module 01](../01-brain-science-fundamentals/README.md)<br>• [Module 21](../21-building-eq/README.md) | **[C]** "Calm first, talk later" is sensible. The therapy model rests mostly on observational studies. |
+| **6. Child of Mine: Feeding with Love & Sense**<br>Ellyn Satter, MS, RD, LCSW | **4.20 / 5**<br>(2k+ ratings) | Division of Responsibility in Feeding (sDOR) | • [Module 05](../05-infant-6-9-months/README.md)<br>• [Module 15](../15-nutrition-brain-development/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md)<br>• [Diet Guide](infant-diet-charts-and-growth-guide.md) | **[B]** The standard framework in clinics. Pressure to eat goes with more fussiness. |
+| **7. Baby-Led Weaning**<br>Gill Rapley & Tracey Murkett | **3.92 / 5**<br>(10k+ ratings) | Self-Feeding Finger Foods vs Traditional Purees | • [Module 05](../05-infant-6-9-months/README.md)<br>• [Module 06](../06-infant-9-12-months/README.md)<br>• [Diet Guide](infant-diet-charts-and-growth-guide.md) | **[B]** No more choking than spoon-feeding in studies, if food is prepared safely. Iron is easier to miss. |
+| **8. Helping Your Child with Extreme Picky Eating**<br>Dr. Katja Rowell & Jenny McGlothlin | **4.35 / 5**<br>(1.2k+ ratings) | Sensory Food Aversion, Pressure-Free Tables | • [Module 15](../15-nutrition-brain-development/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[C]** Expert advice, in line with research on pressure to eat. |
+| **9. The Scientist in the Crib**<br>Alison Gopnik, Andrew Meltzoff, Patricia Kuhl | **4.04 / 5**<br>(5k+ ratings) | Infant Cognitive Learning, Bayesian Inference | • [Module 01](../01-brain-science-fundamentals/README.md)<br>• [Module 05](../05-infant-6-9-months/README.md)<br>• [Module 22](../22-building-iq/README.md) | **[B]** Lab research on how babies learn language, patterns and cause and effect. |
+| **10. The Gardener and the Carpenter**<br>Alison Gopnik | **4.13 / 5**<br>(14k+ ratings) | Critique of Hyper-Parenting ("Gardening" vs "Carpentry") | • [Module 00](../00-prerequisites/README.md)<br>• [Module 17](../17-play-based-learning/README.md)<br>• [Module 22](../22-building-iq/README.md) | **[C]** A way of thinking, not a tested method. |
+| **11. Brain Rules for Baby**<br>Dr. John Medina | **4.30 / 5**<br>(16k+ ratings) | Molecular Biology of Early Brain Growth (0–5) | • [Module 01](../01-brain-science-fundamentals/README.md)<br>• [Module 12](../12-age-5-7/README.md)<br>• [Module 18](../18-screen-time-technology/README.md)<br>• [Module 22](../22-building-iq/README.md) | **[B]** A popular summary of published studies. Some points have since been revised (Module 31). |
+| **12. Mindset: The New Psychology of Success**<br>Dr. Carol S. Dweck | **4.09 / 5**<br>(510k+ ratings) | Fixed vs Growth Mindset, Effort Praise | • [Module 12](../12-age-5-7/README.md)<br>• [Module 22](../22-building-iq/README.md) | **[C]** Small effects on grades, and researchers disagree about how large (Module 31). |
+| **13. Free to Learn**<br>Dr. Peter Gray | **4.29 / 5**<br>(5.5k+ ratings) | Evolutionary Need for Self-Directed Free Play | • [Module 17](../17-play-based-learning/README.md)<br>• [Module 22](../22-building-iq/README.md) | **[C]** Play matters. That its decline *caused* the rise in teen distress is not proven. |
+| **14. The Anxious Generation**<br>Jonathan Haidt | **4.30 / 5**<br>(225k+ ratings) | Phone-Based Childhood vs Play-Based Childhood | • [Module 17](../17-play-based-learning/README.md)<br>• [Module 18](../18-screen-time-technology/README.md) | **[C]** Contested. Average effects of screen time are small; lost sleep and unsafe contact are clearer harms (Modules 18, 37). |
+| **15. Precious Little Sleep**<br>Alexis Dubief | **4.31 / 5**<br>(16k+ ratings) | Sleep Onset Associations, SWAP/SLIP Methods | • [Module 16](../16-sleep-and-development/README.md) | **[B]** Puts tested sleep methods into practical steps. |
+| **16. Solve Your Child's Sleep Problems**<br>Dr. Richard Ferber, MD | **4.02 / 5**<br>(12k+ ratings) | Circadian Physiology, Graduated Extinction | • [Module 16](../16-sleep-and-development/README.md) | **[A]** Trials show it helps babies sleep. One trial found no harm at age 6. |
+| **17. Healthy Sleep Habits, Happy Child**<br>Dr. Marc Weissbluth, MD | **3.98 / 5**<br>(11k+ ratings) | Biological Sleep Need, Preventing Overtired Cortisol | • [Module 16](../16-sleep-and-development/README.md) | **[C]** Earlier bedtimes help many babies. The strict schedules are the author's advice. |
+| **18. The Happiest Baby on the Block**<br>Dr. Harvey Karp, MD | **3.94 / 5**<br>(52k+ ratings) | The 4th Trimester & The 5 S's Soothing Reflex | • [Module 03](../03-newborn-0-3-months/README.md)<br>• [Module 16](../16-sleep-and-development/README.md) | **[C]** Calms some babies. Side or stomach holding is only for an awake baby in arms. In the cot, always on the back. |
+| **19. Caring for Your Baby and Young Child (AAP)**<br>American Academy of Pediatrics | **4.12 / 5**<br>(2.5k+ ratings) | Official Pediatric Care, Safety & Checkup Schedules | • Across all modules (00–24) | **[A]** Official US pediatric guidance. |
+| **20. Cribsheet**<br>Emily Oster | **4.19 / 5**<br>(48k+ ratings) | Econometric & Epidemiological Data Checking | • [Module 00](../00-prerequisites/README.md)<br>• [Module 16](../16-sleep-and-development/README.md)<br>• [Module 20](../20-resources-faq/README.md) | **[B]** A careful reading of the studies by an economist. |
+| **21. Hunt, Gather, Parent**<br>Michaeleen Doucleff | **4.22 / 5**<br>(36k+ ratings) | TEAM Model: Chores, Autonomy, Inuit Emotional Calm | • [Module 10](../10-age-3-4/README.md)<br>• [Module 23](../23-life-skills-critical-moments/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[C]** A journalist's observations, not a test of a method. |
+| **22. The Explosive Child**<br>Dr. Ross W. Greene | **4.27 / 5**<br>(26k+ ratings) | Collaborative & Proactive Solutions (Plan B) | • [Module 19](../19-common-challenges/README.md)<br>• [Module 24](../24-behaviour-and-discipline/README.md) | **[B]** In trials, about as good as standard parent training. |
+| **23. The Montessori Toddler / Baby**<br>Simone Davies | **4.32 / 5**<br>(18k+ ratings) | Prepared Environment, Child-Led Independence | • [Module 04](../04-infant-3-6-months/README.md)<br>• [Module 07](../07-toddler-12-18-months/README.md)<br>• [Module 17](../17-play-based-learning/README.md)<br>• [Module 23](../23-life-skills-critical-moments/README.md) | **[C]** for doing it at home. The school version has one good US trial **[B]** (Module 31). |
+| **24. Raising Good Humans**<br>Hunter Clarke-Fields | **4.19 / 5**<br>(15k+ ratings) | Mindful Parenting & Parental Emotional Triggers | • [Module 19](../19-common-challenges/README.md)<br>• [Module 21](../21-building-eq/README.md) | **[C]** Sensible practice for parents. |
+| **25. The Wonder Weeks**<br>Frans Plooij & Hetty van de Rijt | **3.86 / 5**<br>(26k+ ratings) | 10 Predictable "Mental Leaps" & Fussy Phases | • [Module 02](../02-milestones-overview/README.md)<br>• [Module 20](../20-resources-faq/README.md) | **[D]** Not confirmed: a small 1998 study (de Weerth) did not find the fixed weekly leaps. |
 
 ---
 
@@ -63,7 +63,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 08 (Toddler 18–24m):** Tantrum neuroscience (amygdala hijack vs. immature prefrontal cortex).
   - **Module 21 (Building EQ):** The five rungs of emotional regulation; teaching children to "name it to tame it".
   - **Module 24 (Behaviour & Discipline):** Replacing isolation time-outs with "time-in" connection before cognitive problem-solving.
-* **Clinical Fact-Check:** Highly supported by modern neuroimaging. Dual-system developmental neuroscience confirms the emotional amygdala matures years ahead of the executive prefrontal cortex.
+* **Fact-Check [C]:** The brain areas for self-control do mature late, into the 20s. But "upstairs" and "downstairs" is a teaching picture: real brains do not work as two floors. Use the advice, not the anatomy.
 
 ---
 
@@ -78,7 +78,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 19 (Common Challenges):** Parental guilt and the 4-step repair script after yelling.
   - **Module 21 (Building EQ):** Step 5 of the EQ hierarchy: Repair after conflict.
   - **Module 24 (Behaviour & Discipline):** Holding firm limits on behavior while accepting all emotions.
-* **Clinical Fact-Check:** Aligns perfectly with Baumrind's **Authoritative Parenting** model (high warmth + high boundaries), which is consistently linked with superior mental health outcomes across decades of clinical research.
+* **Fact-Check [C]:** The book's method is expert advice. It fits Baumrind's **authoritative parenting** (high warmth, firm limits), which decades of studies link with better outcomes (Module 24). Those are links, not proof of cause.
 
 ---
 
@@ -94,7 +94,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Where It Correlates in This Guide:**
   - **Module 09 (Age 2–3) & Module 10 (Age 3–4):** Exact scripts for toddler resistance and power struggles.
   - **Module 24 (Behaviour & Discipline):** The communication playbook for whining, refusing to leave, and dawdling.
-* **Clinical Fact-Check:** Highly evidence-based. Studies on parent-child interaction therapy (PCIT) prove that acknowledging child affect before giving single-step commands dramatically increases compliance and reduces parental stress.
+* **Fact-Check [C]:** The scripts themselves are expert advice. Some of them, such as specific praise and child-led play, are also part of parent programs with strong trials, such as Parent–Child Interaction Therapy (Module 24).
 
 ---
 
@@ -107,12 +107,12 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
     2. *Disapproving*: Punishes, scolds, or judges negative emotions (*"Stop crying or I'll give you something to cry about"*).
     3. *Laissez-Faire*: Accepts all emotions and all behaviors without boundaries.
     4. *Emotion-Coaching*: Validates the emotion as an opportunity for connection, labels it, and sets firm limits on unacceptable behavior.
-  - Children of Emotion-Coaching parents have higher physiological vagal tone, fewer peer conflicts, better immune function, and higher academic resilience.
+  - Reports that children of emotion-coaching parents settle more easily and get on better with other children.
 * **Where It Correlates in This Guide:**
   - **Module 08 (Toddler 18–24m):** Introducing emotion coaching as emotional regulation begins.
   - **Module 21 (Building EQ):** The universal four-step empathy skill and emotion coaching sequence.
   - **Module 24 (Behaviour & Discipline):** Dealing with big feelings and sibling conflict.
-* **Clinical Fact-Check:** Gold-standard research. Gottman's meta-emotion methodology is among the most replicated and respected bodies of empirical family science in modern psychology.
+* **Fact-Check [B]:** Studies link emotion coaching with better regulation and fewer behavior problems (Module 24). Most of them watched families over time, so they cannot prove the coaching was the cause.
 
 ---
 
@@ -130,7 +130,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Where It Correlates in This Guide:**
   - **Module 01 (Brain Science Fundamentals):** Bottom-up neural architecture and the impact of toxic stress.
   - **Module 21 (Building EQ):** Step 1 (Regulation) as the foundational prerequisite for all higher EQ skills.
-* **Clinical Fact-Check:** Completely validated by clinical trauma neurology and pediatric psychosomatic medicine.
+* **Fact-Check [C]:** The order "calm, connect, then talk" is sensible at home. The Neurosequential Model as a treatment rests mostly on observational and program studies. We found no controlled trial.
 
 ---
 
@@ -146,7 +146,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 05 (Infant 6–9m) & Module 15 (Nutrition):** Establishing the complementary feeding rhythm.
   - **Module 24 (Discipline, Part 7):** Preventing mealtime battles and food refusal.
   - **Parent Toolkit ([Infant Diet Charts & Growth Guide](infant-diet-charts-and-growth-guide.md)):** The core non-coercive framework for feeding underweight babies.
-* **Clinical Fact-Check:** The uncontested clinical gold standard endorsed by the American Academy of Pediatrics (AAP), the Academy of Nutrition and Dietetics, and the European Society for Paediatric Gastroenterology, Hepatology and Nutrition (ESPGHAN).
+* **Fact-Check [B]:** The standard framework in pediatric feeding. Studies link pressure to eat with more fussiness and lower intake (Module 24). It has not been shown to prevent eating disorders. A baby who is losing weight needs a doctor's plan as well.
 
 ---
 
@@ -175,7 +175,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Where It Correlates in This Guide:**
   - **Module 15 (Nutrition & Brain Development):** Addressing sensory food refusal and texture aversions.
   - **Module 24 (Behaviour & Discipline, Part 7):** Action plans for the parent whose toddler will only eat 3 white foods.
-* **Clinical Fact-Check:** Endorsed by pediatric occupational therapists and gastroenterologists. Studies prove parental feeding pressure is directly correlated with higher food fussiness and lower vegetable acceptance.
+* **Fact-Check [C]:** Expert advice from a doctor and a feeding therapist. It fits studies that link pressure to eat with more fussiness. See your pediatrician if your child is losing weight, often gags or chokes, or keeps dropping foods.
 
 ---
 
@@ -192,7 +192,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 01 (Brain Science Fundamentals):** Cognitive synaptogenesis and social gating.
   - **Module 05 (Infant 6–9m):** Object permanence and repeated exploratory drops.
   - **Module 22 (Building IQ):** Conversational turns and dialogic learning.
-* **Clinical Fact-Check:** Foundational developmental cognitive neuroscience published across *Science*, *Nature*, and *PNAS*.
+* **Fact-Check [B]:** The authors are leading researchers, and the lab findings are well known. Most infant lab studies are small, so treat single results with care.
 
 ---
 
@@ -200,13 +200,13 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Author:** Alison Gopnik, PhD (Professor of Psychology, UC Berkeley).
 * **Goodreads Rating:** **4.13 / 5** (14,200+ ratings, 1,600+ reviews).
 * **The Breakthrough Concept:**
-  - **The Carpenter Metaphor:** The modern view that parenting is a job designed to chisel, mold, and sculpt a child into a specific, predictable end product (e.g., getting into an elite college). Gopnik demonstrates that this model creates anxious, fragile children and burned-out parents.
+  - **The Carpenter Metaphor:** The modern view that parenting is a job designed to chisel, mold, and sculpt a child into a specific, predictable end product (e.g., getting into an elite college). Gopnik argues that this model makes children anxious and wears parents out.
   - **The Gardener Metaphor:** The biological role of a parent is to be a **gardener** — creating a safe, diverse, and nourishing soil/ecosystem in which unpredictable, unique plants can safely grow, adapt, and develop resilience.
 * **Where It Correlates in This Guide:**
   - **Module 00 (Prerequisites):** Establishing the realistic, non-perfectionist parenting mindset.
   - **Module 17 (Play-Based Learning):** Free play vs. scheduled adult-directed drills.
   - **Module 22 (Building IQ):** Intellectual curiosity vs. memorization.
-* **Clinical Fact-Check:** Perfectly supported by evolutionary biology and longitudinal developmental outcomes showing that over-controlled children suffer from higher anxiety and lower executive autonomy.
+* **Fact-Check [C]:** A way of thinking about parenting, not a method anyone has tested. Its main advice, to leave room for child-led play, fits Module 17.
 
 ---
 
@@ -216,7 +216,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **The Breakthrough Concept:**
   - Medina applies strict evidentiary criteria: a claim is only included if it has been published in peer-reviewed journals and independently replicated.
   - **Core Pillars:**
-    1. *Impulse control (Executive Function) predicts academic success far better than IQ.*
+    1. *Impulse control (executive function) matters for school success.* (The book says it matters far more than IQ. This guide does not agree: see Module 22.)
     2. *Praise effort and strategy, never fixed intelligence.*
     3. *Screens under age 2 impair language acquisition and attentional regulation.*
     4. *The best predictor of a baby's future emotional health is the emotional safety of the parents' relationship.*
@@ -225,7 +225,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 12 (Age 5–7):** Praise scripts and executive function games.
   - **Module 18 (Screen Time & Technology):** The biological rationale for screen-free under-2s.
   - **Module 22 (Building IQ):** Attention training and conversational turns.
-* **Clinical Fact-Check:** Highly rigorous molecular and behavioral science.
+* **Fact-Check [B]:** A readable summary of published studies. Module 31 lists classic findings that have been revised since.
 
 ---
 
@@ -240,7 +240,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 12 (Age 5–7):** Developing school resilience and cognitive perseverance.
   - **Module 22 (Building IQ):** Cognitive reframing and praising strategy over talent.
 * **Clinical Fact-Check:**
-  - *Scientific Nuance:* Two large meta-analyses (Sisk et al., 2018; Macnamara et al., 2023) demonstrated that the overall academic effect size of growth mindset interventions is modest across broad populations, but **highly impactful for academically at-risk, struggling, or low-income students**. This guide teaches growth mindset scripts while debunking the myth that "mindset alone solves all educational inequality."
+  - *Scientific Nuance:* Two large meta-analyses (Sisk et al., 2018; Macnamara et al., 2023) found small average effects on grades. Any benefit is clearer for students who are struggling or from low-income homes, and researchers still disagree about its size (Module 31). This guide teaches growth mindset scripts while debunking the myth that "mindset alone solves all educational inequality."
 
 ---
 
@@ -250,11 +250,11 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **The Breakthrough Concept:**
   - Traces the anthropological and evolutionary history of childhood: throughout human history, children spent nearly all waking hours in self-directed, mixed-age play.
   - Argues that the dramatic rise in childhood anxiety, depression, and loss of intrinsic motivation correlates directly with the decline of unsupervised outdoor free play.
-  - Demonstrates that free play is the *only* context where children practice self-governance, conflict resolution, emotional self-soothing, and risk assessment.
+  - Argues that free play is where children best practice self-control, settling conflicts, calming themselves and judging risk.
 * **Where It Correlates in This Guide:**
   - **Module 17 (Play-Based Learning):** Sandseter's 6 categories of risky play; loose parts theory; rough-and-tumble rules.
   - **Module 22 (Building IQ):** Executive function through social role-play.
-* **Clinical Fact-Check:** Strongly supported by animal neuroscience (Jaak Panksepp's subcortical PLAY circuits) and pediatric developmental epidemiology.
+* **Fact-Check [C]:** Free play has fallen while teen distress has risen. Two trends together do not prove that one caused the other. Play is well worth protecting anyway (Module 17).
 
 ---
 
@@ -272,7 +272,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Where It Correlates in This Guide:**
   - **Module 17 (Play-Based Learning):** Restoring physical risk-taking and autonomous outdoor exploration.
   - **Module 18 (Screen Time & Technology):** Age-based digital guardrails, algorithmic dopamine loops, and sleep protection.
-* **Clinical Fact-Check:** While some researchers debate the exact percentage of mental health variance explained by screen hours alone, there is overwhelming clinical consensus that smartphones displace sleep, physical exercise, and face-to-face peer social gating.
+* **Fact-Check [C]:** Contested. The book says phones are a main cause of the rise in teen anxiety and depression. Critics say it mistakes a link for a cause. Average effects of total screen time are small. Lost sleep, unsafe contact and harmful content are the clearer harms (Modules 18 and 37). The four norms are a reasonable precaution, not a proven result.
 
 ---
 
@@ -287,7 +287,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
     - **SLIP (Sleep Launch Independent Plan)**: Structured behavioral extinction / graduated waiting for infants 6+ months.
 * **Where It Correlates in This Guide:**
   - **Module 16 (Sleep Science & Development):** Wake windows, bedtime fading, and sleep associations.
-* **Clinical Fact-Check:** Medically grounded in operant conditioning and circadian biological rhythm entrainment.
+* **Fact-Check [B]:** Based on sleep methods that have been tested in trials (Module 16). Follow the safe-sleep rules whichever method you use.
 
 ---
 
@@ -300,7 +300,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - Demystifies the sleep cycle, circadian melatonin rhythm, night terrors vs. nightmares, and sleep associations.
 * **Where It Correlates in This Guide:**
   - **Module 16 (Sleep Science & Development):** The science of sleep training; night terrors vs. nightmares clinical comparison table.
-* **Clinical Fact-Check:** Highly supported. The landmark 5-year follow-up trial by Price et al. (2012) in *Pediatrics* confirmed that behavioral infant sleep interventions cause no adverse effects on child emotional health, parent-child attachment, or stress hormones.
+* **Fact-Check [A]:** Several trials show that these methods help babies sleep. A randomized trial that followed 326 children to age 6 (Price et al. 2012, *Pediatrics*) found no harm to emotional health, attachment or stress hormones.
 
 ---
 
@@ -312,7 +312,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - Emphasizes **moving bedtime earlier** (often between 6:00 PM and 7:30 PM) to catch the baby's natural biological sleep window before the overtired cortisol surge occurs.
 * **Where It Correlates in This Guide:**
   - **Module 16 (Sleep Science):** Age-based wake windows and preventing overtiredness.
-* **Clinical Fact-Check:** Medically accurate on sleep architecture and cortisol physiology. Some parents find Weissbluth's strict schedules rigid, but the physiological principle of early bedtimes for overtired infants is pediatric consensus.
+* **Fact-Check [C]:** Moving bedtime earlier helps many overtired babies, and it is easy to try. The strict schedules and the cortisol explanation are the author's view more than tested fact.
 
 ---
 
@@ -324,7 +324,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **The 5 S's (The Calming Reflex):**
     1. *Swaddling* (tight wrapping to replicate uterine boundaries)
     2. *Side or Stomach position* (ONLY while holding baby awake in arms)
-    3. *Shushing* (loud white noise mimicking uterine blood flow)
+    3. *Shushing* (a steady "shhh"; keep any sound machine low and at least 2 metres away)
     4. *Swinging* (rhythmic motion)
     5. *Sucking* (pacifier or nursing)
 * **Where It Correlates in This Guide:**
@@ -345,7 +345,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Where It Correlates in This Guide:**
   - Informs every single chapter from Module 00 through Module 24.
   - Directly underpins the **AAP Safe Sleep Guidelines (2022)**, the **2022 CDC Milestone Surveillance Revisions**, and emergency fever/battery ingestion protocols.
-* **Clinical Fact-Check:** The highest standard of pediatric evidence in the world.
+* **Fact-Check [A]:** Official US pediatric guidance. Buy the latest edition, because advice changes. Indian parents should follow the IAP vaccine schedule (Module 34).
 
 ---
 
@@ -354,14 +354,14 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Goodreads Rating:** **4.19 / 5** (48,000+ ratings, 3,900+ reviews).
 * **The Breakthrough Concept:**
   - Applies econometric methodology to parenting debates, cutting through parental guilt and alarmist headlines:
-    - *Breastfeeding vs. Formula:* When controlled for maternal education and socioeconomic status (e.g., sibling comparison studies), benefits exist for minor ear infections and gastrointestinal illnesses in infancy, but long-term IQ and obesity claims evaporate.
-    - *Sleep Training:* Randomized trials confirm behavioral sleep methods significantly reduce maternal depression without harming attachment.
+    - *Breastfeeding vs. Formula:* When controlled for maternal education and socioeconomic status (e.g., sibling comparison studies), benefits exist for minor ear infections and gastrointestinal illnesses in infancy, but the long-term IQ and obesity benefits look much smaller or vanish.
+    - *Sleep Training:* Trials show that behavioral sleep methods ease sleep problems and can lower signs of depression in mothers. The one long follow-up found no harm to attachment at age 6 (it reached 69% of its 326 families).
     - *Allergies:* Supports early peanut and egg introduction based on the LEAP trial.
 * **Where It Correlates in This Guide:**
   - **Module 00 (Prerequisites):** Evidence evaluation and parenting choices.
   - **Module 16 (Sleep):** Data on sleep training safety.
   - **Module 20 (Resources):** Debunking parenting myths with statistics.
-* **Clinical Fact-Check:** Outstanding statistical rigor that distinguishes correlation from causation.
+* **Fact-Check [B]:** A careful reading of the studies, by an economist and not a doctor. Good at separating links from causes.
 
 ---
 
@@ -377,7 +377,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 10 (Age 3–4):** Family chore participation and autonomy.
   - **Module 23 (Life Skills):** Involving toddlers in real-world household competence.
   - **Module 24 (Discipline):** Remaining unruffled and calm during toddler meltdowns.
-* **Clinical Fact-Check:** Anthropologically and psychologically sound. Longitudinal developmental research confirms that children who participate in meaningful family chores develop higher executive function and intrinsic social responsibility.
+* **Fact-Check [C]:** These are a journalist's observations in three communities, not a test of a method. Letting a toddler help with real chores costs nothing and is worth trying.
 
 ---
 
@@ -393,7 +393,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Where It Correlates in This Guide:**
   - **Module 19 (Common Challenges):** Managing chronic inflexibility and explosive meltdowns.
   - **Module 24 (Behaviour & Discipline):** Proactive problem-solving over reactive punishment.
-* **Clinical Fact-Check:** Proven effective in multiple randomized controlled trials in schools, psychiatric inpatient units, and families, consistently matching or outperforming traditional behavioral modification.
+* **Fact-Check [B]:** Tested in randomized trials, where it did about as well as standard parent training. It is a reasonable choice, not a better one.
 
 ---
 
@@ -409,7 +409,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 04 (Infant 3–6m) & Module 07 (Toddler 12–18m):** Creating a safe exploration habitat.
   - **Module 17 (Play-Based Learning):** Open-ended loose parts and self-directed activity.
   - **Module 23 (Life Skills):** Self-care and environmental independence.
-* **Clinical Fact-Check:** Developmental research proves that prepared environments with accessible materials foster superior fine motor coordination, executive inhibitory control, and intrinsic task engagement.
+* **Fact-Check [C]:** A tidy, child-height home helps children do things for themselves. That is common sense more than tested fact. The good trial evidence is for Montessori preschools with trained teachers (Module 31).
 
 ---
 
@@ -423,7 +423,7 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
 * **Where It Correlates in This Guide:**
   - **Module 19 (Common Challenges):** Parental burnout, sensory overload, and the "Parent State Check".
   - **Module 21 (Building EQ):** Modeling emotional self-regulation as the primary teaching tool.
-* **Clinical Fact-Check:** Supported by Polyvagal Theory and autonomic nervous system research showing that an infant's nervous system co-regulates directly off the caregiver's heart rate variability and prosodic vocal tone.
+* **Fact-Check [C]:** Settling yourself first is sensible and free. The brain and nerve explanations in books like this one are simplified, and some are disputed.
 
 ---
 
@@ -436,17 +436,16 @@ This master guide correlates **25 of the most popular, highly reviewed books on 
   - **Module 02 (Milestones Overview):** Natural variability in developmental timing.
   - **Module 20 (Resources, FAQ & What We Got Wrong):** Included in the debunking table of claims that lack empirical replication.
 * **The Scientific Fact-Check & Clinical Reality:**
-  - **Failed Scientific Replication:** In 1997, Dr. Carolina de Weerth (Plooij's own doctoral student at the University of Groningen) attempted to replicate the 10 strictly timed mental leaps using intensive longitudinal behavioral observation. Her study found **no statistical evidence for fixed, predictable leaps** occurring at specific calendar weeks.
-  - **Academic Controversy:** When de Weerth prepared to publish her findings, Dr. Plooij attempted to suppress publication, leading to an academic investigation and his dismissal from the University of Groningen.
+  - **Not confirmed:** Carolina de Weerth and Paul van Geert looked for the timed leaps by watching babies every week for 15 months. [Their 1998 study](https://doi.org/10.1111/j.2044-835x.1998.tb00748.x) **did not find the 10 periods**. It followed only four babies, so it cannot settle the question either. The studies behind the book were small too (15 and 18 babies).
   - **The "Baby Horoscope" Effect:** While infants undoubtedly experience non-linear bursts of rapid cognitive and motor development paired with fussy phases, developmental timing is individualized. Fixed weekly leap schedules create unnecessary parental anxiety, leading parents to worry when their child does not exhibit fussy leaps or skill milestones on the app's exact timetable.
-  - **Clinical Recommendation:** Value the book for its positive parent-child interaction suggestions, but discard its rigid calendar leap schedules. Observe your baby's individual cues rather than an app's calendar.
+  - **What to do:** Value the book for its positive parent-child interaction suggestions, but discard its rigid calendar leap schedules. Observe your baby's individual cues rather than an app's calendar.
 
 ---
 
 ## How to Use These References with Your Child
 
 1. **For Daily Communication & Cooperation:** Combine *How to Talk So Little Kids Will Listen* (Faber & King) with *No-Drama Discipline* (Siegel & Bryson).
-2. **For Mealtime Peace & Weight Recovery:** Rely strictly on *Child of Mine* (Ellyn Satter) and our [Infant Diet Charts & Growth Guide](infant-diet-charts-and-growth-guide.md).
-3. **For Independent Sleep:** Use *Precious Little Sleep* (Dubief) or *Solve Your Child's Sleep Problems* (Ferber) while adhering strictly to AAP Safe Sleep standards.
+2. **For Calmer Mealtimes:** Start with *Child of Mine* (Ellyn Satter) and our [Infant Diet Charts & Growth Guide](infant-diet-charts-and-growth-guide.md).
+3. **For Independent Sleep:** Use *Precious Little Sleep* (Dubief) or *Solve Your Child's Sleep Problems* (Ferber), and always follow the safe-sleep rules in Module 16.
 4. **For Deep Emotional Intelligence (EQ):** Follow *Raising an Emotionally Intelligent Child* (Gottman) and *Good Inside* (Dr. Becky Kennedy).
 5. **For Cognitive Curiosity (IQ) & Free Play:** Embrace *The Scientist in the Crib* (Gopnik) and *Free to Learn* (Peter Gray).

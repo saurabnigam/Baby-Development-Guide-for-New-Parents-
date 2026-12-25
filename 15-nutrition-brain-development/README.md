@@ -276,7 +276,7 @@ The nutrient numbers in Modules 13 and 14 are mostly US values (IOM, NIH). India
 
 Indian iron values are much higher partly because iron from cereal-and-dal diets is absorbed less well. ICMR-NIN also advises using its lower EAR (average requirement) values, not the RDA, when planning a family's daily menu. Confirm anything for your own child with your pediatrician.
 
-India's child anemia rate rose between the last two national surveys, from 58.5% to 67.1% of children aged 6-59 months (NFHS-4 to NFHS-5) **[A]**. Module 30 covers India's Anemia Mukt Bharat programme, which offers free iron-folic acid supplements to children, adolescents, and mothers.
+About 2 in 5 Indian children aged 1-4 are anemic (40.5% in the national survey that took blood from a vein) **[A]**. The higher figure you may see, 67.1%, came from finger-prick tests, which read high (Module 34). Module 30 covers India's Anemia Mukt Bharat programme, which offers free iron-folic acid supplements to children, adolescents, and mothers.
 
 ---
 
@@ -304,7 +304,7 @@ The lesson: judge the week, not the meal; judge the pattern, not the plate. One 
 2. **Keep tea and milk away from iron meals.** Tannins in tea (including early chai habits) and calcium in big milk servings both *block* iron absorption. Milk and chai between meals; water with meals.
 3. **Cap milk after age one (~500ml/day).** Milk is excellent food that, in excess, becomes an iron-deficiency machine: it fills the stomach, contains almost no iron, and blocks absorption of the iron in food. "Loves milk, hates food" toddlers are the classic iron-risk profile.
 4. **Use food chaining for picky eaters.** Bridge from an accepted food along tiny similarity steps: loves fries → roasted potato wedges → roasted sweet-potato wedges → roasted carrots. Each link changes one variable. This is the actual technique feeding therapists use.
-5. **Serve the "safe food" without comment.** One accepted food at every meal removes the panic ("there's nothing I can eat!") that fuels refusal. Alongside it, the new food appears — tiny portion, zero pressure, up to 10–15 exposures. Tasting is the child's move.
+5. **Serve the "safe food" without comment.** One accepted food at every meal removes the panic ("there's nothing I can eat!") that fuels refusal. Alongside it, the new food appears — tiny portion, zero pressure, again and again. (The plan that was tested is one taste a day for 14 days: [Module 07](../07-toddler-12-18-months/README.md).) Tasting is the child's move.
 6. **Let eggs do heavy lifting.** Iron, choline (the memory nutrient most diets under-supply), protein, fat — the egg is the cheapest brain food in any market. One a day for a young child is well within guidance for most families (confirm allergies and pediatric advice).
 7. **Remember frozen and tinned count.** Frozen vegetables are nutritionally comparable to fresh (often better — frozen at peak). A freezer full of peas beats a crisper full of wilted intentions.
 8. **Cook one thing together weekly.** Children eat what they made at dramatically higher rates. Washing, tearing, stirring, and sprinkling are all real jobs from age 2.
@@ -355,12 +355,12 @@ If no, that's your one change. Add one iron-rich thing to one meal they already 
 
 ## References
 
-Every link checked on 2026-08-06.
+Links checked on 2026-08-06. The 2026 iron report was added on 2026-12-24, after reading its abstract.
 
 - **Lozoff, B., Beard, J., Connor, J., Felt, B., Georgieff, M., & Schallert, T. (2006).** *Long-lasting neural and behavioral effects of iron deficiency in infancy.* Nutrition Reviews, 64(5 Pt 2), S34–43. [Europe PMC](https://europepmc.org/article/MED/16770951)
 - **Black, M. M., Walker, S. P., Fernald, L. C. H., et al. (2017).** *Early childhood development coming of age: science through the life course.* The Lancet, 389(10064), 77–90. [Europe PMC](https://europepmc.org/article/MED/27717614)
 - **AAP** — [Vitamin and Iron Supplements for Babies](https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/Vitamin-Iron-Supplements.aspx) · [Recommended Drinks for Children Age 5 & Younger](https://www.healthychildren.org/English/healthy-living/nutrition/Pages/recommended-drinks-for-young-children-ages-0-5.aspx)
-- **Baker, R. D., & Greer, F. R. (2010).** *Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children (0–3 Years).* Pediatrics, 126(5). [Europe PMC](https://europepmc.org/article/MED/20923825)
+- **Baker, R. D., & Greer, F. R. (2010).** *Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children (0–3 Years).* Pediatrics, 126(5). [Europe PMC](https://europepmc.org/article/MED/20923825) — replaced in 2026 by Powers et al., [PubMed](https://pubmed.ncbi.nlm.nih.gov/42324084/)
 - **Ellyn Satter Institute** — [The Division of Responsibility in Feeding](https://www.ellynsatterinstitute.org/how-to-feed/division-of-responsibility/)
 
 > **A note on the exact daily amounts.** Specific milligram figures for iron, calcium, and other nutrients appear in the age modules. They come from national dietary reference intakes, which differ between countries — US, UK, EU, and WHO values are not identical. Use them as orientation and ask your own clinician what applies where you live.

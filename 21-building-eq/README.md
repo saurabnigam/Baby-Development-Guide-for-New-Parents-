@@ -574,7 +574,7 @@ Keep your paediatrician's number and one local crisis number written somewhere p
 - **Co-regulation to self-regulation:** the developmental sequence from externally supported to internally managed regulation is well established across developmental psychology and neuroscience.
 - **Delayed gratification:** Watts, Duncan & Quan (2018, *Psychological Science*) is the key replication — the effect is real but much smaller than popularly described and heavily confounded with family background. Kidd, Palmeri & Aslin (2013) showed waiting behaviour responds to environmental reliability.
 - **Rupture and repair:** Tronick's still-face and reparation work established that normal interaction is a continuous cycle of mismatch and repair, and that repair — not the absence of mismatch — is what builds security.
-- **Corporal punishment:** the AAP's 2018 policy statement, drawing on a large meta-analytic literature (Gershoff & Grogan-Kayser, 2016), found no benefit and consistent association with aggression, worse mental health, and impaired cognitive outcomes. See [Module 24](../24-behaviour-and-discipline/README.md).
+- **Corporal punishment:** the AAP's 2018 policy statement, drawing on a large meta-analytic literature (Gershoff & Grogan-Kaylor, 2016), found no benefit and consistent association with aggression, worse mental health, and impaired cognitive outcomes. See [Module 24](../24-behaviour-and-discipline/README.md).
 - **Emotional intelligence and outcomes:** meta-analytic work (e.g. Joseph & Newman, 2010) finds EI predicts job and academic performance modestly, adding incremental validity over cognitive ability and personality rather than exceeding them.
 
 ---

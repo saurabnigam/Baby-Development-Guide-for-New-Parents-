@@ -145,7 +145,8 @@ More parents experience this than admit it, and admitting it is the thing that k
 
 - With a baby: cot, close the door, set a timer. A crying baby in a safe cot is completely fine. **Never shake a baby** — see [Module 03](../03-newborn-0-3-months/README.md#read-this-first-when-the-crying-wont-stop)
 - With an older child: "I'm too angry to talk well. I'm going to the kitchen for two minutes and then I'm coming back." Then actually come back — that's regulation and repair demonstrated in one move
-- **If it's happening repeatedly and you can't stop it, get help.** Not because you're a bad parent, but because this is exactly what support exists for
+- **If it's happening repeatedly and you can't stop it, get help.** Not because you're a bad parent, but because this is exactly what support exists for. In India, call Tele-MANAS on **14416**: free, 24 hours, many languages. In the US, call or text **988**
+- **If you think you are about to hurt your child,** hand them to someone you trust and call your emergency number (India **112**, US **911**)
 
 ---
 
@@ -199,8 +200,9 @@ In the US, you can refer your own child to early intervention without a doctor, 
 **Smacking (physical punishment).** No good study shows it helps. Researchers still argue about how much it harms.
 - A 2016 meta-analysis (Gershoff & Grogan-Kaylor; 111 effect sizes, about 161,000 children) found 13 of 17 outcomes significantly linked with spanking. Every one pointed to harm, and none to benefit **[A]**.
 - A 2021 *Lancet* review of 69 long-term studies found that physical punishment predicted more behaviour problems over time and was not linked with any positive outcome **[A]**.
+- A 2025 review looked at 189 studies from 92 low- and middle-income countries. Physical punishment went with worse mental health, worse parent-child relationships, worse school results and more behaviour problems there too **[A]** ([Cuartas et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40325199/)). So "it is normal in our culture" does not make it safe.
 - Critics (Larzelere 2024) argue the effects are small once a child's earlier behaviour is counted **[B]**. Even on that reading, smacking adds risk and no benefit.
-- The AAP (2018) advises against spanking, hitting, slapping, threatening, insulting, humiliating, or shaming. It recommends praise for wanted behaviour, clear limits, and calm consequences instead. In India, the Right to Education Act (2009) bans physical punishment in schools.
+- The AAP (2018) advises against spanking, hitting, slapping, threatening, insulting, humiliating, or shaming. It recommends praise for wanted behaviour, clear limits, and calm consequences instead. In India, the Right to Education Act (2009) bans physical punishment in schools. We found no national law that clearly bans it at home. Ask your child's school for its written policy.
 
 **Time-out.** Done well, time-out is a short, calm, boring pause with the parent nearby, followed by reconnection. It is not banishment. It is a standard part of the parenting programs with the strongest trials (see the Elite Edge below).
 - In US Early Head Start data, parents' use of time-out at age 3 was not linked with emotional or behaviour problems up to fifth grade **[C]**.

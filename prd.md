@@ -76,6 +76,23 @@ Parts 1–5 describe what develops and when. Part 6 teaches parents how to build
 - **23** Life Skills & Critical Moments (teaching loop; swimming and water safety, roads, cycling, kitchen and knives, body safety and consent, money, chores, emergencies)
 - **24** Behaviour & Discipline — Teaching, Not Punishing (including food and mealtime behaviour)
 
+### Part 7: Deep Dives & the 2026 Research Refresh (13 modules)
+Added in September 2026. Each one goes further into a topic the earlier parts only touch.
+
+- **25** Prenatal
+- **26** Language, Bilingualism & Raising a Reader
+- **27** Music, Movement & the Arts
+- **28** Executive Function
+- **29** The Elite Playbook
+- **30** Supplements & Micronutrients
+- **31** The Research Frontier
+- **32** Daily Routines by Age
+- **33** Protecting the Developing Brain (lead, air, water, plastics)
+- **34** Health and Safety Essentials That Protect the Brain
+- **35** Traditional Practices and the Caregiving Team
+- **36** When Development Needs a Closer Look
+- **37** Growing Up Safe
+
 ## Principles
 
 1. **Evidence-based**: Every recommendation grounded in peer-reviewed research

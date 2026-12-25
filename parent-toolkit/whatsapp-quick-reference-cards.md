@@ -60,7 +60,7 @@ _(Special Care / Catch-Up Weight Plan)_
 
 ⏰ *10:30 PM — Structured Dream Feed* 🌙
 • Gentle milk feed while semi-asleep (5–6 oz)
-• _Why:_ Prevents a 10-hour fasting drop in blood sugar; delivers ~120 extra calories for steady weight gain!
+• _Why:_ Adds about 100–120 calories for a baby on a catch-up plan. Skip it if your doctor has not asked for one.
 
 🥛 *Total Daily Milk Target:* 24–30 oz (do not drop milk for solids yet!)
 ```
@@ -71,19 +71,20 @@ _(Special Care / Catch-Up Weight Plan)_
 
 ```text
 💊 *Daily Supplements & Fortification Routine* 📋
+⚠️ *Only for a baby whose own doctor prescribed these. Do not copy another baby's doses.*
 
 1️⃣ *Hemfer Drops (Iron Supplement):*
 • *Dose:* As prescribed by pediatrician
 • *Timing:* Mid-morning between feeds (on an empty stomach with Vitamin C)
-• ⚠️ *Rule:* Never give with milk/formula/calcium (calcium blocks iron absorption by 50–60%). Separate by at least 1 hour.
-• 💡 *Tip:* Drop onto inner cheek (not front teeth); wipe gums/teeth with a damp washcloth to prevent harmless staining. Dark green/black poops are completely normal!
+• ⚠️ *Rule:* Milk and calcium cut how much iron is absorbed. Leave about 1 hour between them. Lock the bottle away: too much iron is poisonous.
+• 💡 *Tip:* Drop onto inner cheek (not front teeth); wipe gums/teeth with a damp washcloth to prevent harmless staining. Dark green/black poops are expected. Call the doctor if they are sticky like tar or bloody.
 
 2️⃣ *Vitamin D Drops (800 IU / 2 Drops — only if prescribed; the standard dose is 400 IU):*
 • *Timing:* Give with morning or afternoon milk/food
-• ⚠️ *Rule:* Vitamin D is fat-soluble; giving it with milk or ghee doubles absorption into the bloodstream for bone growth.
+• ⚠️ *Rule:* Check the strength on your own bottle. Brands differ, so 2 drops of one is not 2 drops of another.
 
 3️⃣ *MCT Powder (Calorie Fortification for Weight):*
-• *Dose:* As prescribed by doctor (start with 0.5g–1.0g/feed and titrate)
+• *Dose:* Exactly what your doctor wrote down
 • *How to Mix:* Stir into warm porridge, khichdi, or puree *right before serving*.
 • ⚠️ *Rule:* Never boil MCT powder directly on the stove; do not give raw powder directly into mouth.
 ```
@@ -106,10 +107,11 @@ _(Special Care / Catch-Up Weight Plan)_
    • Stir in: 1/2 tsp smooth almond butter + 1/2 tsp ghee
    • Top with a splash of breastmilk or formula for creaminess
 
-3. *Butter-Scrambled Egg Yolk & Avocado:*
-   • 1 hard-boiled egg yolk mashed with 1 tbsp ripe avocado
+3. *Firm Egg & Avocado:*
+   • 1 whole egg, cooked until firm, mashed with 1 tbsp ripe avocado
+   • First time with egg? Start with a tiny taste
    • Add 1/2 tsp unsalted butter or olive oil
-   • High in choline, healthy fats, and epiphyseal bone-building nutrients!
+   • High in choline and healthy fats
 ```
 
 ---
@@ -123,7 +125,7 @@ When baby is overtired or crying inconsolably, trigger the *Calming Reflex*:
 
 1. *Swaddle:* Wrap snugly with hands down (⚠️ stop swaddling completely once baby tries to roll!).
 2. *Side or Stomach:* Hold baby on their side across your forearm while soothing (*ONLY in your arms awake, never asleep in a cot!*).
-3. *Shush:* Loud white noise close to ear ("shhh-shhh" or sound machine at <65 dB).
+3. *Shush:* A soft, steady "shhh-shhh". Keep any sound machine low and at least 7 feet (2 metres) from baby's ears.
 4. *Swing:* Rhythmic, gentle bobbing motion supporting head and neck (never shake).
 5. *Suck:* Offer clean pacifier, finger, or breast.
 
@@ -138,8 +140,8 @@ When baby is overtired or crying inconsolably, trigger the *Calming Reflex*:
 🩺 *Checkup Questions for Our Pediatrician* 📝
 
 1. What is baby's current *Weight-for-Age* and *Length-for-Age* percentile on the WHO chart?
-2. What is the *Weight-for-Length* symmetry?
-3. What was our weight velocity (grams/day) over the last 30 days? (Target: ~15–20 g/day for 3–6m, ~12–15 g/day for 6–9m).
+2. Is *Weight-for-Length* above the 5th percentile?
+3. How many grams a day did baby gain since the last visit? (Average: about 16–17 g/day at 3–6m, 10–11 at 6–9m, 8 at 9–12m. These are averages, not targets.)
 4. Shall we continue MCT powder at the current dose or adjust?
 5. How long should we maintain the 800 IU Vitamin D therapeutic dose before stepping down to 400 IU?
 6. Check hemoglobin / iron status.

@@ -99,7 +99,7 @@ Look at the walking row. A child who walks at 9 months and a child who walks at 
 |-------|-------------|
 | First social smile | 6–8 weeks |
 | First words | 8–15 months |
-| Two words together ("more milk") | 18–30 months |
+| Two words together ("more milk") | 18–24 months |
 
 ### A worked example
 
@@ -256,7 +256,7 @@ Every technical term, in plain English. Come back here whenever one turns up.
 | **Sensorimotor** | Learning by touching, moving, and mouthing rather than by thinking. How babies learn for roughly the first two years |
 | **Attunement** | Noticing and matching your child's emotional state, so they feel understood |
 | **Neural pruning** | The brain clearing out connections it isn't using, so the ones it keeps work faster |
-| **Myelination** | Insulation forming around nerve pathways, making signals travel much faster. Continues into the mid-20s |
+| **Myelination** | Insulation forming around nerve pathways, making signals travel much faster. Continues into adult life |
 | **Parallel play** | Playing *next to* another child rather than *with* them. Normal and healthy until about age 3 |
 | **Proprioception** | Your sense of where your body is without looking |
 | **Conservation** | Knowing an amount stays the same when you change its shape — the same water in a tall thin glass and a short wide one. Usually clicks around 6–7 |

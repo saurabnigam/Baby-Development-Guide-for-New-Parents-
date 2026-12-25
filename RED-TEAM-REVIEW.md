@@ -126,6 +126,8 @@ Secure 65% / anxious-resistant 10% / avoidant 20% / disorganized 5% is given wit
 
 CDC's revised (2022) milestone checklists place two-word phrases at **30 months**, deliberately, to reduce false alarms. As written this will send a large number of typically developing 24-month-olds' parents into avoidable panic — in a guide whose stated aim is to reduce exactly that.
 
+> **Correction, 24 December 2026: this finding was wrong.** The CDC page for [2 years](https://www.cdc.gov/act-early/milestones/2-years.html) lists "Says at least two words together, like 'More milk.'" The page for [30 months](https://www.cdc.gov/act-early/milestones/30-months.html) lists "Says two or more words together, with one action word, like 'Doggie run'". The original 24-month line was right. It has been restored in Modules 00, 02, 08 and 09. Following this finding would have delayed a speech check by six months.
+
 ### B11. "Begins crawling" listed as a 6–9 month milestone — Module 02
 
 CDC removed crawling from its checklists in 2022 because a meaningful share of typically developing children never crawl. Keep it as a common pattern; don't list it as a milestone.

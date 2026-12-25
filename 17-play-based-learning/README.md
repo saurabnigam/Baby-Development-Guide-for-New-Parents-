@@ -10,7 +10,7 @@
 
 - **Play is not the break from learning. It is the mechanism.** The American Academy of Pediatrics has a clinical report saying so.
 - The best toys are usually the cheapest ones. A box beats a gadget for sustained play, reliably.
-- **Risky outdoor play — heights, speed, rough-and-tumble — is good for children.** A systematic review found overall positive effects on health and behaviour. We've been removing it.
+- **Risky outdoor play — heights and speed, at a level they can manage — looks good for children.** A 2026 review of 74 studies found links with better physical health, mood, social skills and thinking, though the studies were of low-to-moderate quality. We've been removing it.
 - Adults ruin play mostly by taking it over. Joining in is good; directing it is not.
 - **Boredom is a precondition for imagination, not a problem to solve.**
 
@@ -67,7 +67,9 @@ Children climb high, go fast, use tools, play near water, disappear from view, a
 
 A systematic review evaluated 21 studies on risky outdoor play and children's health. It found **overall positive effects across a range of health indicators and behaviours** — most consistently physical activity, but also social health and behaviour, injuries, and aggression.
 
-The authors noted that risky outdoor play has "diminished over time" alongside rising safety concerns, and concluded that the findings **support promoting risky outdoor play for healthy development** ([Brussoni et al., 2015](https://europepmc.org/article/MED/26062038)).
+A larger review came out in October 2026, with **74 studies** of children aged 3 to 12. Risky play, and places that allow it, went with better physical health, mental health, social skills, thinking and judgement of risk. Rough-and-tumble play gave mixed results and went with more aggression. The authors rated the evidence low to moderate, so they call the links promising, not proven **[C]** ([Ramsden et al., 2026](https://pubmed.ncbi.nlm.nih.gov/42932333/)).
+
+The authors of the first review noted that risky outdoor play has "diminished over time" alongside rising safety concerns, and concluded that the findings **support promoting risky outdoor play for healthy development** ([Brussoni et al., 2015](https://europepmc.org/article/MED/26062038)).
 
 ### What "risky" means here
 
@@ -249,9 +251,10 @@ Meanwhile, the ₹3,000 / $40 light-up toy purchased last month made sounds *at*
 2. **Stock loose parts.** The "theory of loose parts" (from playground design research): materials with no fixed purpose — boxes, scarves, sticks, stones, tubes, clips, fabric — generate more varied play than any finished toy, because every session they can be something new. A loose-parts basket is the cheapest, longest-lasting toy purchase you'll ever make.
 3. **Join, seed, fade.** When invited to play: join genuinely for a few minutes, add one seed idea if the play is looping ("Oh no, the shop has run out of mangoes!"), then fade to the edge. You're a guest star, not the director.
 4. **Protect deep play like a meeting.** A child 40 minutes into an elaborate game is in the most cognitively valuable state childhood offers — the focused, self-directed kind that attention is built from. Don't break it for a snack that can wait; when you must end it, give the same warnings you'd want ("five more minutes, then lunch").
-5. **Permit real (managed) risk.** A 2015 review of 21 studies of risky outdoor play (Brussoni and colleagues) linked climbing high, going fast, and rough-and-tumble with more physical activity and better social health, with positive findings even for injuries, though it called for better-quality studies **[C]**. The idea that graded risk protects against later anxiety (Sandseter) is a promising theory, not yet proven. The standard worth adopting: **"as safe as necessary, not as safe as possible."** Spot, don't hover; coach, don't carry.
+5. **Permit real (managed) risk.** A 2015 review of 21 studies of risky outdoor play (Brussoni and colleagues) linked climbing high, going fast, and rough-and-tumble with more physical activity and better social health, with positive findings even for injuries, though it called for better-quality studies **[C]**. A 2026 review of 74 studies points the same way. The idea that graded risk protects against later anxiety (Sandseter) is a promising theory, not yet proven. The standard worth adopting: **"as safe as necessary, not as safe as possible."** Spot, don't hover; coach, don't carry.
 6. **Sportscast sibling disputes.** "Two children, one truck" (Module 09) never really ends — narrate neutrally ("You both want the crane. Aarav had it; Meera wants a turn.") and let them propose the deal before you impose one. Sibling play is negotiation school; don't teach the class for them.
-7. **Let boredom finish its work.** "I'm bored" is the uncomfortable lobby outside self-directed creativity. Offer sympathy and materials, not entertainment: "Sounds hard. The loose-parts basket is there." Twenty minutes of whining is the standard entry fee; pay it and the fort appears.
+7. **Defend school recess.** In 2026 the AAP updated its policy: breaks for free play help learning, mood and friendships at every age, teenagers included ([policy statement](https://pubmed.ncbi.nlm.nih.gov/42107976/)). If a school takes recess away as a punishment or for extra lessons, you have a good reason to object.
+8. **Let boredom finish its work.** "I'm bored" is the uncomfortable lobby outside self-directed creativity. Offer sympathy and materials, not entertainment: "Sounds hard. The loose-parts basket is there." Twenty minutes of whining is the standard entry fee; pay it and the fort appears.
 
 ---
 
@@ -289,10 +292,12 @@ Most parents are surprised. If it doesn't help, everything is in a cupboard and 
 
 ## References
 
-Every link checked on 2026-08-06.
+Links checked on 2026-08-06. The two 2026 items were added on 2026-12-24, after reading their abstracts.
 
 - **Yogman, M., Garner, A., Hutchinson, J., Hirsh-Pasek, K., & Golinkoff, R. M. (2018).** *The Power of Play: A Pediatric Role in Enhancing Development in Young Children.* Pediatrics, 142(3), e20182058. [Europe PMC](https://europepmc.org/article/MED/30126932) — AAP clinical report
 - **Brussoni, M., Gibbons, R., Gray, C., et al. (2015).** *What is the Relationship between Risky Outdoor Play and Health in Children? A Systematic Review.* International Journal of Environmental Research and Public Health, 12(6), 6423–6454. [Europe PMC](https://europepmc.org/article/MED/26062038) — 21 studies, GRADE-assessed
+- **Ramsden, R., et al. (2026).** *Outdoor risky play and health-related outcomes in children aged 3–12 years: a mixed-methods systematic review.* PLOS ONE. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42932333/)
+- **AAP Council on School Health (2026).** *The Crucial Role of Recess in School: Policy Statement.* Pediatrics. [PubMed](https://pubmed.ncbi.nlm.nih.gov/42107976/)
 - **Diamond, A., & Lee, K. (2011).** *Interventions shown to aid executive function development in children 4 to 12 years old.* Science. [Europe PMC](https://europepmc.org/article/MED/21852486) — on games with rules
 
 ---

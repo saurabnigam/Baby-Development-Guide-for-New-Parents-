@@ -25,7 +25,7 @@ The popular version is "the prefrontal cortex isn't finished". That's true but i
 **Two systems mature on different schedules:**
 
 - **The reward and social-sensitivity system** comes online early and runs hot. Rewards feel more rewarding. Peer approval feels enormous. Novelty is compelling.
-- **The control system** — planning, weighing consequences, resisting an impulse — matures slowly, into the mid-20s.
+- **The control system** — planning, weighing consequences, resisting an impulse — matures slowly, into the 20s.
 
 **The gap between them is adolescence.** It's why a teenager can explain exactly why something is a bad idea and then do it anyway, especially with friends watching. They weren't lying to you. Knowing and stopping are different systems, and only one is finished.
 
@@ -210,7 +210,8 @@ Respond with calm concern, not punishment or ultimatums. Don't demand promises t
 | Where | Contact |
 |-------|---------|
 | **US / Canada** | **988** — Suicide & Crisis Lifeline, call or text, 24/7 |
-| **UK & Ireland** | **116 123** — Samaritans, 24/7. Or text SHOUT to 85258 |
+| **UK** | **116 123** — Samaritans, 24/7. Or text SHOUT to 85258 |
+| **Ireland** | **116 123** — Samaritans, 24/7. Or text HELLO to 50808. (The UK text number does not work in Ireland) |
 | **India** | **14416** — Tele-MANAS, 24/7 |
 | **Australia** | **13 11 14** — Lifeline |
 | **Anywhere** | Your local emergency number, or the nearest emergency department |
@@ -238,7 +239,7 @@ Growth spurts make intake wildly variable. Regular meals matter more than any si
 | | |
 |---|---|
 | Energy | Roughly 2,000–3,200 kcal a day; varies enormously by sex, age, and activity |
-| Iron (girls) | 15mg/day is the US figure for ages 14–18 (set by age, not by the first period). India's ICMR-NIN (2020) sets 28–32 mg/day for girls aged 10–18, partly because iron from cereal-and-dal diets absorbs less well. NFHS-5 found anaemia in 59.1% of Indian girls aged 15–19 |
+| Iron (girls) | 15mg/day is the US figure for ages 14–18 (set by age, not by the first period). India's ICMR-NIN (2020) sets 28–32 mg/day for girls aged 10–18, partly because iron from cereal-and-dal diets absorbs less well. NFHS-5 found anaemia in 59.1% of Indian girls aged 15–19, using a finger-prick test that reads high (Module 34) |
 | Iron (boys) | 11mg/day (US figure, ages 14–18); India's ICMR-NIN (2020) sets 22–26 mg/day for boys aged 13–18; growing muscle raises demand |
 | Calcium | 1,300mg/day (US figure); India's ICMR-NIN (2020) sets 1,000 mg at 13–15 and 1,050 mg at 16–18 — much of peak bone mass is set before 20 |
 | Vitamin D | 600 IU a day |
@@ -317,15 +318,15 @@ Picture a Class 9 student in Bengaluru: school until 3:30, JEE coaching until 8,
 
 What has changed:
 - **Coaching age limits.** The Ministry of Education's 2024 guidelines tell coaching centres not to enrol students under 16, not to promise ranks, and not to run more than 5 hours of classes a day. States enforce them unevenly, so check any centre yourself.
-- **Two chances at CBSE Class 10 boards.** From 2026 the first sitting (February) is compulsory and a second (May) is optional, with the better score counted. One bad day no longer decides the result.
+- **Two chances at CBSE Class 10 boards.** From 2026 the first sitting (February) is compulsory and a second (May) is optional, with the better score counted. One bad day no longer decides the result. **Do not skip February.** News reports quoting CBSE say that a child who misses three or more papers then cannot sit the May exam. Check the current notice on cbse.gov.in.
 
 What helps:
 - **Guard 8 hours of sleep as a study tool.** Teens who sleep less than their range have worse attention, memory, and mood, and higher rates of depression and self-harm thoughts **[A]**. Cut a coaching slot before you cut sleep.
 - **Separate the child from the rank.** Say out loud that your love and respect do not depend on a percentile. Talk about Plan B and Plan C colleges early, calmly, and often.
 - **Stop public comparisons.** Relatives' results, cousins' ranks, and WhatsApp toppers' lists are not motivation. They add pressure without adding skill.
-- **Watch for warning signs** during exam season: withdrawal, hopeless talk, not sleeping or sleeping all day, dropping friends and food. Act early (see Red Flags below, and Module 37's crisis plan).
+- **Watch for warning signs** during exam season: withdrawal, hopeless talk, not sleeping or sleeping all day, dropping friends and food. Act early (see Red Flags above, and Module 37's crisis plan).
 
-**If your teen talks about suicide or self-harm, act the same day.** Stay with them, remove easy access to medicines and other means, and get help. In India, call Tele-MANAS on **14416** (or 1800-89-14416): free, 24 hours a day, in English and 20 Indian languages. In an emergency, call 112. Module 37 has a full crisis plan to prepare before you ever need it.
+**If your teen talks about suicide or self-harm, act the same day.** Stay with them, remove easy access to medicines and other means, and get help. In India, call Tele-MANAS on **14416** (or 1-800-891-4416): free, 24 hours a day, in English and 20 Indian languages. In an emergency, call 112. Module 37 has a full crisis plan to prepare before you ever need it.
 
 ---
 

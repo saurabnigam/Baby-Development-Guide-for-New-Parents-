@@ -56,7 +56,7 @@ Read the fourth row again. **When they checked the evidence, two out of three mo
 
 If your baby doesn't crawl, nothing is wrong. Crawling is a common route, not a required one.
 
-**"Walks alone" moved from 12 months to 15 months.** And "rolls over" moved from 4 months to 6.
+**Walking is now split over two ages.** The CDC lists "takes a few steps on his own" at 15 months, and "walks without holding on to anyone or anything" at 18 months. "Rolls over" moved from 4 months to 6.
 
 ---
 
@@ -251,7 +251,7 @@ Ranges, not deadlines. Every band covers thinking, feeling, moving, and talking.
 
 | | |
 |---|---|
-| **Thinking (IQ)** | Abstract and hypothetical thinking. Systematic problem-solving. Questions everything, including you. Judgement systems still maturing into the mid-20s |
+| **Thinking (IQ)** | Abstract and hypothetical thinking. Systematic problem-solving. Questions everything, including you. Judgement systems still maturing, into the 20s |
 | **Feeling (EQ)** | Identity work. Intense need to belong. Deep friendships, first romances. Emotions run high. Privacy matters enormously |
 | **Moving** | Puberty completes. Adult height. Body clock naturally shifts later — which is a biological fact, not laziness |
 | **Talking** | Adult vocabulary and grammar. Talks differently to friends than to teachers than to you. All three are real |
@@ -304,13 +304,13 @@ That's the skill: **understanding, communicating, trajectory, everything else.**
 | 12 months | Doesn't point, show, or gesture to communicate |
 | 12 months | No babbling with varied consonants |
 | 16 months | No words |
-| 30 months | No two-word phrases |
+| 24 months | No two-word phrases, such as "more milk" |
 | **Any age** | **Loses a skill they used to have** |
 | **Any age** | **You've been worried for a while** |
 
 > **On the last two.** Regression always warrants a call — no waiting, no matter how mild. And "I keep worrying about this" is a legitimate reason on its own. Parents notice things before tests do.
 
-> **A note on the 30-month line.** Many charts still say two-word phrases by 24 months. The CDC deliberately moved it to 30, because at 24 months it was flagging large numbers of children who turned out to be fine. A 24-month-old with single words and strong understanding is very often typical. A 30-month-old still not combining words is worth checking.
+> **A note on two-word phrases (corrected December 2026).** The CDC lists "says at least two words together, like 'More milk'" at **24 months**. At 30 months it looks for more: about 50 words, and two words with an action word, like "Doggie run". This guide used to say 30 months for any two-word phrase. That was our mistake. Many late talkers catch up, but nobody can tell early on which ones will. So if there are no two-word phrases by the second birthday, ask for a hearing test and a speech check now. Do not wait until 30 months.
 
 ---
 
